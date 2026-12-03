@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conformance Run Evidence</title>
+<meta name="description" content="Live results of the cainstudio 0.6.0 four-product conformance suite on blue, green and all three CAIN domains, 2026-10-04.">
+</head>
+<body><p id="october-2026-top100"><b>October 2026:</b> CAIN-42 now catalogs more than 8,000 products, services and monetizable mechanisms. The product focus is the <b>October 2026 Top 100</b>, ranked richest-first. <a href="/top100.html">See the Top 100 &rarr;</a></p>
+<main>
+<h1>Four-product conformance: live run, 2026-10-04</h1>
+<p>These are the reports from <code>cainstudio conform</code> (SDK 0.6.0). Each run makes 32 real operations and attacks through the public API against a test tenant, covering RIG, OpenShell, MemVault, SCITT and cross-tenant isolation. Every report carries a SHA-256 digest you can recompute.</p>
+<p><b>Result:</b> 32/32 on both gateway instances and on cainstudio.online, mcpgate.online and clawx.click, including a run from a clean <code>pip install</code>. See <a href="SUMMARY.json">SUMMARY.json</a>.</p>
+<h2>Failures kept on record</h2>
+<ul>
+<li><a href="first_run_cainstudio_online_xt04_test_too_strict.json">First run, 31/32.</a> This was a bug in the test, not in the product. Another tenant's revoke was refused with the same answer a non-existent id gets, and the agent stayed active. The check expected a different status code and was rewritten.</li>
+<li><a href="clawx_click_run1_timeout.json">clawx.click run 1: one ERROR.</a> A network timeout under heavy host load. It was reported as PARTIAL, not as a pass. Two reruns gave 32/32.</li>
+</ul>
+<h2>Run it yourself</h2>
+<pre>pip install --extra-index-url https://cainstudio.online/simple cainstudio==0.6.0
+export CAIN_API_KEY=...        # a key of the tenant to test
+cainstudio conform --out conformance.json</pre>
+<p>This is a self-run test on test tenants, not a certification or an independent audit. A PASS means the property held for these inputs at this time.</p>
+</main>
+</body>
+</html>

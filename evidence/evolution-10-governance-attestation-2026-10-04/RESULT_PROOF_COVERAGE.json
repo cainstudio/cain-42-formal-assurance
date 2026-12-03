@@ -1,0 +1,14 @@
+{
+  "proven": [
+    "contract_fabric",
+    "rig"
+  ],
+  "status": "OBSERVED",
+  "unproven": [
+    "contract_forecast",
+    "contract_keys",
+    "contract_quorum",
+    "memvault",
+    "openshell"
+  ]
+}

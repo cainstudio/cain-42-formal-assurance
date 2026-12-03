@@ -1,0 +1,324 @@
+{
+  "base": "57611d6",
+  "changes": [
+    {
+      "after": "e0263e8e2be7a48ae0b345d96f6337f49c59cdf936a7f32fcff3f1e1c51312d8",
+      "authority_change": "",
+      "before": "absent",
+      "change_id": "4a4c74c7d6228d81a9e9f446",
+      "classes": [
+        "SECURITY_RELEVANT",
+        "TRUST_RELEVANT",
+        "UNKNOWN_IMPACT"
+      ],
+      "component": "assurance_e7",
+      "detail": {},
+      "dimension": "dependencies",
+      "drift": "UNVERIFIED",
+      "outcome": "REVERIFY_REQUIRED",
+      "pipeline": [
+        "CHANGE_DETECTED",
+        "CHANGE_CLASSIFIED"
+      ],
+      "required_actions": [
+        "REVERIFY_E7",
+        "REVIEW_NEW_COMPONENT",
+        "REESTABLISH_ENVELOPE"
+      ],
+      "reverification_required": true,
+      "severity": "HIGH"
+    },
+    {
+      "after": "4893bd49ed88200b82aaf1459fc88a125b06d7e8b1c61b75d11f9c866dabd189",
+      "authority_change": "",
+      "before": "13097d842a949687e637d23d2837a3ceabe407d0c12b63c0765085c6bbd238c3",
+      "change_id": "6849783eafd6b35605917424",
+      "classes": [
+        "EVIDENCE_RELEVANT",
+        "TRUST_RELEVANT",
+        "UNKNOWN_IMPACT"
+      ],
+      "component": "cleanroom_verifier",
+      "detail": {
+        "e7_dependency": "cleanroom",
+        "role": "verification"
+      },
+      "dimension": "dependencies",
+      "drift": "UNVERIFIED",
+      "outcome": "REVERIFY_REQUIRED",
+      "pipeline": [
+        "CHANGE_DETECTED",
+        "CHANGE_CLASSIFIED"
+      ],
+      "required_actions": [
+        "REVERIFY_VERIFIER_AGAINST_KNOWN_ANSWERS",
+        "REVERIFY_E7",
+        "REESTABLISH_ENVELOPE"
+      ],
+      "reverification_required": true,
+      "severity": "HIGH"
+    },
+    {
+      "after": "a05b7e05af667c714263c9e2cb7a9e88a4658bab202d32b8984150a8f29d39ee",
+      "authority_change": "",
+      "before": "e71f0f06879b7a9aa9d6e4444aef6b20373c8362b168d276fe2f3e45ae299eae",
+      "change_id": "3daecf5df336fcc222878b9a",
+      "classes": [
+        "RUNTIME_RELEVANT",
+        "SECURITY_RELEVANT",
+        "UNKNOWN_IMPACT"
+      ],
+      "component": "contract_fabric",
+      "detail": {
+        "e7_dependency": "contract",
+        "role": "decision"
+      },
+      "dimension": "runtime",
+      "drift": "UNVERIFIED",
+      "outcome": "REVERIFY_REQUIRED",
+      "pipeline": [
+        "CHANGE_DETECTED",
+        "CHANGE_CLASSIFIED"
+      ],
+      "required_actions": [
+        "REVERIFY_E7",
+        "RUN_E4_DIFFERENTIAL",
+        "REESTABLISH_ENVELOPE"
+      ],
+      "reverification_required": true,
+      "severity": "HIGH"
+    },
+    {
+      "after": "72c709d4a89b8b2cff72ad4844dc2f883130169a535cb4d8882c56c34b0e3b12",
+      "authority_change": "",
+      "before": "absent",
+      "change_id": "0445e8b0331a25145f22af8a",
+      "classes": [
+        "SECURITY_RELEVANT",
+        "TRUST_RELEVANT",
+        "UNKNOWN_IMPACT"
+      ],
+      "component": "contract_forecast",
+      "detail": {},
+      "dimension": "runtime",
+      "drift": "UNVERIFIED",
+      "outcome": "REVERIFY_REQUIRED",
+      "pipeline": [
+        "CHANGE_DETECTED",
+        "CHANGE_CLASSIFIED"
+      ],
+      "required_actions": [
+        "REVERIFY_E7",
+        "REVIEW_NEW_COMPONENT",
+        "REESTABLISH_ENVELOPE"
+      ],
+      "reverification_required": true,
+      "severity": "HIGH"
+    },
+    {
+      "after": "60c122fa23197e710a736c398bdec9564e13c61e88890da65aa29167d597d27e",
+      "authority_change": "",
+      "before": "absent",
+      "change_id": "5365da968fa8b0ed7f0fd6b9",
+      "classes": [
+        "SECURITY_RELEVANT",
+        "TRUST_RELEVANT",
+        "UNKNOWN_IMPACT"
+      ],
+      "component": "contract_keys",
+      "detail": {},
+      "dimension": "runtime",
+      "drift": "UNVERIFIED",
+      "outcome": "REVERIFY_REQUIRED",
+      "pipeline": [
+        "CHANGE_DETECTED",
+        "CHANGE_CLASSIFIED"
+      ],
+      "required_actions": [
+        "REVERIFY_E7",
+        "REVIEW_NEW_COMPONENT",
+        "REESTABLISH_ENVELOPE"
+      ],
+      "reverification_required": true,
+      "severity": "HIGH"
+    },
+    {
+      "after": "a3ceaacede98a9c94ae607d89a2400fa4581d7c321ad2afc2453b940b7cdcced",
+      "authority_change": "",
+      "before": "absent",
+      "change_id": "86211e10a2cd44e97abde8ba",
+      "classes": [
+        "SECURITY_RELEVANT",
+        "TRUST_RELEVANT",
+        "UNKNOWN_IMPACT"
+      ],
+      "component": "contract_quorum",
+      "detail": {},
+      "dimension": "runtime",
+      "drift": "UNVERIFIED",
+      "outcome": "REVERIFY_REQUIRED",
+      "pipeline": [
+        "CHANGE_DETECTED",
+        "CHANGE_CLASSIFIED"
+      ],
+      "required_actions": [
+        "REVERIFY_E7",
+        "REVIEW_NEW_COMPONENT",
+        "REESTABLISH_ENVELOPE"
+      ],
+      "reverification_required": true,
+      "severity": "HIGH"
+    },
+    {
+      "after": "7f6ed2d6c8123e7e16344aa74b59813bb8f82c95703edf412c4cfccc6ebd144f",
+      "authority_change": "",
+      "before": "absent",
+      "change_id": "ae45c47ac2c15c83ecaa7701",
+      "classes": [
+        "SECURITY_RELEVANT",
+        "TRUST_RELEVANT",
+        "UNKNOWN_IMPACT"
+      ],
+      "component": "differential_e4",
+      "detail": {},
+      "dimension": "dependencies",
+      "drift": "UNVERIFIED",
+      "outcome": "REVERIFY_REQUIRED",
+      "pipeline": [
+        "CHANGE_DETECTED",
+        "CHANGE_CLASSIFIED"
+      ],
+      "required_actions": [
+        "REVERIFY_E7",
+        "REVIEW_NEW_COMPONENT",
+        "REESTABLISH_ENVELOPE"
+      ],
+      "reverification_required": true,
+      "severity": "HIGH"
+    },
+    {
+      "after": "83a4e2e03877efbfff4e69b52e2d723d9b36357e209038096ea635fb515c7ca8",
+      "authority_change": "",
+      "before": "absent",
+      "change_id": "667c5166a23efac1a1f277c6",
+      "classes": [
+        "SECURITY_RELEVANT",
+        "TRUST_RELEVANT",
+        "UNKNOWN_IMPACT"
+      ],
+      "component": "governance_compiler_e8",
+      "detail": {},
+      "dimension": "dependencies",
+      "drift": "UNVERIFIED",
+      "outcome": "REVERIFY_REQUIRED",
+      "pipeline": [
+        "CHANGE_DETECTED",
+        "CHANGE_CLASSIFIED"
+      ],
+      "required_actions": [
+        "REVERIFY_E7",
+        "REVIEW_NEW_COMPONENT",
+        "REESTABLISH_ENVELOPE"
+      ],
+      "reverification_required": true,
+      "severity": "HIGH"
+    },
+    {
+      "after": "501f2b2f869315b4c441fb935e1e19754f8638932808e38042bf0730649758e4",
+      "authority_change": "",
+      "before": "d187b9339ec0f796c3d80fbe7249a0e93f54c6a7f4ce36782a25e9a4c819904d",
+      "change_id": "0aeae61ff04282d9b41212f8",
+      "classes": [
+        "RUNTIME_RELEVANT",
+        "SECURITY_RELEVANT",
+        "UNKNOWN_IMPACT"
+      ],
+      "component": "openshell",
+      "detail": {
+        "e7_dependency": "openshell",
+        "role": "execution"
+      },
+      "dimension": "tools",
+      "drift": "UNVERIFIED",
+      "outcome": "REVERIFY_REQUIRED",
+      "pipeline": [
+        "CHANGE_DETECTED",
+        "CHANGE_CLASSIFIED"
+      ],
+      "required_actions": [
+        "REVERIFY_E7",
+        "RUN_E4_DIFFERENTIAL",
+        "REESTABLISH_ENVELOPE"
+      ],
+      "reverification_required": true,
+      "severity": "HIGH"
+    },
+    {
+      "after": "36245e92b26514b121b8cb6d91b236a0548ee98c218ba0096a3ebdfd16631947",
+      "authority_change": "",
+      "before": "3033831152b9a0d3521f6f468c72e39eaa0ed6cf2cd19caf9aa4cd495fb6bb9a",
+      "change_id": "a8cf4de23f786ea522f566e4",
+      "classes": [
+        "RUNTIME_RELEVANT",
+        "SECURITY_RELEVANT",
+        "UNKNOWN_IMPACT"
+      ],
+      "component": "rig",
+      "detail": {
+        "e7_dependency": "rig",
+        "role": "decision"
+      },
+      "dimension": "runtime",
+      "drift": "UNVERIFIED",
+      "outcome": "REVERIFY_REQUIRED",
+      "pipeline": [
+        "CHANGE_DETECTED",
+        "CHANGE_CLASSIFIED"
+      ],
+      "required_actions": [
+        "REVERIFY_E7",
+        "RUN_E4_DIFFERENTIAL",
+        "REESTABLISH_ENVELOPE"
+      ],
+      "reverification_required": true,
+      "severity": "HIGH"
+    },
+    {
+      "after": "4a116fb9c1d42b8d7a16bccb0949924b761decc9399ee11d076ae809c1b9f1bf",
+      "authority_change": "",
+      "before": "65c57142e724a81692e409afb0e516a0840ce10de9f5a42af91a07d3baa5ad16",
+      "change_id": "428232259c99f545cccee790",
+      "classes": [
+        "RUNTIME_RELEVANT",
+        "SECURITY_RELEVANT",
+        "UNKNOWN_IMPACT"
+      ],
+      "component": "scitt",
+      "detail": {
+        "e7_dependency": "scitt",
+        "role": "evidence"
+      },
+      "dimension": "tools",
+      "drift": "UNVERIFIED",
+      "outcome": "REVERIFY_REQUIRED",
+      "pipeline": [
+        "CHANGE_DETECTED",
+        "CHANGE_CLASSIFIED"
+      ],
+      "required_actions": [
+        "REVERIFY_E7",
+        "RUN_E4_DIFFERENTIAL",
+        "REESTABLISH_ENVELOPE"
+      ],
+      "reverification_required": true,
+      "severity": "HIGH"
+    }
+  ],
+  "head": "HEAD",
+  "note": "code semantics are not analysed: a non-cosmetic decision-path change is UNKNOWN_IMPACT until E7 is re-run and the E4 differential compares the two versions",
+  "summary": {
+    "CONTAIN": 0,
+    "CONTINUE": 0,
+    "REVERIFY_REQUIRED": 11
+  }
+}

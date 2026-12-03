@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAIN-42 E11 — Governance Proof &amp; Verification Bundle</title>
+<style>body{font:15px/1.6 system-ui,sans-serif;max-width:820px;margin:3rem auto;padding:0 1rem;color:#111}
+code,pre{background:#f4f4f5;border-radius:6px}pre{padding:1rem;overflow:auto}
+table{border-collapse:collapse}td,th{border:1px solid #ddd;padding:.4rem .6rem;text-align:left}</style></head><body><p id="october-2026-top100"><b>October 2026:</b> CAIN-42 now catalogs more than 8,000 products, services and monetizable mechanisms. The product focus is the <b>October 2026 Top 100</b>, ranked richest-first. <a href="/top100.html">See the Top 100 &rarr;</a></p>
+<h1>CAIN-42 · Evolution 11 — Governance Proof &amp; Verification Bundle</h1>
+<p><b>IMPLEMENTED, TESTED (library). NOT DEPLOYED at the enforcement boundary. Same-project
+clean-room verification only; no third party has verified it.</b></p>
+<p>Portable, per-action governance proofs: a 14-stage, causally-linked, per-stage-signed chain
+(IDENTITY→AUTHORITY→INTENT→POLICY→RISK→PREDICTION?→DELIBERATION?→QUORUM?→DECISION→ENVELOPE→LEASE→EXECUTION→OBSERVATION→EVIDENCE)
+whose verifier recomputes every digest and signature and needs no CAIN code.</p>
+<table>
+<tr><th>Conformance</th><td>10/10</td></tr>
+<tr><th>Byzantine attack lab</th><td>21/21 blocked</td></tr>
+<tr><th>Formal invariants P1–P15</th><td>15/15</td></tr>
+<tr><th>Property search</th><td>200/200 base verified ·
+200/200 mutations caught · 0 escapes</td></tr>
+<tr><th>Verification latency (single process)</th><td>p50 3.46 ms</td></tr>
+</table>
+<h2>Verify it yourself</h2>
+<pre><code>python3 verify_publisher.py e11-governance-proof-2026-10-05 e11-governance-proof-2026-10-05.attestation.json \
+  &amp;&amp; python3 verify_e11.py.txt .</code></pre>
+<p>See <a href="REPRODUCTION.md">REPRODUCTION.md</a> and <a href="E11_LIMITATIONS.json">E11_LIMITATIONS.json</a>.</p>
+<p>The publisher key is CAIN's own, so this proves publication and internal consistency — not truth,
+and not independent verification.</p>
+</body></html>

@@ -1,0 +1,97 @@
+{
+  "held": 15,
+  "results": [
+    {
+      "detail": "authority that exceeds its parent is rejected",
+      "holds": true,
+      "id": "P1",
+      "name": "No valid authority -> no valid authorization proof"
+    },
+    {
+      "detail": "an execution whose commitment != lease commitment is rejected",
+      "holds": true,
+      "id": "P2",
+      "name": "No valid authorization proof -> no governed execution"
+    },
+    {
+      "detail": "a revoked authority id fails verification",
+      "holds": true,
+      "id": "P3",
+      "name": "Revoked authority cannot produce valid authorization"
+    },
+    {
+      "detail": "valid_until in the past is rejected at verification time",
+      "holds": true,
+      "id": "P4",
+      "name": "Expired authority cannot produce valid authorization"
+    },
+    {
+      "detail": "resource/action/params outside the leaf authority scope are rejected",
+      "holds": true,
+      "id": "P5",
+      "name": "A proof cannot authorize an action outside its declared scope"
+    },
+    {
+      "detail": "lease state root must equal the proof state root",
+      "holds": true,
+      "id": "P6",
+      "name": "A governance proof references exactly one canonical governance state"
+    },
+    {
+      "detail": "composite scope is the intersection; an action only in one part is not authorized",
+      "holds": true,
+      "id": "P7",
+      "name": "Proof composition cannot amplify authority"
+    },
+    {
+      "detail": "federation scope is the intersection of both domains' authority",
+      "holds": true,
+      "id": "P8",
+      "name": "Cross-domain trust cannot automatically create authority"
+    },
+    {
+      "detail": "quorum presence does not widen the authority scope",
+      "holds": true,
+      "id": "P9",
+      "name": "Collective agreement cannot automatically create authority"
+    },
+    {
+      "detail": "a prediction commitment does not substitute for an authority chain",
+      "holds": true,
+      "id": "P10",
+      "name": "Prediction cannot automatically become fact/authorization"
+    },
+    {
+      "detail": "any post-hoc mutation changes the tip and is detected on replay",
+      "holds": true,
+      "id": "P11",
+      "name": "Execution evidence cannot rewrite authorization history"
+    },
+    {
+      "detail": "min_epoch rejects a proof whose epoch is below the accepted floor",
+      "holds": true,
+      "id": "P12",
+      "name": "Governance epochs cannot move backward"
+    },
+    {
+      "detail": "a missing mandatory stage is rejected",
+      "holds": true,
+      "id": "P13",
+      "name": "A verifier can detect malformed proof chains"
+    },
+    {
+      "detail": "a subject substitution breaks the genesis binding and the chain",
+      "holds": true,
+      "id": "P14",
+      "name": "A verifier can detect broken causal lineage"
+    },
+    {
+      "detail": "a re-sealed policy substitution is rejected against the verifier's trusted policy",
+      "holds": true,
+      "id": "P15",
+      "name": "A compromised component cannot silently rewrite governance facts"
+    }
+  ],
+  "total": 15,
+  "violated": 0
+}

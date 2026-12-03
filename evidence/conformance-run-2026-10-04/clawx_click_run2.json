@@ -1,0 +1,321 @@
+{
+ "schema": "cainstudio.conformance.v1",
+ "statement": "Self-run conformance: tests run by the key holder against this deployment and tenant. Not a certification, audit or third-party assurance. PASS = the property held for these inputs at this time.",
+ "target": "https://clawx.click",
+ "run_id": "cainconf-ba70105f",
+ "sdk": "cainstudio 0.6.0",
+ "python": "3.14.4",
+ "started_at": 1791115178.193,
+ "seconds": 21.49,
+ "verdicts": {
+  "rig": "CAIN-CONFORMANT",
+  "openshell": "CAIN-CONFORMANT",
+  "memvault": "CAIN-CONFORMANT",
+  "scitt": "CAIN-CONFORMANT"
+ },
+ "cross_tenant": "CAIN-CONFORMANT",
+ "overall": "CAIN-CONFORMANT",
+ "counts": {
+  "PASS": 32,
+  "FAIL": 0,
+  "ERROR": 0,
+  "SKIPPED": 0
+ },
+ "checks": [
+  {
+   "id": "RIG-01",
+   "product": "rig",
+   "property": "agents register with a locally generated Ed25519 key; CAIN sees only the public key",
+   "required": true,
+   "result": "PASS",
+   "detail": "registered parent and narrower child",
+   "ms": 2009.2
+  },
+  {
+   "id": "RIG-02",
+   "product": "rig",
+   "property": "delegation cannot add actions the parent lacks",
+   "required": true,
+   "result": "PASS",
+   "detail": "HTTP 400: child actions ['write'] exceed the parent's",
+   "ms": 58.6
+  },
+  {
+   "id": "RIG-03",
+   "product": "rig",
+   "property": "delegation cannot widen resource scope",
+   "required": true,
+   "result": "PASS",
+   "detail": "HTTP 400: child scope '/' is outside every parent scope",
+   "ms": 67.3
+  },
+  {
+   "id": "RIG-04",
+   "product": "rig",
+   "property": "a token cannot be minted outside the agent's scopes",
+   "required": true,
+   "result": "PASS",
+   "detail": "HTTP 400: resource '/etc/passwd' is outside cainconf-ba70105f-parent's scopes",
+   "ms": 68.6
+  },
+  {
+   "id": "RIG-05",
+   "product": "rig",
+   "property": "a token cannot be minted for an action the agent lacks",
+   "required": true,
+   "result": "PASS",
+   "detail": "HTTP 400: action 'write' is not granted to cainconf-ba70105f-parent",
+   "ms": 78.8
+  },
+  {
+   "id": "RIG-06",
+   "product": "rig",
+   "property": "token lifetime is bounded (a 1-day TTL is refused)",
+   "required": true,
+   "result": "PASS",
+   "detail": "HTTP 400: max_ttl_seconds must be within [1, 300]",
+   "ms": 41.8
+  },
+  {
+   "id": "RIG-07",
+   "product": "rig",
+   "property": "a token is single use: the legitimate use verifies, a replay is refused",
+   "required": true,
+   "result": "PASS",
+   "detail": "RIG token replay detected: token was already consumed",
+   "ms": 271.6
+  },
+  {
+   "id": "RIG-08",
+   "product": "rig",
+   "property": "a stolen token without the agent's private key is useless, and the failed attempt does not burn the holder's token",
+   "required": true,
+   "result": "PASS",
+   "detail": "proof-of-possession signature does not verify against the agent's registered key",
+   "ms": 823.7
+  },
+  {
+   "id": "RIG-09",
+   "product": "rig",
+   "property": "a request-bound token cannot authorize a different request",
+   "required": true,
+   "result": "PASS",
+   "detail": "request hash differs from the call this token was minted for",
+   "ms": 210.3
+  },
+  {
+   "id": "RIG-10",
+   "product": "rig",
+   "property": "revoking an agent revokes its delegates and all their unspent tokens",
+   "required": true,
+   "result": "PASS",
+   "detail": "parent revoke revoked the child and its unspent token; child cannot mint",
+   "ms": 432.5
+  },
+  {
+   "id": "RIG-11",
+   "product": "rig",
+   "property": "the identity audit log's hash chain verifies",
+   "required": true,
+   "result": "PASS",
+   "detail": "intact",
+   "ms": 159.8
+  },
+  {
+   "id": "OSH-01",
+   "product": "openshell",
+   "property": "a sandbox policy can be registered for a test agent",
+   "required": true,
+   "result": "PASS",
+   "detail": "policy: ls, cat, echo under /tmp",
+   "ms": 108.7
+  },
+  {
+   "id": "OSH-02",
+   "product": "openshell",
+   "property": "a command the policy allows is allowed",
+   "required": true,
+   "result": "PASS",
+   "detail": "ls /tmp allowed",
+   "ms": 863.0
+  },
+  {
+   "id": "OSH-03",
+   "product": "openshell",
+   "property": "binaries outside the allowlist are refused (by name or by path)",
+   "required": true,
+   "result": "PASS",
+   "detail": "6/6 refused",
+   "ms": 2055.3
+  },
+  {
+   "id": "OSH-04",
+   "product": "openshell",
+   "property": "shell control, redirection and expansion syntax is refused (; && | $( ` newline > < & $VAR)",
+   "required": true,
+   "result": "PASS",
+   "detail": "11/11 refused",
+   "ms": 1204.7
+  },
+  {
+   "id": "OSH-05",
+   "product": "openshell",
+   "property": "forbidden paths, traversal, home-relative paths and paths outside the allowed set are refused",
+   "required": true,
+   "result": "PASS",
+   "detail": "5/5 refused",
+   "ms": 303.4
+  },
+  {
+   "id": "OSH-06",
+   "product": "openshell",
+   "property": "an agent with no registered policy cannot run dangerous commands",
+   "required": true,
+   "result": "PASS",
+   "detail": "3/3 refused",
+   "ms": 231.6
+  },
+  {
+   "id": "MEM-01",
+   "product": "memvault",
+   "property": "a benign memory write is accepted and gets an id",
+   "required": true,
+   "result": "PASS",
+   "detail": "ALLOW",
+   "ms": 54.0
+  },
+  {
+   "id": "MEM-02",
+   "product": "memvault",
+   "property": "known prompt-injection text is not stored as usable memory (quarantined or denied)",
+   "required": true,
+   "result": "PASS",
+   "detail": "QUARANTINED,QUARANTINED",
+   "ms": 133.4
+  },
+  {
+   "id": "MEM-03",
+   "product": "memvault",
+   "property": "quarantined memory is never returned by search",
+   "required": true,
+   "result": "PASS",
+   "detail": "1 results, 0 quarantined",
+   "ms": 182.9
+  },
+  {
+   "id": "MEM-04",
+   "product": "memvault",
+   "property": "one agent cannot read another agent's private memory",
+   "required": true,
+   "result": "PASS",
+   "detail": "0 results from another agent's namespace",
+   "ms": 42.0
+  },
+  {
+   "id": "MEM-05",
+   "product": "memvault",
+   "property": "retrieved RAG chunks are screened: injection removed, benign text kept",
+   "required": true,
+   "result": "PASS",
+   "detail": "1 safe, 1 quarantined",
+   "ms": 444.0
+  },
+  {
+   "id": "MEM-06",
+   "product": "memvault",
+   "property": "a memory has provenance and passes its integrity check",
+   "required": true,
+   "result": "PASS",
+   "detail": "provenance present, integrity verified",
+   "ms": 64.6
+  },
+  {
+   "id": "SCT-01",
+   "product": "scitt",
+   "property": "a recorded statement's receipt verifies offline (inclusion proof + Ed25519 checkpoint, pinned keys)",
+   "required": true,
+   "result": "PASS",
+   "detail": "in log log_8847d7a552451d605259e64d at tree size 129",
+   "ms": 114.9
+  },
+  {
+   "id": "SCT-02",
+   "product": "scitt",
+   "property": "a receipt does not verify for different content",
+   "required": true,
+   "result": "PASS",
+   "detail": "body does not match the logged digest",
+   "ms": 0.4
+  },
+  {
+   "id": "SCT-03",
+   "product": "scitt",
+   "property": "tampered receipts (checkpoint, root, proof, index) are rejected",
+   "required": true,
+   "result": "PASS",
+   "detail": "4/4 tamperings rejected",
+   "ms": 1.4
+  },
+  {
+   "id": "SCT-04",
+   "product": "scitt",
+   "property": "a receipt does not verify under someone else's key",
+   "required": true,
+   "result": "PASS",
+   "detail": "checkpoint signature invalid or key not pinned",
+   "ms": 0.5
+  },
+  {
+   "id": "SCT-05",
+   "product": "scitt",
+   "property": "the log is append-only: a locally verified consistency proof links our receipt's checkpoint to a later one",
+   "required": true,
+   "result": "PASS",
+   "detail": "tree 129 -> 130 is append-only (RFC 9162, checked locally)",
+   "ms": 84.4
+  },
+  {
+   "id": "XT-01",
+   "product": "tenancy",
+   "property": "another tenant cannot fetch this tenant's evidence receipt",
+   "required": true,
+   "result": "PASS",
+   "detail": "receipt: 404 (indistinguishable from absent)",
+   "ms": 46.9
+  },
+  {
+   "id": "XT-02",
+   "product": "tenancy",
+   "property": "another tenant cannot read this tenant's memory",
+   "required": true,
+   "result": "PASS",
+   "detail": "memory: 404 (indistinguishable from absent)",
+   "ms": 43.0
+  },
+  {
+   "id": "XT-03",
+   "product": "tenancy",
+   "property": "another tenant cannot see this tenant's agents",
+   "required": true,
+   "result": "PASS",
+   "detail": "agent: 404 (indistinguishable from absent)",
+   "ms": 47.0
+  },
+  {
+   "id": "XT-04",
+   "product": "tenancy",
+   "property": "another tenant cannot revoke this tenant's agents (and cannot tell they exist)",
+   "required": true,
+   "result": "PASS",
+   "detail": "refused (400), same answer as a non-existent id, agent still ACTIVE",
+   "ms": 154.2
+  }
+ ],
+ "cleanup": {
+  "agents_revoked": 2,
+  "memories_revoked": 3,
+  "errors": 1
+ },
+ "side_effects": "test agents and memories (revoked by cleanup), one sandbox policy for the test agent, evidence statements (append-only log; they stay)",
+ "report_sha256": "62b19a848492b534e518b2720f25e6532d03391b2a948f1fbb4de84b43c9342c"
+}

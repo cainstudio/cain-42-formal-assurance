@@ -1,0 +1,19 @@
+{
+ "by_file": {
+  "tests/test_contract_assurance.py": {
+   "failed": 0,
+   "passed": 64,
+   "skipped": 0
+  }
+ },
+ "failed": 0,
+ "failed_cases": [],
+ "passed": 64,
+ "pytest_exit_code": 0,
+ "pytest_summary": [
+  "============================= 64 passed in 43.03s =============================="
+ ],
+ "seconds": 45.9,
+ "skipped": 0,
+ "total_cases": 64
+}

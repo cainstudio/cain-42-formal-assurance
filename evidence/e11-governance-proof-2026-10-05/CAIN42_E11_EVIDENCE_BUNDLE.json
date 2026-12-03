@@ -1,0 +1,73 @@
+{
+  "attacks": {
+    "blocked": 21,
+    "total": 21
+  },
+  "bundle": "e11-governance-proof-2026-10-05",
+  "classification": {
+    "cryptography": "Ed25519, SHA-256, RFC 6962 Merkle; no custom cryptography",
+    "deployment": "NOT DEPLOYED at the enforcement boundary",
+    "independent_verification": "same-project clean-room only; no third party has verified it",
+    "status": "IMPLEMENTED, TESTED (library)"
+  },
+  "clean_room_verifier": {
+    "checks": 32,
+    "passed": 32,
+    "result": "INTACT",
+    "verifier": "verify_e11.py.txt"
+  },
+  "conformance": {
+    "passed": 10,
+    "total": 10
+  },
+  "generated_ms": 1791167171845,
+  "invariants": {
+    "held": 15,
+    "ids": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9",
+      "P10",
+      "P11",
+      "P12",
+      "P13",
+      "P14",
+      "P15"
+    ],
+    "total": 15
+  },
+  "performance": {
+    "generation": {
+      "max_ms": 57.50346599961631,
+      "mean_ms": 2.6235226487915497,
+      "ops": 200,
+      "p50_ms": 2.310810989001766,
+      "p95_ms": 2.721867000218481,
+      "p99_ms": 3.1413199903909117
+    },
+    "note": "single-process, this machine; Ed25519-dominated; not multi-host",
+    "proof_size_bytes": 9880,
+    "verification": {
+      "max_ms": 5.655582994222641,
+      "mean_ms": 3.5242567441309802,
+      "ops": 400,
+      "p50_ms": 3.461498999968171,
+      "p95_ms": 4.018846026156098,
+      "p99_ms": 5.152081022970378,
+      "throughput_per_sec": 283.74777225448213
+    }
+  },
+  "property_tests": {
+    "base_verified": 200,
+    "escaped": 0,
+    "iterations": 200,
+    "mutations_caught": 200
+  },
+  "schema": "cain42.e11.evidence.v1"
+}

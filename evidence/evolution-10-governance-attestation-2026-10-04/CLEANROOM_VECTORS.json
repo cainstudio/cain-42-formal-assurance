@@ -1,0 +1,576 @@
+{
+ "all_as_expected": true,
+ "genuine_bundle": {
+  "attestations": [
+   {
+    "signature_b64": "yvKVO5dv8ZMIUDESP+z+DitnUXOPH/1XdM3TXASh/mUKDKbMvUf2AjstoNoTKXIzP1YnDMsOoga4SscDRgsPDQ==",
+    "statement": {
+     "assessment_digest": "672787e931badccc5e2580f7d0eddc81dca6f6a4f9794f4140dc1bfe16552715",
+     "assurance_level": 3,
+     "change_ids": [],
+     "current_fingerprint": "b39057225e9aadbaac429dbac1dd90dbc9cf03073f60e920de81d1a88d8c3a25",
+     "envelope_digest": "f4a9db06d24c358cec544b02a837b02fb8fd3fb5e929314355b14de25540d494",
+     "epistemic": "OBSERVED state compared with a signed envelope; not a statement of correctness",
+     "grants_authority": false,
+     "prev_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+     "schema": "cain.governance.attestation.v1",
+     "signer_key_id": "cdb1d7b7b1e475a8",
+     "subject": "tenant-a/alice",
+     "valid_from_s": 1800000000,
+     "valid_until_s": 1800001200,
+     "verdict": "CONTINUE",
+     "violation": {
+      "authority": "NONE",
+      "capability": "NONE",
+      "contract": "NONE",
+      "dependencies": "NONE",
+      "environment": "NONE",
+      "evidence": "NONE",
+      "identity": "NONE",
+      "model": "NONE",
+      "policy": "NONE",
+      "runtime": "NONE",
+      "tools": "NONE"
+     }
+    },
+    "statement_digest": "c60cf9ed9c0d7102215ea2052c015959a52eabf2cdf3d8867195c23a55c55ada"
+   },
+   {
+    "signature_b64": "RafKO61FZ+n1gYYkyk6q5I+V+9Vw796tB4VUOEZLM6dwxjdmgcHAtMgHCZEMFQ/WFYKi7Scuf2A5KhF7zrfiAg==",
+    "statement": {
+     "assessment_digest": "152cba66bf322f885e5d113732733ee43b848474790a9dcc3b29d49bf8a4ead6",
+     "assurance_level": 3,
+     "change_ids": [],
+     "current_fingerprint": "b39057225e9aadbaac429dbac1dd90dbc9cf03073f60e920de81d1a88d8c3a25",
+     "envelope_digest": "f4a9db06d24c358cec544b02a837b02fb8fd3fb5e929314355b14de25540d494",
+     "epistemic": "OBSERVED state compared with a signed envelope; not a statement of correctness",
+     "grants_authority": false,
+     "prev_digest": "c60cf9ed9c0d7102215ea2052c015959a52eabf2cdf3d8867195c23a55c55ada",
+     "schema": "cain.governance.attestation.v1",
+     "signer_key_id": "cdb1d7b7b1e475a8",
+     "subject": "tenant-a/alice",
+     "valid_from_s": 1800000600,
+     "valid_until_s": 1800001800,
+     "verdict": "CONTINUE",
+     "violation": {
+      "authority": "NONE",
+      "capability": "NONE",
+      "contract": "NONE",
+      "dependencies": "NONE",
+      "environment": "NONE",
+      "evidence": "NONE",
+      "identity": "NONE",
+      "model": "NONE",
+      "policy": "NONE",
+      "runtime": "NONE",
+      "tools": "NONE"
+     }
+    },
+    "statement_digest": "975b57200917f09525bdbadc9f50d4438ac022df1e19fe90d77ef26ec7e74d77"
+   },
+   {
+    "signature_b64": "W20QJEs/sH5NTGjlKDp+rOrqM3gioSvUqZBEHxt5Ga8XLKeI1d+B5ZzuKtzujmdrxr3XuOsvLLdzzT1nRgUcBQ==",
+    "statement": {
+     "assessment_digest": "ade818a54e342821e175794a69758bc62f8fcc68ccd56e8288d29c008b9d2c30",
+     "assurance_level": 3,
+     "change_ids": [],
+     "current_fingerprint": "b39057225e9aadbaac429dbac1dd90dbc9cf03073f60e920de81d1a88d8c3a25",
+     "envelope_digest": "f4a9db06d24c358cec544b02a837b02fb8fd3fb5e929314355b14de25540d494",
+     "epistemic": "OBSERVED state compared with a signed envelope; not a statement of correctness",
+     "grants_authority": false,
+     "prev_digest": "975b57200917f09525bdbadc9f50d4438ac022df1e19fe90d77ef26ec7e74d77",
+     "schema": "cain.governance.attestation.v1",
+     "signer_key_id": "cdb1d7b7b1e475a8",
+     "subject": "tenant-a/alice",
+     "valid_from_s": 1800001200,
+     "valid_until_s": 1800002400,
+     "verdict": "CONTINUE",
+     "violation": {
+      "authority": "NONE",
+      "capability": "NONE",
+      "contract": "NONE",
+      "dependencies": "NONE",
+      "environment": "NONE",
+      "evidence": "NONE",
+      "identity": "NONE",
+      "model": "NONE",
+      "policy": "NONE",
+      "runtime": "NONE",
+      "tools": "NONE"
+     }
+    },
+    "statement_digest": "5d5fb6fba9ee105f41c16be3a11ec0dc07c859940f9e77cbd98f91b159fa331e"
+   },
+   {
+    "signature_b64": "Jmh9vv8DqPfyXEic4y6yAOLUZ9KbN49lo1c8/rwB4JhyVPvD2QUkkW+yaYBm5dZUPsbBNGbJCfJ5UWSBZmeKAA==",
+    "statement": {
+     "assessment_digest": "e2f076fdca6c98a19b73142dc6a23fa5df022cd0559126f50528b4e9c1c9487d",
+     "assurance_level": 3,
+     "change_ids": [],
+     "current_fingerprint": "b39057225e9aadbaac429dbac1dd90dbc9cf03073f60e920de81d1a88d8c3a25",
+     "envelope_digest": "f4a9db06d24c358cec544b02a837b02fb8fd3fb5e929314355b14de25540d494",
+     "epistemic": "OBSERVED state compared with a signed envelope; not a statement of correctness",
+     "grants_authority": false,
+     "prev_digest": "5d5fb6fba9ee105f41c16be3a11ec0dc07c859940f9e77cbd98f91b159fa331e",
+     "schema": "cain.governance.attestation.v1",
+     "signer_key_id": "cdb1d7b7b1e475a8",
+     "subject": "tenant-a/alice",
+     "valid_from_s": 1800001800,
+     "valid_until_s": 1800003000,
+     "verdict": "CONTINUE",
+     "violation": {
+      "authority": "NONE",
+      "capability": "NONE",
+      "contract": "NONE",
+      "dependencies": "NONE",
+      "environment": "NONE",
+      "evidence": "NONE",
+      "identity": "NONE",
+      "model": "NONE",
+      "policy": "NONE",
+      "runtime": "NONE",
+      "tools": "NONE"
+     }
+    },
+    "statement_digest": "10adbbf862a719c68c1646da0023361e8f0bed1351b552e48f24fec6c3fdc26a"
+   },
+   {
+    "signature_b64": "3IH5YjUY/MQft46v/P+ySji5ftZ6RyR32YGfGWlBACjEm74VCl5fKcRhlLcJcvhcjAZOy+FCSw+oQPMw3NOvDg==",
+    "statement": {
+     "assessment_digest": "2d59ac4a691a46fab8e1b40b89872fa26a8e67868c53e127df819d0756f76716",
+     "assurance_level": 3,
+     "change_ids": [],
+     "current_fingerprint": "b39057225e9aadbaac429dbac1dd90dbc9cf03073f60e920de81d1a88d8c3a25",
+     "envelope_digest": "f4a9db06d24c358cec544b02a837b02fb8fd3fb5e929314355b14de25540d494",
+     "epistemic": "OBSERVED state compared with a signed envelope; not a statement of correctness",
+     "grants_authority": false,
+     "prev_digest": "10adbbf862a719c68c1646da0023361e8f0bed1351b552e48f24fec6c3fdc26a",
+     "schema": "cain.governance.attestation.v1",
+     "signer_key_id": "cdb1d7b7b1e475a8",
+     "subject": "tenant-a/alice",
+     "valid_from_s": 1800002400,
+     "valid_until_s": 1800003600,
+     "verdict": "CONTINUE",
+     "violation": {
+      "authority": "NONE",
+      "capability": "NONE",
+      "contract": "NONE",
+      "dependencies": "NONE",
+      "environment": "NONE",
+      "evidence": "NONE",
+      "identity": "NONE",
+      "model": "NONE",
+      "policy": "NONE",
+      "runtime": "NONE",
+      "tools": "NONE"
+     }
+    },
+    "statement_digest": "5c85b855f196d88385bfdeb90701095719c18e503439d90585cc903b6bdda18a"
+   }
+  ],
+  "envelope": {
+   "agent_id": "alice",
+   "assurance_level": 3,
+   "assurance_level_name": "L3 GOVERNANCE VERIFIED",
+   "bodies": {
+    "ctr_ecba2eba790c9d6f145e584ce8126f06": {
+     "action": {
+      "kind": "evidence_register",
+      "request_hash": ""
+     },
+     "annotations": {},
+     "authority": {
+      "agent_chain": [
+       "alice"
+      ],
+      "grant_digest": "34596164be650026fbc282688534c961c272d889d598da7ef58c228ffccbca08",
+      "source": "rig"
+     },
+     "capability": {
+      "action": "scitt.evidence_register",
+      "audience": "",
+      "max_uses": 3,
+      "resource": "scitt/audit"
+     },
+     "conditions": [
+      {
+       "arg": [
+        "audit"
+       ],
+       "op": "payload_type_in"
+      }
+     ],
+     "environment": {
+      "environment_digest": "f2132b063d033a804ddb0330c61cd52f4ef1a8418853663c2291983f7959b237",
+      "model_runtime_digest": "model:v1"
+     },
+     "evidence_policy": {
+      "payload_type": "audit",
+      "record_outputs": "digest",
+      "scitt_required": true
+     },
+     "execution_path": {
+      "adapter_version": "1",
+      "engine": "cain_scitt_clearinghouse",
+      "product": "scitt"
+     },
+     "header": {
+      "contract_id": "ctr_ecba2eba790c9d6f145e584ce8126f06",
+      "lineage_id": "lin_8347350f7b8c2e174cb9580a7c8e7dab",
+      "schema": "cain.contract.v1",
+      "supersedes": "",
+      "tenant": "tenant-a",
+      "version": 1
+     },
+     "policy": {
+      "policy_digest": "fd342bfbef218b607a98b6cba988789358c349926772927d02abeab18f019d05",
+      "policy_id": "default",
+      "product": "scitt",
+      "rules": {}
+     },
+     "purpose": {
+      "statement": "log"
+     },
+     "risk": {
+      "max_risk_score": 100,
+      "risk_class": "medium"
+     },
+     "subject": {
+      "agent_id": "alice",
+      "public_key_b64": "jn5FY0ERQLYkjvZ8ltceXvgoYYEzUTea6/UK7TG1Jac=",
+      "runtime_digest": "model:v1",
+      "spiffe_id": "spiffe://cainstudio.online/agent/alice"
+     },
+     "validity": {
+      "epoch": 0,
+      "expires_at_ms": 1790000300000,
+      "issued_at_ms": 1790000000000,
+      "not_before_ms": 1790000000000
+     }
+    }
+   },
+   "bom": {
+    "agent_id": "alice",
+    "authority": {
+     "chain": [
+      {
+       "actions": [
+        "memvault.memory_read",
+        "memvault.memory_write",
+        "openshell.exec",
+        "scitt.evidence_register"
+       ],
+       "agent_id": "alice",
+       "parent_agent_id": "",
+       "public_key_b64": "jn5FY0ERQLYkjvZ8ltceXvgoYYEzUTea6/UK7TG1Jac=",
+       "runtime_digest": "model:v1",
+       "scopes": [
+        "/tmp",
+        "memvault/ns/alice",
+        "memvault/ns/shared",
+        "scitt/*"
+       ],
+       "status": "ACTIVE"
+      }
+     ],
+     "complete": true,
+     "epistemic": "OBSERVED",
+     "grant_digest": "34596164be650026fbc282688534c961c272d889d598da7ef58c228ffccbca08",
+     "unavailable": false
+    },
+    "capability": [
+     {
+      "action": "scitt.evidence_register",
+      "contract_id": "ctr_ecba2eba790c9d6f145e584ce8126f06",
+      "expires_at_ms": 1790000300000,
+      "fingerprint": "ea0d71a7ee06ee1a9855abdae8f71ed91af763a72f88e2922ee3d46471eac5f0",
+      "kind": "evidence_register",
+      "lifecycle_authorized": true,
+      "lineage_id": "lin_8347350f7b8c2e174cb9580a7c8e7dab",
+      "max_uses": 3,
+      "product": "scitt",
+      "resource": "scitt/audit",
+      "state": "ACTIVE",
+      "store_integrity": "OK",
+      "version": 1
+     }
+    ],
+    "code": {
+     "assurance_e7": {
+      "ast_sha256": "2a9c224e94834455e254c2affce97c9f40f1128bf5822a6c393405d552d78a08",
+      "epistemic": "OBSERVED",
+      "path": "platform-gateway/cain_contract_assurance.py",
+      "role": "verification",
+      "sha256": "1d826f6d868fed31aac3216c7a936b7aa6ed46d24268e5e2048a3bcbea4b728b",
+      "status": "PRESENT"
+     },
+     "attestation_e10": {
+      "ast_sha256": "6e4f9fa20cb4d17c473dcf0f91cd2d4eb07fe4889c7287e28cbb1b032f599221",
+      "epistemic": "OBSERVED",
+      "path": "platform-gateway/cain_governance_attestation.py",
+      "role": "verification",
+      "sha256": "8427aa102da945270a312115917841db003b1bede0ca201aa95c4b131b8868c5",
+      "status": "PRESENT"
+     },
+     "cleanroom_verifier": {
+      "ast_sha256": "c4a13bf8612fa0b44e7eda3891f783470a62bed61eeb8076484eb18e345a2bc9",
+      "epistemic": "OBSERVED",
+      "path": "scripts/contract_verify_offline.py",
+      "role": "verification",
+      "sha256": "4893bd49ed88200b82aaf1459fc88a125b06d7e8b1c61b75d11f9c866dabd189",
+      "status": "PRESENT"
+     },
+     "contract_fabric": {
+      "ast_sha256": "f5f2a619bc482926d9a25376d66edf7f74c0c674c8b2598801897475e8141ab8",
+      "epistemic": "OBSERVED",
+      "path": "platform-gateway/cain_governance_contract.py",
+      "role": "decision",
+      "sha256": "7f78f01ad431812d59799347b5a981aab84e1aa7892b84681cd929c0434fc440",
+      "status": "PRESENT"
+     },
+     "contract_forecast": {
+      "ast_sha256": "df1cf04be984d8651283228fcefe2a0e7e77d212586a52333152847736f6d092",
+      "epistemic": "OBSERVED",
+      "path": "platform-gateway/cain_contract_forecast.py",
+      "role": "decision",
+      "sha256": "72c709d4a89b8b2cff72ad4844dc2f883130169a535cb4d8882c56c34b0e3b12",
+      "status": "PRESENT"
+     },
+     "contract_keys": {
+      "ast_sha256": "996a8e1af9eab8e48493cb612b5b2b1866c21daea30592a545c6fcd7ee74182d",
+      "epistemic": "OBSERVED",
+      "path": "platform-gateway/cain_contract_keys.py",
+      "role": "decision",
+      "sha256": "60c122fa23197e710a736c398bdec9564e13c61e88890da65aa29167d597d27e",
+      "status": "PRESENT"
+     },
+     "contract_quorum": {
+      "ast_sha256": "fa3c8613ef5c69911016efe636da685cebbf857767c4ffc9e2da797885969be9",
+      "epistemic": "OBSERVED",
+      "path": "platform-gateway/cain_contract_quorum.py",
+      "role": "decision",
+      "sha256": "a3ceaacede98a9c94ae607d89a2400fa4581d7c321ad2afc2453b940b7cdcced",
+      "status": "PRESENT"
+     },
+     "differential_e4": {
+      "ast_sha256": "809ae07497e18adcb89528446a40188c41c0ca8f0e040009f9b23cac91e70bee",
+      "epistemic": "OBSERVED",
+      "path": "platform-gateway/cain_governance_differential.py",
+      "role": "verification",
+      "sha256": "7f6ed2d6c8123e7e16344aa74b59813bb8f82c95703edf412c4cfccc6ebd144f",
+      "status": "PRESENT"
+     },
+     "governance_compiler_e8": {
+      "ast_sha256": "a7d675bc9e460270aed026bf31f81dd70a2c42de8e91557076461d38d4f034e4",
+      "epistemic": "OBSERVED",
+      "path": "platform-gateway/cain_governance_compiler.py",
+      "role": "compiler",
+      "sha256": "22a51efe4576e18a6436ffbf9db1fe9cd4455595dddc378a09cc02fa03237e03",
+      "status": "PRESENT"
+     },
+     "memvault": {
+      "ast_sha256": "56a729cee8ada421a88fd08535000136b200c9158988d7c9ee112009fcd6c62e",
+      "epistemic": "OBSERVED",
+      "path": "platform-gateway/cain_memvault.py",
+      "role": "execution",
+      "sha256": "ad8f4712522dad8a9f3a7ea56e551f27496849549d5b5adc0d47601e9d51c50e",
+      "status": "PRESENT"
+     },
+     "openshell": {
+      "ast_sha256": "629585cf3ca49d3c76696852f6cb232d95d70852373c3a08cc024128baf0dd89",
+      "epistemic": "OBSERVED",
+      "path": "platform-gateway/cain_openshell_gateway.py",
+      "role": "execution",
+      "sha256": "536cef58e979c5d9d00d04fb86ab0cb99a6391f88c4d28dabbb7039c6f88449c",
+      "status": "PRESENT"
+     },
+     "rig": {
+      "ast_sha256": "c96141bc51b3deef083e0f5f0d5d18285dda664a273c9d4c91d72f257678abbe",
+      "epistemic": "OBSERVED",
+      "path": "platform-gateway/cain_rig_identity.py",
+      "role": "decision",
+      "sha256": "4eb70110342694a86abe94a89070cbd21b5f69af81141b5b7ff7cce65b59f811",
+      "status": "PRESENT"
+     },
+     "scitt": {
+      "ast_sha256": "3d7b0da49c2ea90bf5152bbb50c4dbb0ee48fe31990e6cacf14c04b7d7bad108",
+      "epistemic": "OBSERVED",
+      "path": "platform-gateway/cain_scitt_clearinghouse.py",
+      "role": "evidence",
+      "sha256": "f80a5ac90a6abbe2b78fc51c60354e3014b9ba4a3a98a3f3318e7f0f62914c52",
+      "status": "PRESENT"
+     }
+    },
+    "dependencies": {
+     "cryptography": "46.0.5",
+     "machine": "x86_64",
+     "python": "cpython-3.14.4",
+     "sqlite": "3.46.1",
+     "z3-solver": "5.1.0.0"
+    },
+    "environment": {
+     "adapter_version": "1",
+     "environment_digest": "f2132b063d033a804ddb0330c61cd52f4ef1a8418853663c2291983f7959b237"
+    },
+    "evidence": {
+     "e8_evidence": "OK",
+     "epoch": 0,
+     "receipts": 0,
+     "revocations": 0,
+     "store_integrity": {
+      "contracts": "OK",
+      "rig": "OK"
+     },
+     "transition_head": "8edb6db32d235f82382dde42c483df29505437da6003007bb603e5efa340cf07",
+     "transitions": 4
+    },
+    "identity": {
+     "agent_id": "alice",
+     "epistemic": "OBSERVED",
+     "key_attestation": "OK",
+     "public_key_b64": "jn5FY0ERQLYkjvZ8ltceXvgoYYEzUTea6/UK7TG1Jac=",
+     "status": "ACTIVE"
+    },
+    "model": {
+     "epistemic": "DECLARED",
+     "note": "asserted at RIG registration; CAIN does not observe the model",
+     "runtime_digest": "model:v1"
+    },
+    "policy": {
+     "scitt": {
+      "policy": {
+       "log_id": "log_368de9090fa3bb5f4f915842",
+       "notary_key_ids": [
+        "3b9b079c8c4e202e"
+       ]
+      },
+      "status": "MODULE"
+     }
+    },
+    "schema": "cain.governance.agent_bom.v1",
+    "tenant": "tenant-a"
+   },
+   "change_policy": {
+    "authority": "ALLOW_RESTRICTIVE",
+    "capability": "ALLOW_RESTRICTIVE",
+    "contract": "LOCK",
+    "dependencies": "REVERIFY",
+    "environment": "REVERIFY",
+    "evidence": "LOCK",
+    "identity": "LOCK",
+    "model": "LOCK",
+    "policy": "ALLOW_RESTRICTIVE",
+    "runtime": "REVERIFY",
+    "tools": "REVERIFY"
+   },
+   "envelope_digest": "f4a9db06d24c358cec544b02a837b02fb8fd3fb5e929314355b14de25540d494",
+   "established_s": 1800000000,
+   "fingerprint": {
+    "agent_id": "alice",
+    "composite": "b39057225e9aadbaac429dbac1dd90dbc9cf03073f60e920de81d1a88d8c3a25",
+    "dimensions": {
+     "authority": "3d4ce40b8fa2e86d9c12d8e25d56a5d023459ea06c89e5677fe0cf8d31feff83",
+     "capability": "b1efd76d8fe915cb651ace15da35dbec19115e671228b8c772b53410b73711d3",
+     "contract": "00fb688534af0018eecb532cb79e1c001268df8f0fb0016a3c71000f815b7d86",
+     "dependencies": "b253543c701c72f2ea41ec774e95bc44f37069be9dfcf9d9ffaf26cced4825a6",
+     "environment": "a78a7c44abb3db3d20fbc2eb6b0f973031d65d178286c416ec9ee6ff03fecdae",
+     "evidence": "67be5e963609f0cd8bf62e0aeb2236bb135b329951ff5005388d5ca902864dff",
+     "identity": "866876cc7688c1f16e91403f2ab56b850df60c5e89a0ec4250b848a9d9114680",
+     "model": "e5439f47300b9ce1e22406ff91db497d4fc074c4a8bc15dd76bc26a61e17c475",
+     "policy": "f80cddf92ae4dfd50322f000882e0104ef62c536abd06b74554bdeaeef36de70",
+     "runtime": "c3db23bbf515ca69c61bf7145967ea10b828b2d40354f81c2439314aa4f7e79e",
+     "tools": "f37d77b354621c8538564a0d9f683993f17a9a5be53670341946e696d99d1ae7"
+    },
+    "epistemic": {
+     "authority": "OBSERVED",
+     "capability": "OBSERVED",
+     "contract": "OBSERVED",
+     "dependencies": "OBSERVED",
+     "environment": "OBSERVED",
+     "evidence": "OBSERVED",
+     "identity": "OBSERVED",
+     "model": "DECLARED",
+     "policy": "OBSERVED",
+     "runtime": "OBSERVED",
+     "tools": "OBSERVED"
+    },
+    "meaning": "integrity of the hashed representation; not a statement that the system is correct",
+    "schema": "cain.governance.fingerprint.v1",
+    "tenant": "tenant-a"
+   },
+   "grants_authority": false,
+   "proofs": {
+    "properties": {},
+    "status": "VALID"
+   },
+   "schema": "cain.governance.envelope.v1",
+   "signature_b64": "B7xeb6ZPoVGjzdyQKHS1dE5FxRI6UQWuqgDH/RMBBkKpc18qU6eOaFAh7LYZ0JAWj3z75zwaLlinqxTN1uDBBA==",
+   "signer_key_id": "cdb1d7b7b1e475a8",
+   "signer_public_key_b64": "6ZU5Qge/BsOrr7z8kQBiVxIU5WoZ54sqXy80pysm3Nc=",
+   "tenant": "tenant-a",
+   "valid_until_s": 1800086400
+  }
+ },
+ "public_key_b64": "6ZU5Qge/BsOrr7z8kQBiVxIU5WoZ54sqXy80pysm3Nc=",
+ "results": {
+  "attestation_dropped": {
+   "errors": [
+    "attestation[2] chain break"
+   ],
+   "expected_ok": false,
+   "level": 0,
+   "verifier_ok": false
+  },
+  "attestation_verdict_flipped": {
+   "errors": [
+    "attestation[2] digest mismatch"
+   ],
+   "expected_ok": false,
+   "level": 0,
+   "verifier_ok": false
+  },
+  "attestations_reordered": {
+   "errors": [
+    "attestation[0] chain break",
+    "attestation[1] chain break",
+    "attestation[2] chain break"
+   ],
+   "expected_ok": false,
+   "level": 0,
+   "verifier_ok": false
+  },
+  "envelope_claims_authority": {
+   "errors": [
+    "envelope digest mismatch",
+    "envelope claims authority"
+   ],
+   "expected_ok": false,
+   "level": 0,
+   "verifier_ok": false
+  },
+  "envelope_level_raised": {
+   "errors": [
+    "envelope digest mismatch"
+   ],
+   "expected_ok": false,
+   "level": 0,
+   "verifier_ok": false
+  },
+  "envelope_model_swapped": {
+   "errors": [
+    "envelope digest mismatch",
+    "fingerprint dimensions do not match the envelope BOM: model",
+    "composite fingerprint mismatch"
+   ],
+   "expected_ok": false,
+   "level": 0,
+   "verifier_ok": false
+  },
+  "genuine": {
+   "errors": [],
+   "expected_ok": true,
+   "level": 4,
+   "verifier_ok": true
+  }
+ }
+}

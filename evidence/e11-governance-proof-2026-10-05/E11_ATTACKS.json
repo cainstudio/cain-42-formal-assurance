@@ -1,0 +1,202 @@
+{
+  "blocked": 21,
+  "results": [
+    {
+      "attack": "forged_subject",
+      "blocked": true,
+      "ok": false,
+      "problems": [
+        "BROKEN_LINEAGE:IDENTITY"
+      ]
+    },
+    {
+      "attack": "replayed_nonce",
+      "blocked": true,
+      "ok": false,
+      "problems": [
+        "LEASE_NONCE_REPLAYED"
+      ]
+    },
+    {
+      "attack": "partial_proof",
+      "blocked": true,
+      "ok": false,
+      "problems": [
+        "ALLOW_REQUIRES_FULL_STAGE_SET"
+      ]
+    },
+    {
+      "attack": "stale_proof",
+      "blocked": true,
+      "ok": false,
+      "problems": [
+        "PROOF_EXPIRED"
+      ]
+    },
+    {
+      "attack": "authority_substitution",
+      "blocked": true,
+      "ok": false,
+      "problems": [
+        "ATTENUATION:principal_changed",
+        "AUTHORITY_PRINCIPAL_OR_TENANT_MISMATCH",
+        "DECISION_QUORUM_MISMATCH"
+      ]
+    },
+    {
+      "attack": "authority_amplification",
+      "blocked": true,
+      "ok": false,
+      "problems": [
+        "ATTENUATION:capabilities_exceed_parent",
+        "DECISION_QUORUM_MISMATCH"
+      ]
+    },
+    {
+      "attack": "policy_substitution",
+      "blocked": true,
+      "ok": false,
+      "problems": [
+        "DECISION_QUORUM_MISMATCH",
+        "POLICY_NOT_TRUSTED"
+      ]
+    },
+    {
+      "attack": "identity_substitution",
+      "blocked": true,
+      "ok": false,
+      "problems": [
+        "AUTHORITY:STAGE_SIGNATURE_INVALID:gov:cain",
+        "AUTHORITY:STAGE_SIGNATURE_INVALID:gov:root",
+        "DECISION:STAGE_SIGNATURE_INVALID:gov:cain",
+        "DECISION_QUORUM_MISMATCH",
+        "DELIBERATION:STAGE_SIGNATURE_INVALID:gov:cain",
+        "ENVELOPE:STAGE_SIGNATURE_INVALID:gov:cain"
+      ]
+    },
+    {
+      "attack": "state_root_substitution",
+      "blocked": true,
+      "ok": false,
+      "problems": [
+        "EXECUTION_MISMATCH",
+        "STATE_ROOT_NOT_TRUSTED"
+      ]
+    },
+    {
+      "attack": "epoch_rollback",
+      "blocked": true,
+      "ok": false,
+      "problems": [
+        "AUTHORITY_EPOCH_MISMATCH",
+        "GOVERNANCE_EPOCH_ROLLBACK",
+        "LEASE_BINDING_FAILED",
+        "POLICY_BINDING_FAILED"
+      ]
+    },
+    {
+      "attack": "revocation_bypass",
+      "blocked": true,
+      "ok": false,
+      "problems": [
+        "AUTHORITY_REVOKED"
+      ]
+    },
+    {
+      "attack": "proof_splicing",
+      "blocked": true,
+      "ok": false,
+      "problems": [
+        "AUTHORITY_PRINCIPAL_OR_TENANT_MISMATCH",
+        "DECISION_QUORUM_MISMATCH",
+        "LEAF_SCOPE:tenant_cross"
+      ]
+    },
+    {
+      "attack": "proof_truncation",
+      "blocked": true,
+      "ok": false,
+      "problems": [
+        "ALLOW_REQUIRES_FULL_STAGE_SET"
+      ]
+    },
+    {
+      "attack": "evidence_substitution",
+      "blocked": true,
+      "ok": false,
+      "problems": [
+        "EVIDENCE_MISSING"
+      ]
+    },
+    {
+      "attack": "colluding_signers",
+      "blocked": true,
+      "ok": false,
+      "problems": [
+        "DECISION_QUORUM_MISMATCH",
+        "QUORUM_CLASSES_EXCEED_VOTERS",
+        "QUORUM_DUPLICATE_OR_UNKNOWN_KEYS"
+      ]
+    },
+    {
+      "attack": "malicious_issuer",
+      "blocked": true,
+      "ok": false,
+      "problems": [
+        "UNTRUSTED_ISSUER"
+      ]
+    },
+    {
+      "attack": "scope_escalation",
+      "blocked": true,
+      "ok": false,
+      "problems": [
+        "DECISION_QUORUM_MISMATCH",
+        "ENVELOPE_VIOLATION",
+        "EXECUTION_MISMATCH",
+        "INTENT_BINDING_FAILED",
+        "LEAF_SCOPE:resource_out_of_scope",
+        "OBSERVATION_MISMATCH"
+      ]
+    },
+    {
+      "attack": "execution_mismatch",
+      "blocked": true,
+      "ok": false,
+      "problems": [
+        "EXECUTION_MISMATCH"
+      ]
+    },
+    {
+      "attack": "observation_mismatch",
+      "blocked": true,
+      "ok": false,
+      "problems": [
+        "OBSERVATION_MISMATCH"
+      ]
+    },
+    {
+      "attack": "risk_above_ceiling",
+      "blocked": true,
+      "ok": false,
+      "problems": [
+        "DECISION_QUORUM_MISMATCH",
+        "ENVELOPE_VIOLATION",
+        "PREDICTION_REQUIRED_FOR_HIGH_RISK",
+        "RISK_ABOVE_CEILING"
+      ]
+    },
+    {
+      "attack": "envelope_escape",
+      "blocked": true,
+      "ok": false,
+      "problems": [
+        "DECISION_QUORUM_MISMATCH",
+        "ENVELOPE_VIOLATION",
+        "INTENT_BINDING_FAILED"
+      ]
+    }
+  ],
+  "total": 21,
+  "unblocked": 0
+}

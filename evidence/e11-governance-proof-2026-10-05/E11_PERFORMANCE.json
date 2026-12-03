@@ -1,0 +1,22 @@
+{
+  "generation": {
+    "max_ms": 57.50346599961631,
+    "mean_ms": 2.6235226487915497,
+    "ops": 200,
+    "p50_ms": 2.310810989001766,
+    "p95_ms": 2.721867000218481,
+    "p99_ms": 3.1413199903909117
+  },
+  "note": "single-process, this machine; Ed25519-dominated; not multi-host",
+  "proof_size_bytes": 9880,
+  "schema": "cain.govproof.perf.v1",
+  "verification": {
+    "max_ms": 5.655582994222641,
+    "mean_ms": 3.5242567441309802,
+    "ops": 400,
+    "p50_ms": 3.461498999968171,
+    "p95_ms": 4.018846026156098,
+    "p99_ms": 5.152081022970378,
+    "throughput_per_sec": 283.74777225448213
+  }
+}

@@ -1,0 +1,11 @@
+{
+ "bundle_signature": {
+  "key_class": "EPHEMERAL (private key discarded)",
+  "message": "CAIN/bundle/evolution-10\u001f7d028b7cee2cb38306249d37b3bd785e03329f855b107fe4ce87f421b1bda92e",
+  "proves": "the manifest was not altered after this build; NOT who built it",
+  "public_key_b64": "UZCYFcvlhNyCxQEmKLEE/fC94LNcNV3JGRLM8vNT4/M=",
+  "signature_b64": "KQKLg5lz/KNdMLbwWYcdfnGsFpdesWO8wWHIOyzGLdFtFD4194LdbA4bNdsaf8Q4Ua6frCTJkIg8fYhLi5zfBQ=="
+ },
+ "manifest_sha256": "7d028b7cee2cb38306249d37b3bd785e03329f855b107fe4ce87f421b1bda92e",
+ "publisher_attestation": "see _publisher/ (pinned long-lived publisher key, clean-worktree attestation)"
+}

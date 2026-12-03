@@ -1,0 +1,96 @@
+{
+  "host": {
+    "python": "3.14.4",
+    "machine": "x86_64",
+    "cpus": 4
+  },
+  "real": [
+    {
+      "agents": 10,
+      "setup_s": 0.18,
+      "agent_bom_ms_p50": 2.327,
+      "agent_bom_ms_p99": 3.645,
+      "assess_ms_p50": 9.714,
+      "assess_ms_p99": 31.358,
+      "assess_sampled": 10,
+      "sweep_all_agents_s": 0.02,
+      "max_rss_mb": 83
+    },
+    {
+      "agents": 100,
+      "setup_s": 1.8,
+      "agent_bom_ms_p50": 3.939,
+      "agent_bom_ms_p99": 96.397,
+      "assess_ms_p50": 5.57,
+      "assess_ms_p99": 38.067,
+      "assess_sampled": 100,
+      "sweep_all_agents_s": 0.6,
+      "max_rss_mb": 105
+    },
+    {
+      "agents": 1000,
+      "setup_s": 21.11,
+      "agent_bom_ms_p50": 13.426,
+      "agent_bom_ms_p99": 75.645,
+      "assess_ms_p50": 15.368,
+      "assess_ms_p99": 121.156,
+      "assess_sampled": 200,
+      "sweep_all_agents_s": 16.15,
+      "max_rss_mb": 599
+    }
+  ],
+  "pure": [
+    {
+      "agents": 10,
+      "fingerprint_total_s": 0.003,
+      "fingerprint_us_each": 255.9,
+      "detect_unchanged_us_each": 32.5,
+      "assess_us_each": 2546.8,
+      "assess_sampled": 10,
+      "distinct_fingerprints": 1,
+      "max_rss_mb": 599
+    },
+    {
+      "agents": 100,
+      "fingerprint_total_s": 0.028,
+      "fingerprint_us_each": 281.8,
+      "detect_unchanged_us_each": 23.6,
+      "assess_us_each": 1591.0,
+      "assess_sampled": 100,
+      "distinct_fingerprints": 1,
+      "max_rss_mb": 599
+    },
+    {
+      "agents": 1000,
+      "fingerprint_total_s": 0.222,
+      "fingerprint_us_each": 222.4,
+      "detect_unchanged_us_each": 16.6,
+      "assess_us_each": 1674.7,
+      "assess_sampled": 1000,
+      "distinct_fingerprints": 1,
+      "max_rss_mb": 603
+    },
+    {
+      "agents": 10000,
+      "fingerprint_total_s": 2.822,
+      "fingerprint_us_each": 282.2,
+      "detect_unchanged_us_each": 18.9,
+      "assess_us_each": 1359.9,
+      "assess_sampled": 1000,
+      "distinct_fingerprints": 1,
+      "max_rss_mb": 746
+    },
+    {
+      "agents": 100000,
+      "fingerprint_total_s": 27.84,
+      "fingerprint_us_each": 278.4,
+      "detect_unchanged_us_each": 15.6,
+      "assess_us_each": 1861.9,
+      "assess_sampled": 1000,
+      "distinct_fingerprints": 1,
+      "max_rss_mb": 2008
+    }
+  ],
+  "not_run": [],
+  "system_bom_with_e7_check_s": 0.68
+}

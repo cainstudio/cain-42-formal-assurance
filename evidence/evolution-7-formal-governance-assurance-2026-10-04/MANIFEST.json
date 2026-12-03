@@ -1,0 +1,53 @@
+{
+ "bundle": "evolution-7-formal-governance-assurance-2026-10-04",
+ "files": {
+  "ASSURANCE_ARTIFACTS.json": {
+   "bytes": 6943,
+   "sha256": "91529b1588abbc03f0aa177f8ae0a2a22749dd6491cf016ba2df7a727697be03"
+  },
+  "ASSURANCE_STATUS_AT_BUILD.json": {
+   "bytes": 1105,
+   "sha256": "07a14a3e720254d5b973c1c01897b4d78d0aadad31b127eafe180a76fae05e92"
+  },
+  "BASELINE.json": {
+   "bytes": 4792,
+   "sha256": "3f330fe805af15a23db20d292a4eb65a171e3c468329f4d6d41bc4c363d3bd19"
+  },
+  "COUNTEREXAMPLE_CORPUS.json": {
+   "bytes": 10972,
+   "sha256": "6e03f4cd34b930067589a8fe2d769d11493fbc6a78186f156698b1c5f6242cff"
+  },
+  "E7_CLAIMS.json": {
+   "bytes": 1894,
+   "sha256": "9f19cc6c452dd71157113526f897e6713a448e3107fed303cb14554db4f802d3"
+  },
+  "LIMITATIONS.md": {
+   "bytes": 442,
+   "sha256": "c8a5b0ded730fe7861ef5dd3b9eeb9947e7521d13c5fbda759e5a15c9ad35308"
+  },
+  "PROPERTY_REGISTRY.json": {
+   "bytes": 3044,
+   "sha256": "cc3dcf2f51ed4aa6ce3b4b7cab39748d95880259dc5d86a934b551ea51968085"
+  },
+  "RESULTS.json": {
+   "bytes": 9270,
+   "sha256": "173023e9f409027b41b6254a1e0ea7e030dbb611d614c6841104c808a5b6a228"
+  },
+  "TEST_RESULTS.json": {
+   "bytes": 351,
+   "sha256": "21c7f213b9087d083e75b5f09da36fc8b59971a6c0f5ee56849c3560815bc625"
+  }
+ },
+ "git_head": "2069cb51da6e99a0f920b09b364625a120e838ce",
+ "schema": "cain.bundle.manifest.v1",
+ "source_commitments_sha256": {
+  "platform-gateway/cain_contract_assurance.py": "1d826f6d868fed31aac3216c7a936b7aa6ed46d24268e5e2048a3bcbea4b728b",
+  "platform-gateway/cain_governance_contract.py": "eab0641ecd82a2f6226efb69e19efde2aef3713369e05f07c5b8af9e003cd15d",
+  "platform-gateway/cain_rig_identity.py": "4eb70110342694a86abe94a89070cbd21b5f69af81141b5b7ff7cce65b59f811",
+  "scripts/contract_assurance_check.py": "e5bcd9669d81db60e4a5f7f2378cf29780e798c921d4622940a8f178583032af",
+  "scripts/contract_verify_offline.py": "4893bd49ed88200b82aaf1459fc88a125b06d7e8b1c61b75d11f9c866dabd189",
+  "tests/test_contract_assurance.py": "f59646e3f61b9bf9e8d39a3d1cae7bdc33d8c89023784c35f6e23eaf69fd8ae1"
+ },
+ "source_published": false,
+ "sources_uncommitted_at_build": []
+}

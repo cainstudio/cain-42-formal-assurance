@@ -1,0 +1,15 @@
+{
+ "errors": 0,
+ "failed": 3,
+ "failed_tests": [
+  "tests/test_external_trust.py::test_e11_and_e12_documents_pass_the_claim_guard (fixed in 7a2ce44, 65/65 after)",
+  "tests/test_public_sdk_is_thin.py::test_sdk_imports_only_stdlib_itself_and_optional_langchain (pre-existing; SDK _ed25519.py imports cryptography; owner decision)",
+  "tests/test_public_sdk_is_thin.py::test_sdk_is_small (pre-existing; SDK 4,301 lines vs 2,000 limit)"
+ ],
+ "open_failures": 2,
+ "passed": 2568,
+ "run": "2026-10-04, after E11/E12/E13 commits; 34 four-product governance test files, one file per process, each with its own scratch data directory",
+ "skipped": 1,
+ "source": "docs/ip/evolution11/EVOLUTION_11_FINAL_REPORT.md section 19a (commit 7a2ce44), copied, not re-run in this build",
+ "tests": 2572
+}

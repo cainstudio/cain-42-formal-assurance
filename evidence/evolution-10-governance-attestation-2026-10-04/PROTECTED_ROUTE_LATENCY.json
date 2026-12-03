@@ -1,0 +1,29 @@
+{
+ "results": {
+  "HIGH_ASSURANCE": {
+   "n": 60,
+   "p50_ms": 64.94,
+   "p95_ms": 98.34,
+   "p99_ms": 108.94
+  },
+  "MONITORING": {
+   "n": 60,
+   "p50_ms": 37.04,
+   "p95_ms": 45.15,
+   "p99_ms": 67.25
+  },
+  "OBSERVATION": {
+   "n": 60,
+   "p50_ms": 45.99,
+   "p95_ms": 68.66,
+   "p99_ms": 196.49
+  },
+  "PROTECTED": {
+   "n": 60,
+   "p50_ms": 55.08,
+   "p95_ms": 93.1,
+   "p99_ms": 113.39
+  }
+ },
+ "what": "GovernanceContractFabric.invoke() end to end (decide, receipt, SCITT log, E8 commit, outcome receipt) on one host, per E10 mode; temp-dir stores"
+}

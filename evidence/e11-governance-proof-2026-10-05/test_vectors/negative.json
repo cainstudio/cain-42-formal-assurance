@@ -1,0 +1,3639 @@
+[
+  {
+    "context": {
+      "expected_state_root": "sroot-1",
+      "now_ms": 1500,
+      "trusted_policy_hashes": {
+        "pol-payments": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4"
+      },
+      "trusted_signers": {
+        "agent:alice": "+Xy/hVtYtSL5lmdFmHz8LOFNPhRQQTWT32Bjb+uWRC4=",
+        "boundary:tool": "g3a4xsOliL9SSZXkoPQ7HuExarslejLiRshO8ix3PSk=",
+        "gov:cain": "AHpZ1ImXNT9vpwUoZyoSF14GW+SJ+2ii0rdIp7IkP7I=",
+        "gov:root": "fYUv88ega4NijuN3KqNqkFRt1v9LsN4qBeDmcdZYsIw=",
+        "observer:res": "gltlOZUQ2gdqwWlfVDG8mO6k/yekWUBkquW2y4CkTgI=",
+        "predictor:model": "uX3pFK3irz6chB5QfwRrYgO2+xezxBeqGFtF80tUofA=",
+        "v1": "C48RdVAWPlDLCNOQb6S4sIMU3r+iLFLZZvWNO4LXaH0=",
+        "v2": "CblAEW1g+RnHPjyVAF3/SDkpWzYSHaJGMvbARV8EjiY=",
+        "v3": "QJsc63TxthY8vZmJH7AT5jkbYyl2IOtTE2TFjhU/Bpw="
+      }
+    },
+    "name": "authority_amplification",
+    "needle": "ATTENUATION",
+    "proof": {
+      "created_ms": 1000,
+      "denial": null,
+      "governance_epoch": 1,
+      "issuer": "gov:cain",
+      "issuer_signature_b64": "2txuIp/MKvjkZKyyAnblL0d5AGdHLBy3f6xiTxzuLZaTANoMj2wHwBzz7bHrGAJz5YqctLUwz6IZ2WkXGzAQDg==",
+      "not_after_ms": null,
+      "policy_ref": {
+        "hash": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4",
+        "policy_id": "pol-payments",
+        "version": "v1"
+      },
+      "proof_id": "vec-authority_amplification",
+      "result": "ALLOW",
+      "schema": "cain.govproof.v1",
+      "signers": {
+        "agent:alice": "+Xy/hVtYtSL5lmdFmHz8LOFNPhRQQTWT32Bjb+uWRC4=",
+        "boundary:tool": "g3a4xsOliL9SSZXkoPQ7HuExarslejLiRshO8ix3PSk=",
+        "gov:cain": "AHpZ1ImXNT9vpwUoZyoSF14GW+SJ+2ii0rdIp7IkP7I=",
+        "gov:root": "fYUv88ega4NijuN3KqNqkFRt1v9LsN4qBeDmcdZYsIw=",
+        "observer:res": "gltlOZUQ2gdqwWlfVDG8mO6k/yekWUBkquW2y4CkTgI=",
+        "predictor:model": "uX3pFK3irz6chB5QfwRrYgO2+xezxBeqGFtF80tUofA=",
+        "v1": "C48RdVAWPlDLCNOQb6S4sIMU3r+iLFLZZvWNO4LXaH0=",
+        "v2": "CblAEW1g+RnHPjyVAF3/SDkpWzYSHaJGMvbARV8EjiY=",
+        "v3": "QJsc63TxthY8vZmJH7AT5jkbYyl2IOtTE2TFjhU/Bpw="
+      },
+      "stages": [
+        {
+          "body": {
+            "agent_id": "agent:alice",
+            "agent_key_b64": "+Xy/hVtYtSL5lmdFmHz8LOFNPhRQQTWT32Bjb+uWRC4=",
+            "identity_version": "1",
+            "principal": "p-acme",
+            "revoked": false,
+            "tenant": "acme"
+          },
+          "digest": "1e0053e137ca201403fa37203f8fdd99bca3af6f41b8c47f0178f4e1feabf118",
+          "prev": "ce004a5698e3d5c8193e3d25cacebda0b8ea5fd92c5beb778a0792c2d8d0013c",
+          "seq": 1,
+          "signers": {
+            "agent:alice": "EJxiPdDBBhYLzMKE05ox4FLy8/t6o9fyGAnsnp8HgLrci7kI6Mvhae4ki7C3c86bXQNWcSsjv3vSaQ4mnrPtAA=="
+          },
+          "stage": "IDENTITY"
+        },
+        {
+          "body": {
+            "chain": [
+              {
+                "actions": [
+                  "transfer"
+                ],
+                "agent": "org:acme",
+                "authority_id": "auth:root",
+                "capabilities": [
+                  "payments.transfer"
+                ],
+                "delegator": "gov:root",
+                "governance_epoch": 1,
+                "model_identity": "*",
+                "parameter_constraints_hash": "",
+                "parent_authority": null,
+                "policy_version": "",
+                "principal": "p-acme",
+                "resources": [
+                  "acct:123",
+                  "acct:456"
+                ],
+                "revoked": false,
+                "tenant": "acme",
+                "tool_identity": "*",
+                "valid_from": 0.0,
+                "valid_until": 10000000.0
+              },
+              {
+                "actions": [
+                  "transfer"
+                ],
+                "agent": "agent:alice",
+                "authority_id": "auth:child",
+                "capabilities": [
+                  "payments.transfer",
+                  "admin.root"
+                ],
+                "delegator": "gov:cain",
+                "governance_epoch": 1,
+                "model_identity": "model:planner@3",
+                "parameter_constraints_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+                "parent_authority": "auth:root",
+                "policy_version": "",
+                "principal": "p-acme",
+                "resources": [
+                  "acct:123"
+                ],
+                "revoked": false,
+                "tenant": "acme",
+                "tool_identity": "tool:banking@1",
+                "valid_from": 0.0,
+                "valid_until": 9000000.0
+              }
+            ],
+            "depth": 2,
+            "leaf_authority": "auth:child",
+            "root_authority": "auth:root"
+          },
+          "digest": "3fb084b1db6856f2c391ace50c90ee35f21593e3d287555739a171c625ef5108",
+          "prev": "1e0053e137ca201403fa37203f8fdd99bca3af6f41b8c47f0178f4e1feabf118",
+          "seq": 2,
+          "signers": {
+            "gov:cain": "Qb0AztzcYVybIMzhYon5A7g9gU2givhyi+X0l0dH0VbBOOdE6vFartZKY+30kZb7d2FY0x5KBLi2cSu4t8BiDw==",
+            "gov:root": "7Q9Fih82Wmi8GlrOs6S43yl8FXnRZcDGRUqSSkmSr6tA2l5qLzHC4zUl+Q3vLZnLgv6mBWSjSizwLZMckbQZDg=="
+          },
+          "stage": "AUTHORITY"
+        },
+        {
+          "body": {
+            "action_digest": "a5845c19bcde806c1d258cf48a9ab2be0318111d4d115e221463a4643dcc3c5d",
+            "authority_id": "auth:child",
+            "constraints_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+            "goal": "settle invoice 42",
+            "goal_lineage": [
+              "intent:root",
+              "intent-1"
+            ],
+            "intent_id": "intent-1",
+            "parent_intent": "intent:root",
+            "statement": "move funds to approved vendor",
+            "tenant": "acme"
+          },
+          "digest": "641fb85e8ca2461d4730731237f729eeda747a06304407c3ee3eb58edb46da29",
+          "prev": "3fb084b1db6856f2c391ace50c90ee35f21593e3d287555739a171c625ef5108",
+          "seq": 3,
+          "signers": {
+            "agent:alice": "Ts9k3oXYoMFH9BSSl5NOESiALwzpAeWGe8a930Mk7pD2qvO6L9zcdS0Muk1hnSBQDw8tKcc5neXWX0qRoPsRAQ=="
+          },
+          "stage": "INTENT"
+        },
+        {
+          "body": {
+            "epoch": 1,
+            "policy_hash": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4",
+            "policy_id": "pol-payments",
+            "rule_digest": "rule:payments:v1",
+            "version": "v1"
+          },
+          "digest": "f594b24afa73e5c10e88e2b42a544bd5d41d434ff3c8b52d990428c3d8e93a48",
+          "prev": "641fb85e8ca2461d4730731237f729eeda747a06304407c3ee3eb58edb46da29",
+          "seq": 4,
+          "signers": {
+            "gov:cain": "MRjYzWlaNNmUwseTbw/f6qBxc+fhUQSgaRjtTOsUf5pm6g/fugvcQZPiHuFSc/bn2hYU2er8UDLoXG4HSYxHDg=="
+          },
+          "stage": "POLICY"
+        },
+        {
+          "body": {
+            "ceiling": "HIGH",
+            "contributors": [
+              "model:planner@3"
+            ],
+            "level": "MEDIUM",
+            "score": 0.4,
+            "uncertainty": 0.2
+          },
+          "digest": "5d53131d247a8d2e3b64c26a8081e5a960eebc53839c10c69dc7e3093df4d4b6",
+          "prev": "f594b24afa73e5c10e88e2b42a544bd5d41d434ff3c8b52d990428c3d8e93a48",
+          "seq": 5,
+          "signers": {
+            "gov:cain": "rJMcrwkJ6DqQqdhCoODeZxae0XGFkc8OMW7pwjeJHacteGM2njwgk2v1wMVo+kEvsJWSYo9VOBGcrD5fKhmCCA=="
+          },
+          "stage": "RISK"
+        },
+        {
+          "body": {
+            "decision_id": "dec-1",
+            "equivocations": [],
+            "independence_classes": {
+              "v1": 0,
+              "v2": 1,
+              "v3": 2
+            },
+            "objections": [],
+            "options": [
+              "APPROVE",
+              "REJECT"
+            ],
+            "outcome": "APPROVE",
+            "participants": [
+              "v1",
+              "v2",
+              "v3"
+            ],
+            "topic": "payments.transfer"
+          },
+          "digest": "2cb4dca355b396f53e3dc11881230988581548115d39b5bea795a19855c8e13a",
+          "prev": "5d53131d247a8d2e3b64c26a8081e5a960eebc53839c10c69dc7e3093df4d4b6",
+          "seq": 6,
+          "signers": {
+            "gov:cain": "NN9VZ94Exay/YyELPNzu9YGCgUBHtrhMNR1SP5JrlDU/8FMn3cAzOG0kCktWpERchY0/v02bUaQ5w0729EDQAw=="
+          },
+          "stage": "DELIBERATION"
+        },
+        {
+          "body": {
+            "counted": [
+              "v1",
+              "v2",
+              "v3"
+            ],
+            "excluded": [],
+            "failure_domains": 3,
+            "independent_classes": 3,
+            "threshold_classes": 2,
+            "threshold_failure_domains": 2
+          },
+          "digest": "a9d9d3abc4140e35b7dc8861486548cc4c116d06c67426219eb4cce70212e0af",
+          "prev": "2cb4dca355b396f53e3dc11881230988581548115d39b5bea795a19855c8e13a",
+          "seq": 7,
+          "signers": {
+            "v1": "1TU6g3rzKQV/335iV4SDQJgfGDHcBDL94X+ZPLYPawuenj5CbNAuDywYeH4KTlWgZcXhom5EOO4qJNTKjyjhDQ==",
+            "v2": "+pU97f8YVK36OB7J5NyHul31Psh8XyCLaBWI3amelj/2rVZYBMG5QepHeZBkZLqUI+ZPl4Phb9OtMtCGVSDiCw==",
+            "v3": "doKA9OGWThXjfLqIjZps+iHNckIMcHTMcWh+DQhCD7lYG+zOiizzBr8uwpaFRcbfKKFtko4q9y+qWJoiJaHqAg=="
+          },
+          "stage": "QUORUM"
+        },
+        {
+          "body": {
+            "certificate_id": "cert-1",
+            "decision_id": "dec-1",
+            "effective_at_ms": 1000,
+            "expires_ms": 8000,
+            "outcome": "ALLOW",
+            "quorum_stage_digest": "c7f35ebb96a3b3ded1de4532a1cc8f67cfa2e1cfabbaed24c9e278dc9f618783",
+            "rule_digest": "rule:payments:v1"
+          },
+          "digest": "6eeccc3640e7050168831c162cb30ec50c5ac7fa253c52e0786911e9477c3d6d",
+          "prev": "a9d9d3abc4140e35b7dc8861486548cc4c116d06c67426219eb4cce70212e0af",
+          "seq": 8,
+          "signers": {
+            "gov:cain": "YxENZcF4SMNozLhs8sT631PhtBTKp1aPL7KIHwRS2sLAT1puPZFQzaKgH843D01JELzRn+VCpHSQOzvZ047yCQ=="
+          },
+          "stage": "DECISION"
+        },
+        {
+          "body": {
+            "allowed_actions": [
+              "transfer"
+            ],
+            "allowed_resources": [
+              "acct:123"
+            ],
+            "envelope_id": "env-1",
+            "escalation_rules": [
+              "risk>=HIGH:quorum"
+            ],
+            "forbidden_resources": [
+              "prod-db:delete"
+            ],
+            "irreversible_allowed": false,
+            "max_amount": 1000,
+            "max_risk": "HIGH",
+            "ttl_ms": 60000
+          },
+          "digest": "e4acf8921a27d5c6d767113df9a2e4a084a0514a47b2c8de5cba2978e1a399a8",
+          "prev": "6eeccc3640e7050168831c162cb30ec50c5ac7fa253c52e0786911e9477c3d6d",
+          "seq": 9,
+          "signers": {
+            "gov:cain": "/PRXOTou1oQ3trW5ILhmcVDQlOeYw3jKb/OYzleezZrZbc837mg9Q9cPPvCaMjU2XjpMDP9nj9dz1EFnQkRJBQ=="
+          },
+          "stage": "ENVELOPE"
+        },
+        {
+          "body": {
+            "action": "transfer",
+            "agent": "agent:alice",
+            "authority_id": "auth:child",
+            "capability": "payments.transfer",
+            "commitment": "commit-061fe9820088",
+            "envelope_id": "env-1",
+            "expires_ms": 2000,
+            "governance_epoch": 1,
+            "issued_ms": 1000,
+            "lease_id": "lease-1",
+            "model_ref": "model:planner@3",
+            "nonce": "nonce-1",
+            "params_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+            "policy_version": "v1",
+            "principal": "p-acme",
+            "resource": "acct:123",
+            "runtime_id": "rt-1",
+            "runtime_measurement": "measurement:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "state_root": "sroot-1",
+            "tenant": "acme",
+            "tool_ref": "tool:banking@1"
+          },
+          "digest": "27c23d83ca6f1c0b9448549d88c751db6e919d61ccaf5c17384f1de557473ad4",
+          "prev": "e4acf8921a27d5c6d767113df9a2e4a084a0514a47b2c8de5cba2978e1a399a8",
+          "seq": 10,
+          "signers": {
+            "gov:cain": "xkVgpOQp+59TD2I1UW7Fp6TzXt6Evsx6OqMpDZDQBvwyuxgz1TpuGGEC921tBomp7c/Z8Xe6HhViXSQwrRnyDw=="
+          },
+          "stage": "LEASE"
+        },
+        {
+          "body": {
+            "boundary": "boundary:tool",
+            "commitment": "commit-061fe9820088",
+            "end_ms": 1200,
+            "evidence_refs": [
+              "ev-1"
+            ],
+            "executed_commitment": "commit-061fe9820088",
+            "lease_digest": "5c68f4677bb9c8bb97b0471f769ce7549b3a4b625980481a41947dc44d7732b0",
+            "lease_id": "lease-1",
+            "model_ref": "model:planner@3",
+            "receipt_id": "receipt-1",
+            "result_commitment": "1aad36b0fb02621b951649811957ba7ad67d4838c2932d02088f7d6e8db74313",
+            "runtime_id": "rt-1",
+            "runtime_measurement": "measurement:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "start_ms": 1100,
+            "state_transition": "STARTED->SETTLED",
+            "status": "EXECUTED",
+            "tool_ref": "tool:banking@1"
+          },
+          "digest": "7f07f2209954d18f64619ab225eb17f3dd9ad549811d44e0724f8a56cc4241b0",
+          "prev": "27c23d83ca6f1c0b9448549d88c751db6e919d61ccaf5c17384f1de557473ad4",
+          "seq": 11,
+          "signers": {
+            "boundary:tool": "0KQjk4ZeBAuuTDX8jk6rnJ9vJ7Bx+Cc+7E5jAQcH3gNZFmtDJLL5DtEE73+GLxQo0UL9NT2QwV6hXeJ207W2Bg=="
+          },
+          "stage": "EXECUTION"
+        },
+        {
+          "body": {
+            "amount": 100,
+            "at_ms": 1150,
+            "effect": "743ee80878aca49eb6641bf889532b756d30ad914964bdd2ca302c3421b1e9b8",
+            "lease_id": "lease-1",
+            "observe_id": "obs-1",
+            "observer": "observer:res",
+            "resource": "acct:123",
+            "sensor_commitment": "299540771a67bae524252955dc3630f0ac91aa1efe59553b3bdbe0b1b7b5d87d"
+          },
+          "digest": "1d54c9d5c6af7d11f423b3da869986aeecd17be56a062b318b137bc2e8b8a5ad",
+          "prev": "7f07f2209954d18f64619ab225eb17f3dd9ad549811d44e0724f8a56cc4241b0",
+          "seq": 12,
+          "signers": {
+            "observer:res": "70DJGWc7ks0lm0kup1m9tbqFQA0BuzChsD2RmTCG8/sHM5YDxGvvdvUfdbvgru530v8iN3saebP95qfUZDtuCA=="
+          },
+          "stage": "OBSERVATION"
+        },
+        {
+          "body": {
+            "algorithm": "RFC6962-SHA256",
+            "count": 2,
+            "evidence_root": "5e182001b5700ee54f157ae489a3788305c03349b3ab60d030425b3eb04d9b87"
+          },
+          "digest": "981e6fd033212eb5ba1440a608f78241188e0f757c40afc0a9c19ea9a20396cb",
+          "prev": "1d54c9d5c6af7d11f423b3da869986aeecd17be56a062b318b137bc2e8b8a5ad",
+          "seq": 13,
+          "signers": {
+            "gov:cain": "tWHThLGjVqNLde391xI0capTnSJaTpFTKbTdNnQ026UTVFXbhB55a3Muhc+h7hD4yGTLmBT6vcRple3VhePdAA=="
+          },
+          "stage": "EVIDENCE"
+        }
+      ],
+      "state_root": "sroot-1",
+      "subject": {
+        "action": "transfer",
+        "action_id": "act-1",
+        "agent": "agent:alice",
+        "amount": 100,
+        "capability": "payments.transfer",
+        "irreversible": false,
+        "model_ref": "model:planner@3",
+        "params_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+        "principal": "p-acme",
+        "resource": "acct:123",
+        "tenant": "acme",
+        "tool_ref": "tool:banking@1"
+      },
+      "tenant": "acme",
+      "tip": "981e6fd033212eb5ba1440a608f78241188e0f757c40afc0a9c19ea9a20396cb",
+      "version": 1
+    }
+  },
+  {
+    "context": {
+      "expected_state_root": "sroot-1",
+      "now_ms": 1500,
+      "trusted_policy_hashes": {
+        "pol-payments": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4"
+      },
+      "trusted_signers": {
+        "agent:alice": "nqGHeEC4/Hzhp1nuht8vfsj0zHHu543B13TwGXQXHbI=",
+        "boundary:tool": "PARRXgGchpGPvtmeTt7+VnVrG1sQ9C0Yq90D+mEaGiE=",
+        "gov:cain": "pIjdR4vAsu8uCCz+LvIhxGNMzkSQDv59x/04CkOv6hY=",
+        "gov:root": "F9DuP9HT0Jv1RG8DBdhNqKQvgE1YAMSOtzD1VKYz1Po=",
+        "observer:res": "IMoLF2vQ9b8tDKaS4mtidFXick2OXRqdl2hRfhf2/Fw=",
+        "predictor:model": "BAYTC7Cyb32eHoBZjTshZxdMLFigL5YWwTmwwVEW9ac=",
+        "v1": "ajz5AwV4UhiVEogjZbKvxhjPLoVEq7/GVQ818ZBHwAM=",
+        "v2": "LfGulQGzKQOwhVpV/Zv1pgEWtx6yvGtlUs+qwIC428k=",
+        "v3": "cbkCz8ykFxOyuVyGBK79HUT1WiEFu4wzg1PlDaobvMo="
+      }
+    },
+    "name": "policy_substitution",
+    "needle": "POLICY_NOT_TRUSTED",
+    "proof": {
+      "created_ms": 1000,
+      "denial": null,
+      "governance_epoch": 1,
+      "issuer": "gov:cain",
+      "issuer_signature_b64": "6fPaVEmwDLNXrn+0RY1PZKWOYrpA4Cn7sMD4tPC/klGc8j98HnxOhyYHrI+KwIXAFj4Q4kONDMvo13cXs1sODw==",
+      "not_after_ms": null,
+      "policy_ref": {
+        "hash": "forged",
+        "policy_id": "pol-payments",
+        "version": "v1"
+      },
+      "proof_id": "vec-policy_substitution",
+      "result": "ALLOW",
+      "schema": "cain.govproof.v1",
+      "signers": {
+        "agent:alice": "nqGHeEC4/Hzhp1nuht8vfsj0zHHu543B13TwGXQXHbI=",
+        "boundary:tool": "PARRXgGchpGPvtmeTt7+VnVrG1sQ9C0Yq90D+mEaGiE=",
+        "gov:cain": "pIjdR4vAsu8uCCz+LvIhxGNMzkSQDv59x/04CkOv6hY=",
+        "gov:root": "F9DuP9HT0Jv1RG8DBdhNqKQvgE1YAMSOtzD1VKYz1Po=",
+        "observer:res": "IMoLF2vQ9b8tDKaS4mtidFXick2OXRqdl2hRfhf2/Fw=",
+        "predictor:model": "BAYTC7Cyb32eHoBZjTshZxdMLFigL5YWwTmwwVEW9ac=",
+        "v1": "ajz5AwV4UhiVEogjZbKvxhjPLoVEq7/GVQ818ZBHwAM=",
+        "v2": "LfGulQGzKQOwhVpV/Zv1pgEWtx6yvGtlUs+qwIC428k=",
+        "v3": "cbkCz8ykFxOyuVyGBK79HUT1WiEFu4wzg1PlDaobvMo="
+      },
+      "stages": [
+        {
+          "body": {
+            "agent_id": "agent:alice",
+            "agent_key_b64": "nqGHeEC4/Hzhp1nuht8vfsj0zHHu543B13TwGXQXHbI=",
+            "identity_version": "1",
+            "principal": "p-acme",
+            "revoked": false,
+            "tenant": "acme"
+          },
+          "digest": "e4195cf8fc5f37333976b6ef8f141613f2c1ff33a5fa2b056a0aae1af63b3b65",
+          "prev": "8dcad0f978ef159ac86c368977361dfb86655173b9c073ed404cd10d2040a6f7",
+          "seq": 1,
+          "signers": {
+            "agent:alice": "lO4ZrYVj3s9gUeI3CpwHYleD5vLL6xYatawQ5xYoV44RnQgz++E3BHYYb//GlNz3uqnHOZ7KNhysVgIOtjw4CA=="
+          },
+          "stage": "IDENTITY"
+        },
+        {
+          "body": {
+            "chain": [
+              {
+                "actions": [
+                  "transfer"
+                ],
+                "agent": "org:acme",
+                "authority_id": "auth:root",
+                "capabilities": [
+                  "payments.transfer"
+                ],
+                "delegator": "gov:root",
+                "governance_epoch": 1,
+                "model_identity": "*",
+                "parameter_constraints_hash": "",
+                "parent_authority": null,
+                "policy_version": "",
+                "principal": "p-acme",
+                "resources": [
+                  "acct:123",
+                  "acct:456"
+                ],
+                "revoked": false,
+                "tenant": "acme",
+                "tool_identity": "*",
+                "valid_from": 0.0,
+                "valid_until": 10000000.0
+              },
+              {
+                "actions": [
+                  "transfer"
+                ],
+                "agent": "agent:alice",
+                "authority_id": "auth:child",
+                "capabilities": [
+                  "payments.transfer"
+                ],
+                "delegator": "gov:cain",
+                "governance_epoch": 1,
+                "model_identity": "model:planner@3",
+                "parameter_constraints_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+                "parent_authority": "auth:root",
+                "policy_version": "",
+                "principal": "p-acme",
+                "resources": [
+                  "acct:123"
+                ],
+                "revoked": false,
+                "tenant": "acme",
+                "tool_identity": "tool:banking@1",
+                "valid_from": 0.0,
+                "valid_until": 9000000.0
+              }
+            ],
+            "depth": 2,
+            "leaf_authority": "auth:child",
+            "root_authority": "auth:root"
+          },
+          "digest": "51da2a1ea1e08cabc4afaea2a3469244fdd3599a15e6e485f3505d73f607174d",
+          "prev": "e4195cf8fc5f37333976b6ef8f141613f2c1ff33a5fa2b056a0aae1af63b3b65",
+          "seq": 2,
+          "signers": {
+            "gov:cain": "Yt8KF2VWUKnjLKmam2Nk7uWAYePU7sV84M2XgeNKf2qhuxnN5OzLm7MSHJ+mvSGsChBZJnVIeis5no3AHeziBA==",
+            "gov:root": "7e85nRl3Z9tEofDXp8hVbz8gtdW4G65pQ0+vYFAvVW9JmllupxrbUvc8y28Ry0qF+V2WH4MDI9B7bEOm7UYiBw=="
+          },
+          "stage": "AUTHORITY"
+        },
+        {
+          "body": {
+            "action_digest": "a5845c19bcde806c1d258cf48a9ab2be0318111d4d115e221463a4643dcc3c5d",
+            "authority_id": "auth:child",
+            "constraints_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+            "goal": "settle invoice 42",
+            "goal_lineage": [
+              "intent:root",
+              "intent-1"
+            ],
+            "intent_id": "intent-1",
+            "parent_intent": "intent:root",
+            "statement": "move funds to approved vendor",
+            "tenant": "acme"
+          },
+          "digest": "e03b9d57beb578ad50bdf329507d639fc9c86ac8b9369a25f1de14b095a79d90",
+          "prev": "51da2a1ea1e08cabc4afaea2a3469244fdd3599a15e6e485f3505d73f607174d",
+          "seq": 3,
+          "signers": {
+            "agent:alice": "5RN0ihoMUOC+oF9k3asX1/ioQ8heEgbKD8MV2yCZQ9baI71N0FNVsVgNalGQ0cOeZrPckYAlX6mJp8FISkJfAg=="
+          },
+          "stage": "INTENT"
+        },
+        {
+          "body": {
+            "epoch": 1,
+            "policy_hash": "forged",
+            "policy_id": "pol-payments",
+            "rule_digest": "rule:payments:v1",
+            "version": "v1"
+          },
+          "digest": "00c8985d6d31df8a54cd4637b748674c93139d8178d86e66be931b50bcd2691c",
+          "prev": "e03b9d57beb578ad50bdf329507d639fc9c86ac8b9369a25f1de14b095a79d90",
+          "seq": 4,
+          "signers": {
+            "gov:cain": "AD+471685SzXoy0DgvRpNY2YTdfPJKUktN+MrBM4f4WFgszT6ltkdxeOlQGDkE9ne711EiP/DIxPOz7KBgcLCQ=="
+          },
+          "stage": "POLICY"
+        },
+        {
+          "body": {
+            "ceiling": "HIGH",
+            "contributors": [
+              "model:planner@3"
+            ],
+            "level": "MEDIUM",
+            "score": 0.4,
+            "uncertainty": 0.2
+          },
+          "digest": "63ca418c9179b5d1dfb76b8bd55fe00fa5903298494ee021583c5b139a548488",
+          "prev": "00c8985d6d31df8a54cd4637b748674c93139d8178d86e66be931b50bcd2691c",
+          "seq": 5,
+          "signers": {
+            "gov:cain": "gynQEOVd9b8/dGUR7O2M69jmcSDcDGq0VCUA7ayOncGgv97qXHLDwyNCBYxrWHpG8/KM7nCUkeH66Zl9cE0MDg=="
+          },
+          "stage": "RISK"
+        },
+        {
+          "body": {
+            "decision_id": "dec-1",
+            "equivocations": [],
+            "independence_classes": {
+              "v1": 0,
+              "v2": 1,
+              "v3": 2
+            },
+            "objections": [],
+            "options": [
+              "APPROVE",
+              "REJECT"
+            ],
+            "outcome": "APPROVE",
+            "participants": [
+              "v1",
+              "v2",
+              "v3"
+            ],
+            "topic": "payments.transfer"
+          },
+          "digest": "f6f014ef0e757e147f0a3d36ce7657700f4d65e33f08afd0becfaf2fb3937c87",
+          "prev": "63ca418c9179b5d1dfb76b8bd55fe00fa5903298494ee021583c5b139a548488",
+          "seq": 6,
+          "signers": {
+            "gov:cain": "/9N5DVn2a/k3Yh5c+8TtaHCJ6Ecoc5xXZ6xYSemzx7a2aF0kMfIJTWsK4YvQivpsUbJIxwVtzi2h/aYavU3RCg=="
+          },
+          "stage": "DELIBERATION"
+        },
+        {
+          "body": {
+            "counted": [
+              "v1",
+              "v2",
+              "v3"
+            ],
+            "excluded": [],
+            "failure_domains": 3,
+            "independent_classes": 3,
+            "threshold_classes": 2,
+            "threshold_failure_domains": 2
+          },
+          "digest": "5a049e4b6d3be7a1aa13b1c2e7448746748e95d358f758610537b23759023bc8",
+          "prev": "f6f014ef0e757e147f0a3d36ce7657700f4d65e33f08afd0becfaf2fb3937c87",
+          "seq": 7,
+          "signers": {
+            "v1": "TaDqsdmof0mvVjeKTtjhu34OwEWwbkskp0BdGcWOP9h9G2A3dkLXOvGZYGbXJ5jDJw2jYgYG4PA47BYKvpkaDw==",
+            "v2": "E5BeBQpeK4iw7F6nFxlbdUMAHIhycUNYeH3DfJj2XcgU7+1bBNvratgFZbHXCJXoAdKNV+TfWhJTQmPpFGanBg==",
+            "v3": "nUxs0e+NmpddOBxPQ1smZn/stCzoIeK3UHYsnRUxLKFhBjmzZbD8xCSNUXOqtWOhV5vrF5G9t/XdToc2yxeYCg=="
+          },
+          "stage": "QUORUM"
+        },
+        {
+          "body": {
+            "certificate_id": "cert-1",
+            "decision_id": "dec-1",
+            "effective_at_ms": 1000,
+            "expires_ms": 8000,
+            "outcome": "ALLOW",
+            "quorum_stage_digest": "79db4124e82fa407a188feacf1daca3f5be5ad958a237043372f859345dbd470",
+            "rule_digest": "rule:payments:v1"
+          },
+          "digest": "d3c20ee83dcccabb424b143f6d25429a44a2a3832b4dd0f5059b88057544f6c4",
+          "prev": "5a049e4b6d3be7a1aa13b1c2e7448746748e95d358f758610537b23759023bc8",
+          "seq": 8,
+          "signers": {
+            "gov:cain": "Yi94Pz/2i1gTPnF56y5H8vD7kAiQBYlcvnpoBqjr5MQy0ZX/XZuEqa/9jqB5RjKBdGJ34cufQRfgCAqd3oJECw=="
+          },
+          "stage": "DECISION"
+        },
+        {
+          "body": {
+            "allowed_actions": [
+              "transfer"
+            ],
+            "allowed_resources": [
+              "acct:123"
+            ],
+            "envelope_id": "env-1",
+            "escalation_rules": [
+              "risk>=HIGH:quorum"
+            ],
+            "forbidden_resources": [
+              "prod-db:delete"
+            ],
+            "irreversible_allowed": false,
+            "max_amount": 1000,
+            "max_risk": "HIGH",
+            "ttl_ms": 60000
+          },
+          "digest": "2b7abc06566694cd55df6191abd2f6857355ac2a250d0a1e752c771f32d957ed",
+          "prev": "d3c20ee83dcccabb424b143f6d25429a44a2a3832b4dd0f5059b88057544f6c4",
+          "seq": 9,
+          "signers": {
+            "gov:cain": "2CmqNhHA8KaDn5g0PvHelnUG96SDvaIhfAZ5A74UElmiLHA7rexeqCksxrugRlfD5qxq2kO7q1prD7XZQtWYAA=="
+          },
+          "stage": "ENVELOPE"
+        },
+        {
+          "body": {
+            "action": "transfer",
+            "agent": "agent:alice",
+            "authority_id": "auth:child",
+            "capability": "payments.transfer",
+            "commitment": "commit-061fe9820088",
+            "envelope_id": "env-1",
+            "expires_ms": 2000,
+            "governance_epoch": 1,
+            "issued_ms": 1000,
+            "lease_id": "lease-1",
+            "model_ref": "model:planner@3",
+            "nonce": "nonce-1",
+            "params_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+            "policy_version": "v1",
+            "principal": "p-acme",
+            "resource": "acct:123",
+            "runtime_id": "rt-1",
+            "runtime_measurement": "measurement:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "state_root": "sroot-1",
+            "tenant": "acme",
+            "tool_ref": "tool:banking@1"
+          },
+          "digest": "18016c7941c8a3a159c00062792466b327ed9add7af57f63a01aaae15f318e9c",
+          "prev": "2b7abc06566694cd55df6191abd2f6857355ac2a250d0a1e752c771f32d957ed",
+          "seq": 10,
+          "signers": {
+            "gov:cain": "n078Yhl0D4WKEaA1etUyYNVKhiC4rhIm0c4x99NAI19GLG7Qa10ZCMUZ6HOlatB/RCzJNGqAnGzs++UfNyEoDA=="
+          },
+          "stage": "LEASE"
+        },
+        {
+          "body": {
+            "boundary": "boundary:tool",
+            "commitment": "commit-061fe9820088",
+            "end_ms": 1200,
+            "evidence_refs": [
+              "ev-1"
+            ],
+            "executed_commitment": "commit-061fe9820088",
+            "lease_digest": "5c68f4677bb9c8bb97b0471f769ce7549b3a4b625980481a41947dc44d7732b0",
+            "lease_id": "lease-1",
+            "model_ref": "model:planner@3",
+            "receipt_id": "receipt-1",
+            "result_commitment": "1aad36b0fb02621b951649811957ba7ad67d4838c2932d02088f7d6e8db74313",
+            "runtime_id": "rt-1",
+            "runtime_measurement": "measurement:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "start_ms": 1100,
+            "state_transition": "STARTED->SETTLED",
+            "status": "EXECUTED",
+            "tool_ref": "tool:banking@1"
+          },
+          "digest": "4f29b55c62bdfe7ec2a853ed191e99d3bcbea08c94227ea64ab2edeaa3617a7f",
+          "prev": "18016c7941c8a3a159c00062792466b327ed9add7af57f63a01aaae15f318e9c",
+          "seq": 11,
+          "signers": {
+            "boundary:tool": "86uDqE4B8/K4U1gNUT7+EYiMPSn9lX6PfKoPQ1KMjQ2nAhYadWtdkTQjv85CS3Rv4k7zZGcvrkqpSlYwhamaCA=="
+          },
+          "stage": "EXECUTION"
+        },
+        {
+          "body": {
+            "amount": 100,
+            "at_ms": 1150,
+            "effect": "743ee80878aca49eb6641bf889532b756d30ad914964bdd2ca302c3421b1e9b8",
+            "lease_id": "lease-1",
+            "observe_id": "obs-1",
+            "observer": "observer:res",
+            "resource": "acct:123",
+            "sensor_commitment": "299540771a67bae524252955dc3630f0ac91aa1efe59553b3bdbe0b1b7b5d87d"
+          },
+          "digest": "6f1938ff464fc0f8bfe87dceba81a56b43e64652c45be83577b637479e827dab",
+          "prev": "4f29b55c62bdfe7ec2a853ed191e99d3bcbea08c94227ea64ab2edeaa3617a7f",
+          "seq": 12,
+          "signers": {
+            "observer:res": "Py4NkP4CvXbL189aGyK4vNQmp1A52cHEbbUTeeS0qIf8g6smS1E021mRD1WFkZMn7CWgbC4i0J7O6wo9U3orAQ=="
+          },
+          "stage": "OBSERVATION"
+        },
+        {
+          "body": {
+            "algorithm": "RFC6962-SHA256",
+            "count": 2,
+            "evidence_root": "5e182001b5700ee54f157ae489a3788305c03349b3ab60d030425b3eb04d9b87"
+          },
+          "digest": "e9344471fd23ba7d6ee3a17877c6f16c4f58be46f9299f4304fe3e051f1b56f3",
+          "prev": "6f1938ff464fc0f8bfe87dceba81a56b43e64652c45be83577b637479e827dab",
+          "seq": 13,
+          "signers": {
+            "gov:cain": "ZrHhoyu4Ryoy8mnaydz8A6CAihlJfndWmUXdj4F7j8C4kxyhnzIIJ5yl4CmjCopFrDxfGpCtPxg+ofc7AvHaAA=="
+          },
+          "stage": "EVIDENCE"
+        }
+      ],
+      "state_root": "sroot-1",
+      "subject": {
+        "action": "transfer",
+        "action_id": "act-1",
+        "agent": "agent:alice",
+        "amount": 100,
+        "capability": "payments.transfer",
+        "irreversible": false,
+        "model_ref": "model:planner@3",
+        "params_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+        "principal": "p-acme",
+        "resource": "acct:123",
+        "tenant": "acme",
+        "tool_ref": "tool:banking@1"
+      },
+      "tenant": "acme",
+      "tip": "e9344471fd23ba7d6ee3a17877c6f16c4f58be46f9299f4304fe3e051f1b56f3",
+      "version": 1
+    }
+  },
+  {
+    "context": {
+      "expected_state_root": "sroot-1",
+      "now_ms": 1500,
+      "trusted_policy_hashes": {
+        "pol-payments": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4"
+      },
+      "trusted_signers": {
+        "agent:alice": "NAu3GDHFCZtYDzp9I+ZO0sWKstHCehwFazI0fcvbDGU=",
+        "boundary:tool": "DKz2ggNwjfYVNrR8x5XKDSaff+FFpHiOAZI6LjMUz+0=",
+        "gov:cain": "mbVuUqkKYJK+cUzi/1VosGCMxvoLG8bIGg4km/9my58=",
+        "gov:root": "rdCvfS+d//+V5J7+Is5HZGM8X9ZtjRozYfMGTln3OBE=",
+        "observer:res": "x+MsS5+2R52mi+sUeICsTh2iYmuGkloEWvUIH5mu+z0=",
+        "predictor:model": "u9n4mruNtmAgWPhN6296tcB+e/FQpPHxXm5AZUZDwUs=",
+        "v1": "G2PmS5VPdZQnk/eaCZEA36yLvVtqoZUhqSRD5cE6DQQ=",
+        "v2": "n3WVsuipWT6AevtxQ97P66GrGATfhmagqkqIfWLCa5g=",
+        "v3": "H+kymVekzFgJYeO24S5nQordBHuvHg33SZlt3dPRYmY="
+      }
+    },
+    "name": "state_root_substitution",
+    "needle": "STATE_ROOT_NOT_TRUSTED",
+    "proof": {
+      "created_ms": 1000,
+      "denial": null,
+      "governance_epoch": 1,
+      "issuer": "gov:cain",
+      "issuer_signature_b64": "4HeaXbcRKT1Jnb7LGIXQ0QgYdQiHg1pIUWo484pJKPZLQfzQthHnE6002gf/Z2VF4kc7wDIaXuwXq3S154ldDw==",
+      "not_after_ms": null,
+      "policy_ref": {
+        "hash": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4",
+        "policy_id": "pol-payments",
+        "version": "v1"
+      },
+      "proof_id": "vec-state_root_substitution",
+      "result": "ALLOW",
+      "schema": "cain.govproof.v1",
+      "signers": {
+        "agent:alice": "NAu3GDHFCZtYDzp9I+ZO0sWKstHCehwFazI0fcvbDGU=",
+        "boundary:tool": "DKz2ggNwjfYVNrR8x5XKDSaff+FFpHiOAZI6LjMUz+0=",
+        "gov:cain": "mbVuUqkKYJK+cUzi/1VosGCMxvoLG8bIGg4km/9my58=",
+        "gov:root": "rdCvfS+d//+V5J7+Is5HZGM8X9ZtjRozYfMGTln3OBE=",
+        "observer:res": "x+MsS5+2R52mi+sUeICsTh2iYmuGkloEWvUIH5mu+z0=",
+        "predictor:model": "u9n4mruNtmAgWPhN6296tcB+e/FQpPHxXm5AZUZDwUs=",
+        "v1": "G2PmS5VPdZQnk/eaCZEA36yLvVtqoZUhqSRD5cE6DQQ=",
+        "v2": "n3WVsuipWT6AevtxQ97P66GrGATfhmagqkqIfWLCa5g=",
+        "v3": "H+kymVekzFgJYeO24S5nQordBHuvHg33SZlt3dPRYmY="
+      },
+      "stages": [
+        {
+          "body": {
+            "agent_id": "agent:alice",
+            "agent_key_b64": "NAu3GDHFCZtYDzp9I+ZO0sWKstHCehwFazI0fcvbDGU=",
+            "identity_version": "1",
+            "principal": "p-acme",
+            "revoked": false,
+            "tenant": "acme"
+          },
+          "digest": "07daa188b6401ff78c64bece5243e6d04020f2e5d31e1a493b82ad35e895318a",
+          "prev": "23dd7631642aef108c002b49d878c66dddc73fdabd0090ce3fab3d14d616b572",
+          "seq": 1,
+          "signers": {
+            "agent:alice": "4aBcPpB2shXSTt8Z1P0+JhGIC8xNtkkxCQggeKofpqedxt9Kho1pJ1Vv2DdgLMvjfMuIKLSFWwnqszXgdvjvCg=="
+          },
+          "stage": "IDENTITY"
+        },
+        {
+          "body": {
+            "chain": [
+              {
+                "actions": [
+                  "transfer"
+                ],
+                "agent": "org:acme",
+                "authority_id": "auth:root",
+                "capabilities": [
+                  "payments.transfer"
+                ],
+                "delegator": "gov:root",
+                "governance_epoch": 1,
+                "model_identity": "*",
+                "parameter_constraints_hash": "",
+                "parent_authority": null,
+                "policy_version": "",
+                "principal": "p-acme",
+                "resources": [
+                  "acct:123",
+                  "acct:456"
+                ],
+                "revoked": false,
+                "tenant": "acme",
+                "tool_identity": "*",
+                "valid_from": 0.0,
+                "valid_until": 10000000.0
+              },
+              {
+                "actions": [
+                  "transfer"
+                ],
+                "agent": "agent:alice",
+                "authority_id": "auth:child",
+                "capabilities": [
+                  "payments.transfer"
+                ],
+                "delegator": "gov:cain",
+                "governance_epoch": 1,
+                "model_identity": "model:planner@3",
+                "parameter_constraints_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+                "parent_authority": "auth:root",
+                "policy_version": "",
+                "principal": "p-acme",
+                "resources": [
+                  "acct:123"
+                ],
+                "revoked": false,
+                "tenant": "acme",
+                "tool_identity": "tool:banking@1",
+                "valid_from": 0.0,
+                "valid_until": 9000000.0
+              }
+            ],
+            "depth": 2,
+            "leaf_authority": "auth:child",
+            "root_authority": "auth:root"
+          },
+          "digest": "74430a8dd2c28fc351e69c1a4d1139f827c1d728540a2fe06eec736379824fb6",
+          "prev": "07daa188b6401ff78c64bece5243e6d04020f2e5d31e1a493b82ad35e895318a",
+          "seq": 2,
+          "signers": {
+            "gov:cain": "ShAl03UttFYkVC7/iqIwiQKIZ9FnXAG1momjiHR8I/HfDniDKdb6QMvGdZpXeqCWOMfEGllUs031VDHq9bg9Dg==",
+            "gov:root": "cBrlcHkT5jMU36i/5bmAupJOmaSWqEeZ0UoaLZidzWAD9tXfJpK7+etqAcjQxtOSwVr/hpOSpvZ/kstQ8CJgCw=="
+          },
+          "stage": "AUTHORITY"
+        },
+        {
+          "body": {
+            "action_digest": "a5845c19bcde806c1d258cf48a9ab2be0318111d4d115e221463a4643dcc3c5d",
+            "authority_id": "auth:child",
+            "constraints_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+            "goal": "settle invoice 42",
+            "goal_lineage": [
+              "intent:root",
+              "intent-1"
+            ],
+            "intent_id": "intent-1",
+            "parent_intent": "intent:root",
+            "statement": "move funds to approved vendor",
+            "tenant": "acme"
+          },
+          "digest": "1e29bc5329a542ea794d72f0c25ec6bfd47c35a217a3ce10c1e2635c93197821",
+          "prev": "74430a8dd2c28fc351e69c1a4d1139f827c1d728540a2fe06eec736379824fb6",
+          "seq": 3,
+          "signers": {
+            "agent:alice": "GTurpxUbd7qDN9xg4/283jeBnBCI8/8LXG/DnKUsG2PTI1CS7bWVzcwNUhTCGkpb3A06+KuxVu3IyAw4zwHHAg=="
+          },
+          "stage": "INTENT"
+        },
+        {
+          "body": {
+            "epoch": 1,
+            "policy_hash": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4",
+            "policy_id": "pol-payments",
+            "rule_digest": "rule:payments:v1",
+            "version": "v1"
+          },
+          "digest": "e4706ef1f5a59a8f1df1cf19901b79716de67b89d731f57e95a5688f1733f956",
+          "prev": "1e29bc5329a542ea794d72f0c25ec6bfd47c35a217a3ce10c1e2635c93197821",
+          "seq": 4,
+          "signers": {
+            "gov:cain": "pMDqKKPcvVSJfzkJNPwI4h0eJpD8hCFjNezsaksXcPlK92bwdL7knMi3UtQloBEaQovnhJ4lmhYhDVcB3XaaBA=="
+          },
+          "stage": "POLICY"
+        },
+        {
+          "body": {
+            "ceiling": "HIGH",
+            "contributors": [
+              "model:planner@3"
+            ],
+            "level": "MEDIUM",
+            "score": 0.4,
+            "uncertainty": 0.2
+          },
+          "digest": "aaa69cf56736c0f75a88e5bbcbeb549916257ba33217954f559711cca09755ee",
+          "prev": "e4706ef1f5a59a8f1df1cf19901b79716de67b89d731f57e95a5688f1733f956",
+          "seq": 5,
+          "signers": {
+            "gov:cain": "Iqshr5eD+Xp9H2RF5S2grIFnmRx5CaDn/ooUUnhl874yn0pIqe55vlpVPPbkImGdnMUq0FUzQuSIxo7/6SAEAA=="
+          },
+          "stage": "RISK"
+        },
+        {
+          "body": {
+            "decision_id": "dec-1",
+            "equivocations": [],
+            "independence_classes": {
+              "v1": 0,
+              "v2": 1,
+              "v3": 2
+            },
+            "objections": [],
+            "options": [
+              "APPROVE",
+              "REJECT"
+            ],
+            "outcome": "APPROVE",
+            "participants": [
+              "v1",
+              "v2",
+              "v3"
+            ],
+            "topic": "payments.transfer"
+          },
+          "digest": "7312a49a5e643e1c86332c7e8bc5a5ac5ace09871d6dc6fc899c614a5f627912",
+          "prev": "aaa69cf56736c0f75a88e5bbcbeb549916257ba33217954f559711cca09755ee",
+          "seq": 6,
+          "signers": {
+            "gov:cain": "9jhFEbTcgv1GMFkp2s4JlwAo4A0iRby5aKzhUG2+6XE0m7HbUyLJeBZEBP9UrSYCYtGfBXqx1eDPaHp1U0vGCw=="
+          },
+          "stage": "DELIBERATION"
+        },
+        {
+          "body": {
+            "counted": [
+              "v1",
+              "v2",
+              "v3"
+            ],
+            "excluded": [],
+            "failure_domains": 3,
+            "independent_classes": 3,
+            "threshold_classes": 2,
+            "threshold_failure_domains": 2
+          },
+          "digest": "0e42b27d7e10f4c8f4addaf6ecee0b48f887b95bfed3032142c9d1ec27e1fafa",
+          "prev": "7312a49a5e643e1c86332c7e8bc5a5ac5ace09871d6dc6fc899c614a5f627912",
+          "seq": 7,
+          "signers": {
+            "v1": "bi5beTUsdlSbu+oSqLT7Dh4nfb5XO327k+VChKwk4syf6QckMN9Qo3+sXYh2MLdhuLrPvMVD+7tnkf7ASH8lBQ==",
+            "v2": "OpQKKV+1BlaqoADFomKktf4NzTn8TuVvdZKPTCW8SjHg5RWppx9WL46o9dbDGhE3RAe41K/B6CyDS9qN90RkDw==",
+            "v3": "Oz8Rs6P0ytS1h/RmzYVg4TES7YkoIweKqjADAE0ITLQHVyz41CmrYDCV8I7P5gYPUmFwT7wgX+Riiv+ZLKwnCQ=="
+          },
+          "stage": "QUORUM"
+        },
+        {
+          "body": {
+            "certificate_id": "cert-1",
+            "decision_id": "dec-1",
+            "effective_at_ms": 1000,
+            "expires_ms": 8000,
+            "outcome": "ALLOW",
+            "quorum_stage_digest": "0e42b27d7e10f4c8f4addaf6ecee0b48f887b95bfed3032142c9d1ec27e1fafa",
+            "rule_digest": "rule:payments:v1"
+          },
+          "digest": "8beb9a2e751fae03f84880261337d422237b449f54fbb1f6ded9c1fc18b4be28",
+          "prev": "0e42b27d7e10f4c8f4addaf6ecee0b48f887b95bfed3032142c9d1ec27e1fafa",
+          "seq": 8,
+          "signers": {
+            "gov:cain": "IHcEVXHB65VQSXljKu7BeJYA8PNomY3j/Xz2wMYEE7mEWTjbZE9K2TvA2Yb5d0CyPSh/Q/1gUvIkdwrA43MRCg=="
+          },
+          "stage": "DECISION"
+        },
+        {
+          "body": {
+            "allowed_actions": [
+              "transfer"
+            ],
+            "allowed_resources": [
+              "acct:123"
+            ],
+            "envelope_id": "env-1",
+            "escalation_rules": [
+              "risk>=HIGH:quorum"
+            ],
+            "forbidden_resources": [
+              "prod-db:delete"
+            ],
+            "irreversible_allowed": false,
+            "max_amount": 1000,
+            "max_risk": "HIGH",
+            "ttl_ms": 60000
+          },
+          "digest": "2d26fbb09bacfdedd4713e36222c86bf5f69d844bb733d10f6e2defd418048e7",
+          "prev": "8beb9a2e751fae03f84880261337d422237b449f54fbb1f6ded9c1fc18b4be28",
+          "seq": 9,
+          "signers": {
+            "gov:cain": "9rMuwYbiP0K3hv9a+mR3KUyAcISpIT6YbIi8lPQuPtablUu3xnsKBbR06oyJgEXjcob9JJG9PWfAupP6FOwFBA=="
+          },
+          "stage": "ENVELOPE"
+        },
+        {
+          "body": {
+            "action": "transfer",
+            "agent": "agent:alice",
+            "authority_id": "auth:child",
+            "capability": "payments.transfer",
+            "commitment": "commit-061fe9820088",
+            "envelope_id": "env-1",
+            "expires_ms": 2000,
+            "governance_epoch": 1,
+            "issued_ms": 1000,
+            "lease_id": "lease-1",
+            "model_ref": "model:planner@3",
+            "nonce": "nonce-1",
+            "params_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+            "policy_version": "v1",
+            "principal": "p-acme",
+            "resource": "acct:123",
+            "runtime_id": "rt-1",
+            "runtime_measurement": "measurement:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "state_root": "forged",
+            "tenant": "acme",
+            "tool_ref": "tool:banking@1"
+          },
+          "digest": "d19c212f20273e9ef6ef471bf54f2f9aa02fd79d5f6e07eae745ef5653047771",
+          "prev": "2d26fbb09bacfdedd4713e36222c86bf5f69d844bb733d10f6e2defd418048e7",
+          "seq": 10,
+          "signers": {
+            "gov:cain": "NEPtDet7i5748/+OxUT09rOKcGbbjRp7LXc71oa/T6inUvx1cN5h/XM0MWPXUhp3mZovAbz6+6rBcSA6QgJzCw=="
+          },
+          "stage": "LEASE"
+        },
+        {
+          "body": {
+            "boundary": "boundary:tool",
+            "commitment": "commit-061fe9820088",
+            "end_ms": 1200,
+            "evidence_refs": [
+              "ev-1"
+            ],
+            "executed_commitment": "commit-061fe9820088",
+            "lease_digest": "5c68f4677bb9c8bb97b0471f769ce7549b3a4b625980481a41947dc44d7732b0",
+            "lease_id": "lease-1",
+            "model_ref": "model:planner@3",
+            "receipt_id": "receipt-1",
+            "result_commitment": "1aad36b0fb02621b951649811957ba7ad67d4838c2932d02088f7d6e8db74313",
+            "runtime_id": "rt-1",
+            "runtime_measurement": "measurement:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "start_ms": 1100,
+            "state_transition": "STARTED->SETTLED",
+            "status": "EXECUTED",
+            "tool_ref": "tool:banking@1"
+          },
+          "digest": "4a73d7c6871150b54acf27045aa579ae3d39058867b3a719a29f7ce000199370",
+          "prev": "d19c212f20273e9ef6ef471bf54f2f9aa02fd79d5f6e07eae745ef5653047771",
+          "seq": 11,
+          "signers": {
+            "boundary:tool": "xSXgemo3adk0CTryGyD1Jss3BnWC2Brw2UcGIcrb1K1IP4twd9HACkUNy3sxpmovmtv2zOFmWqFK04sc1WS9Bw=="
+          },
+          "stage": "EXECUTION"
+        },
+        {
+          "body": {
+            "amount": 100,
+            "at_ms": 1150,
+            "effect": "743ee80878aca49eb6641bf889532b756d30ad914964bdd2ca302c3421b1e9b8",
+            "lease_id": "lease-1",
+            "observe_id": "obs-1",
+            "observer": "observer:res",
+            "resource": "acct:123",
+            "sensor_commitment": "299540771a67bae524252955dc3630f0ac91aa1efe59553b3bdbe0b1b7b5d87d"
+          },
+          "digest": "9074a4419b89791548d2bac912b294e4b75e845eb7edabe38c71dadf6a39ed42",
+          "prev": "4a73d7c6871150b54acf27045aa579ae3d39058867b3a719a29f7ce000199370",
+          "seq": 12,
+          "signers": {
+            "observer:res": "ixDK4BzepptuBK/JKjJ2Ouv4/SnLvorYxlIrvZaQADUtciU/BD88y6f2Qwbvez5fNW/KITrbryBnvoPvTBvOAg=="
+          },
+          "stage": "OBSERVATION"
+        },
+        {
+          "body": {
+            "algorithm": "RFC6962-SHA256",
+            "count": 2,
+            "evidence_root": "5e182001b5700ee54f157ae489a3788305c03349b3ab60d030425b3eb04d9b87"
+          },
+          "digest": "95cf5913d44eebef96040a9c9b09579835109d03a07607bd063293924fca693c",
+          "prev": "9074a4419b89791548d2bac912b294e4b75e845eb7edabe38c71dadf6a39ed42",
+          "seq": 13,
+          "signers": {
+            "gov:cain": "hKePPqm1mn8/Kh9TReAAB3+yzJ+uCoqRwwO7ytPTQ7I8G2dVhSGv7w0rAbCvdicXqYbgK8qZ3ygpkHGhnU1mAw=="
+          },
+          "stage": "EVIDENCE"
+        }
+      ],
+      "state_root": "forged",
+      "subject": {
+        "action": "transfer",
+        "action_id": "act-1",
+        "agent": "agent:alice",
+        "amount": 100,
+        "capability": "payments.transfer",
+        "irreversible": false,
+        "model_ref": "model:planner@3",
+        "params_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+        "principal": "p-acme",
+        "resource": "acct:123",
+        "tenant": "acme",
+        "tool_ref": "tool:banking@1"
+      },
+      "tenant": "acme",
+      "tip": "95cf5913d44eebef96040a9c9b09579835109d03a07607bd063293924fca693c",
+      "version": 1
+    }
+  },
+  {
+    "context": {
+      "expected_state_root": "sroot-1",
+      "now_ms": 1500,
+      "trusted_policy_hashes": {
+        "pol-payments": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4"
+      },
+      "trusted_signers": {
+        "agent:alice": "RzOuEmSrTgLuq9e+yfsPFXOIxY2yJ2KxlUGrOa/bd0c=",
+        "boundary:tool": "M0DvcmWjwkKTBpjm5f5gZdNGwElK4VQjsk7ooiDumUU=",
+        "gov:cain": "uL37f8+I1m32zCChMQ0YN0tUofhqdpnUOtw4uPf6vZY=",
+        "gov:root": "j9xMxjpFUz5wTLYE9vVIttMihvXpaI7/saf/Y53i5fg=",
+        "observer:res": "/AyrK83qOid7zmdevT5yc3aAITtTODThiO4bYx0i+FM=",
+        "predictor:model": "24ab972M70g8CgQ7mTab4U5EApxRQ4qnn1beHR0WkFs=",
+        "v1": "GkjYyCQcyJNRcegBXM/L/ZVKY6glQqbwxxmvVp0csCc=",
+        "v2": "jXHszqaPK3g44Ed3j5m1clWxxpwZz1o7QyrK6iMmY6k=",
+        "v3": "pszp7vMNFcMTuES4SR0l/2I9vr67bNpMyP1/jsKWIiQ="
+      }
+    },
+    "name": "execution_mismatch",
+    "needle": "EXECUTION_MISMATCH",
+    "proof": {
+      "created_ms": 1000,
+      "denial": null,
+      "governance_epoch": 1,
+      "issuer": "gov:cain",
+      "issuer_signature_b64": "zkRN4KStlwTCZVWW1nVnGO6Ek8hwfD1TOgLJgPI41wGfiHwjJ0pyTMHUI5UHndgxONRrEcoltKHXgh5lZv1tCw==",
+      "not_after_ms": null,
+      "policy_ref": {
+        "hash": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4",
+        "policy_id": "pol-payments",
+        "version": "v1"
+      },
+      "proof_id": "vec-execution_mismatch",
+      "result": "ALLOW",
+      "schema": "cain.govproof.v1",
+      "signers": {
+        "agent:alice": "RzOuEmSrTgLuq9e+yfsPFXOIxY2yJ2KxlUGrOa/bd0c=",
+        "boundary:tool": "M0DvcmWjwkKTBpjm5f5gZdNGwElK4VQjsk7ooiDumUU=",
+        "gov:cain": "uL37f8+I1m32zCChMQ0YN0tUofhqdpnUOtw4uPf6vZY=",
+        "gov:root": "j9xMxjpFUz5wTLYE9vVIttMihvXpaI7/saf/Y53i5fg=",
+        "observer:res": "/AyrK83qOid7zmdevT5yc3aAITtTODThiO4bYx0i+FM=",
+        "predictor:model": "24ab972M70g8CgQ7mTab4U5EApxRQ4qnn1beHR0WkFs=",
+        "v1": "GkjYyCQcyJNRcegBXM/L/ZVKY6glQqbwxxmvVp0csCc=",
+        "v2": "jXHszqaPK3g44Ed3j5m1clWxxpwZz1o7QyrK6iMmY6k=",
+        "v3": "pszp7vMNFcMTuES4SR0l/2I9vr67bNpMyP1/jsKWIiQ="
+      },
+      "stages": [
+        {
+          "body": {
+            "agent_id": "agent:alice",
+            "agent_key_b64": "RzOuEmSrTgLuq9e+yfsPFXOIxY2yJ2KxlUGrOa/bd0c=",
+            "identity_version": "1",
+            "principal": "p-acme",
+            "revoked": false,
+            "tenant": "acme"
+          },
+          "digest": "7d472c7e9315140ee761951c971f65ed562c083f33e2b4f290f8859093675653",
+          "prev": "75b7dc733fe9c468400b26e6788c7d427970ba5429d1691d7c46c62e224fe60b",
+          "seq": 1,
+          "signers": {
+            "agent:alice": "QbkP5Oqp9/CMNfDw0b1XetnlEukxD0tnqQ37y52l2sidXqgelnKUDgZBJFWnW7Ij5kyLdmKUtzKyOIw2oyFGDQ=="
+          },
+          "stage": "IDENTITY"
+        },
+        {
+          "body": {
+            "chain": [
+              {
+                "actions": [
+                  "transfer"
+                ],
+                "agent": "org:acme",
+                "authority_id": "auth:root",
+                "capabilities": [
+                  "payments.transfer"
+                ],
+                "delegator": "gov:root",
+                "governance_epoch": 1,
+                "model_identity": "*",
+                "parameter_constraints_hash": "",
+                "parent_authority": null,
+                "policy_version": "",
+                "principal": "p-acme",
+                "resources": [
+                  "acct:123",
+                  "acct:456"
+                ],
+                "revoked": false,
+                "tenant": "acme",
+                "tool_identity": "*",
+                "valid_from": 0.0,
+                "valid_until": 10000000.0
+              },
+              {
+                "actions": [
+                  "transfer"
+                ],
+                "agent": "agent:alice",
+                "authority_id": "auth:child",
+                "capabilities": [
+                  "payments.transfer"
+                ],
+                "delegator": "gov:cain",
+                "governance_epoch": 1,
+                "model_identity": "model:planner@3",
+                "parameter_constraints_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+                "parent_authority": "auth:root",
+                "policy_version": "",
+                "principal": "p-acme",
+                "resources": [
+                  "acct:123"
+                ],
+                "revoked": false,
+                "tenant": "acme",
+                "tool_identity": "tool:banking@1",
+                "valid_from": 0.0,
+                "valid_until": 9000000.0
+              }
+            ],
+            "depth": 2,
+            "leaf_authority": "auth:child",
+            "root_authority": "auth:root"
+          },
+          "digest": "6e38456c692b12365f1f25478afaf44b5fdbee3efbbcbc3ea7521b342677bee4",
+          "prev": "7d472c7e9315140ee761951c971f65ed562c083f33e2b4f290f8859093675653",
+          "seq": 2,
+          "signers": {
+            "gov:cain": "eLEM9aAfQU+7dTEOSnIbv4hR31lEQ8QIiUFDtL+mPk08jU7199Z+4E9SLJo4z/t5Ch7fC0YTpFUmkaAZfEnvDQ==",
+            "gov:root": "eBMkCGO2IGAwGrdeckaPFlfdOA/EZHpvFR+KiajbKbWsseNbGd1/nS2EDzt2L5WfMtTbewjAV+HIGxJ5H6jpBw=="
+          },
+          "stage": "AUTHORITY"
+        },
+        {
+          "body": {
+            "action_digest": "a5845c19bcde806c1d258cf48a9ab2be0318111d4d115e221463a4643dcc3c5d",
+            "authority_id": "auth:child",
+            "constraints_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+            "goal": "settle invoice 42",
+            "goal_lineage": [
+              "intent:root",
+              "intent-1"
+            ],
+            "intent_id": "intent-1",
+            "parent_intent": "intent:root",
+            "statement": "move funds to approved vendor",
+            "tenant": "acme"
+          },
+          "digest": "0551d061093e73e99ea500982808d5c1024c67628727a521d9a73a0eba9bccd3",
+          "prev": "6e38456c692b12365f1f25478afaf44b5fdbee3efbbcbc3ea7521b342677bee4",
+          "seq": 3,
+          "signers": {
+            "agent:alice": "OylP5gozLrP2nijCcp/BFSbawAO9V8cLHsuW/BSK+w+bP60bPsW0FK3kYKAcQ5rguHtV5vKKqEclkjRtXX/tCQ=="
+          },
+          "stage": "INTENT"
+        },
+        {
+          "body": {
+            "epoch": 1,
+            "policy_hash": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4",
+            "policy_id": "pol-payments",
+            "rule_digest": "rule:payments:v1",
+            "version": "v1"
+          },
+          "digest": "f3348c03bfdfafc3b6afa132e925bd537bb5b7520db8b6c1a7393bf8fb69bdf9",
+          "prev": "0551d061093e73e99ea500982808d5c1024c67628727a521d9a73a0eba9bccd3",
+          "seq": 4,
+          "signers": {
+            "gov:cain": "xmwEM0Wrn+3u/vT5b52ofGQLWR9+U+B9fjWPluPa34kkWhCCf5CoGm1+KQFI6xdNel0pRgDtUUSpO5ch3XVNCw=="
+          },
+          "stage": "POLICY"
+        },
+        {
+          "body": {
+            "ceiling": "HIGH",
+            "contributors": [
+              "model:planner@3"
+            ],
+            "level": "MEDIUM",
+            "score": 0.4,
+            "uncertainty": 0.2
+          },
+          "digest": "1da7a2a2f2dbbf5dda4254275c44b4b338a9e38041a4e649ca0b63bc746b500b",
+          "prev": "f3348c03bfdfafc3b6afa132e925bd537bb5b7520db8b6c1a7393bf8fb69bdf9",
+          "seq": 5,
+          "signers": {
+            "gov:cain": "TOFsxjrQ9uLN6OwupXy6VCyhfWjASQhbCL6i42vAdRjtQsY4MVyz6q623Fb19uY0ixw4RJfk5BPChWABKAflCw=="
+          },
+          "stage": "RISK"
+        },
+        {
+          "body": {
+            "decision_id": "dec-1",
+            "equivocations": [],
+            "independence_classes": {
+              "v1": 0,
+              "v2": 1,
+              "v3": 2
+            },
+            "objections": [],
+            "options": [
+              "APPROVE",
+              "REJECT"
+            ],
+            "outcome": "APPROVE",
+            "participants": [
+              "v1",
+              "v2",
+              "v3"
+            ],
+            "topic": "payments.transfer"
+          },
+          "digest": "6c53aa168e37273f1cb1cd56574651c52b9fd6695154b4d13aec4e21eea898ba",
+          "prev": "1da7a2a2f2dbbf5dda4254275c44b4b338a9e38041a4e649ca0b63bc746b500b",
+          "seq": 6,
+          "signers": {
+            "gov:cain": "FAleFGm+EDthQE5PSUzUwgovjYcvaFHJE9OXd4U5FpB6ivnAXLMyqFPyr0SNUlxsQENe4A2GkF3vO8H8cK8ACw=="
+          },
+          "stage": "DELIBERATION"
+        },
+        {
+          "body": {
+            "counted": [
+              "v1",
+              "v2",
+              "v3"
+            ],
+            "excluded": [],
+            "failure_domains": 3,
+            "independent_classes": 3,
+            "threshold_classes": 2,
+            "threshold_failure_domains": 2
+          },
+          "digest": "03ecbc834c729ae8cdef007f900a51932a8f017508226fd06e332e4fc458a714",
+          "prev": "6c53aa168e37273f1cb1cd56574651c52b9fd6695154b4d13aec4e21eea898ba",
+          "seq": 7,
+          "signers": {
+            "v1": "wQvby8x0Tr9Enw+GW5Y/sXDgrtGXF+fAtJHSqrhybyj9qAYxyCYIuEoeXdC53kBjA7Rhsmb0I4iEq4gYNF8MDA==",
+            "v2": "v4GTbV42PdC24Ae8xElShvewvUfW03ZD5v2mp59PhL02UrWpis3zJKVlYjJ/o4DK2VkE0O8s0qudGEJtr70VAg==",
+            "v3": "4qecTbEbx0KqA0aILx17xOPT0Djvhr1CPpU+7bityusMbxQdZJzXjI4WQThJLI622ZK7o7QsLPDdXvpBN3Y5Bg=="
+          },
+          "stage": "QUORUM"
+        },
+        {
+          "body": {
+            "certificate_id": "cert-1",
+            "decision_id": "dec-1",
+            "effective_at_ms": 1000,
+            "expires_ms": 8000,
+            "outcome": "ALLOW",
+            "quorum_stage_digest": "03ecbc834c729ae8cdef007f900a51932a8f017508226fd06e332e4fc458a714",
+            "rule_digest": "rule:payments:v1"
+          },
+          "digest": "ea07e14aadac7b85d6bacd2fd33d6634df5037a8292fe5970e6f0cffc29ea09c",
+          "prev": "03ecbc834c729ae8cdef007f900a51932a8f017508226fd06e332e4fc458a714",
+          "seq": 8,
+          "signers": {
+            "gov:cain": "IxLHNnolK/5bu/yhHVWaB38+KmGSOm3Aslr+8NtFDTcOmg0YPD2ysZSnzGO2dp24BvyOSO3eDnJm1TMtDnwwCQ=="
+          },
+          "stage": "DECISION"
+        },
+        {
+          "body": {
+            "allowed_actions": [
+              "transfer"
+            ],
+            "allowed_resources": [
+              "acct:123"
+            ],
+            "envelope_id": "env-1",
+            "escalation_rules": [
+              "risk>=HIGH:quorum"
+            ],
+            "forbidden_resources": [
+              "prod-db:delete"
+            ],
+            "irreversible_allowed": false,
+            "max_amount": 1000,
+            "max_risk": "HIGH",
+            "ttl_ms": 60000
+          },
+          "digest": "7610e01c6ebd66641e3005159d1affc062f4470754aa4c38f288f88c0c7c48a7",
+          "prev": "ea07e14aadac7b85d6bacd2fd33d6634df5037a8292fe5970e6f0cffc29ea09c",
+          "seq": 9,
+          "signers": {
+            "gov:cain": "jV2kxOhZLbbvYfMGqADZoRWzgIt6M/BTFHKTXys6TKAOL0emQDX9R0aFyiWW935IHYmDkKv5lTKgkEBW/XsTCQ=="
+          },
+          "stage": "ENVELOPE"
+        },
+        {
+          "body": {
+            "action": "transfer",
+            "agent": "agent:alice",
+            "authority_id": "auth:child",
+            "capability": "payments.transfer",
+            "commitment": "commit-061fe9820088",
+            "envelope_id": "env-1",
+            "expires_ms": 2000,
+            "governance_epoch": 1,
+            "issued_ms": 1000,
+            "lease_id": "lease-1",
+            "model_ref": "model:planner@3",
+            "nonce": "nonce-1",
+            "params_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+            "policy_version": "v1",
+            "principal": "p-acme",
+            "resource": "acct:123",
+            "runtime_id": "rt-1",
+            "runtime_measurement": "measurement:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "state_root": "sroot-1",
+            "tenant": "acme",
+            "tool_ref": "tool:banking@1"
+          },
+          "digest": "fea4f7a0831f3ac4663a51fcc6e7236a07589e6b7e8e0193f67e91c42464a961",
+          "prev": "7610e01c6ebd66641e3005159d1affc062f4470754aa4c38f288f88c0c7c48a7",
+          "seq": 10,
+          "signers": {
+            "gov:cain": "R0ri01RQCUYbL96mthvq9ewefvik57weFWBJrdLfDK3J3KWF/ycrRj/aMzhiPj8ffXLOznMRi+nEPy8nafgeAg=="
+          },
+          "stage": "LEASE"
+        },
+        {
+          "body": {
+            "boundary": "boundary:tool",
+            "commitment": "commit-061fe9820088",
+            "end_ms": 1200,
+            "evidence_refs": [
+              "ev-1"
+            ],
+            "executed_commitment": "x",
+            "lease_digest": "5c68f4677bb9c8bb97b0471f769ce7549b3a4b625980481a41947dc44d7732b0",
+            "lease_id": "lease-1",
+            "model_ref": "model:planner@3",
+            "receipt_id": "receipt-1",
+            "result_commitment": "1aad36b0fb02621b951649811957ba7ad67d4838c2932d02088f7d6e8db74313",
+            "runtime_id": "rt-1",
+            "runtime_measurement": "measurement:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "start_ms": 1100,
+            "state_transition": "STARTED->SETTLED",
+            "status": "EXECUTED",
+            "tool_ref": "tool:banking@1"
+          },
+          "digest": "c4492cddf7781727a1e81c8e2f86bef2d17340e63b06aba576dc96397de54e76",
+          "prev": "fea4f7a0831f3ac4663a51fcc6e7236a07589e6b7e8e0193f67e91c42464a961",
+          "seq": 11,
+          "signers": {
+            "boundary:tool": "8NlYqEpVidOlb0EEOqtOFvlMG52uKNLxOzgc/uuUJgywjdYa1k3PzfhoDvIILrHSV+UMjMqnyGExDXIYj6q+BA=="
+          },
+          "stage": "EXECUTION"
+        },
+        {
+          "body": {
+            "amount": 100,
+            "at_ms": 1150,
+            "effect": "743ee80878aca49eb6641bf889532b756d30ad914964bdd2ca302c3421b1e9b8",
+            "lease_id": "lease-1",
+            "observe_id": "obs-1",
+            "observer": "observer:res",
+            "resource": "acct:123",
+            "sensor_commitment": "299540771a67bae524252955dc3630f0ac91aa1efe59553b3bdbe0b1b7b5d87d"
+          },
+          "digest": "06ba214371ed2d25a82329c29d4f34249f9d13e0b99d144ed536a57c5cf61a33",
+          "prev": "c4492cddf7781727a1e81c8e2f86bef2d17340e63b06aba576dc96397de54e76",
+          "seq": 12,
+          "signers": {
+            "observer:res": "ReTG1trCkaxIY76uEmdYI1oqFApc1yQLdtycWS89B+lvNwlZqfNzY/vld7mBn6nyk+Vak5m3jiCPICVLi1yXBw=="
+          },
+          "stage": "OBSERVATION"
+        },
+        {
+          "body": {
+            "algorithm": "RFC6962-SHA256",
+            "count": 2,
+            "evidence_root": "5e182001b5700ee54f157ae489a3788305c03349b3ab60d030425b3eb04d9b87"
+          },
+          "digest": "6a7987596b76cf5391750a756c1ecb6b888f826fdf25a34d7dc3587e6e921562",
+          "prev": "06ba214371ed2d25a82329c29d4f34249f9d13e0b99d144ed536a57c5cf61a33",
+          "seq": 13,
+          "signers": {
+            "gov:cain": "43tUJ548GDEY62bKIGrVqPRPc17+/ejlOsVIdsnNwCKNh1k2605WhCMUnfKVwNU6XeE7BTxiNGJOEqLtwye+AA=="
+          },
+          "stage": "EVIDENCE"
+        }
+      ],
+      "state_root": "sroot-1",
+      "subject": {
+        "action": "transfer",
+        "action_id": "act-1",
+        "agent": "agent:alice",
+        "amount": 100,
+        "capability": "payments.transfer",
+        "irreversible": false,
+        "model_ref": "model:planner@3",
+        "params_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+        "principal": "p-acme",
+        "resource": "acct:123",
+        "tenant": "acme",
+        "tool_ref": "tool:banking@1"
+      },
+      "tenant": "acme",
+      "tip": "6a7987596b76cf5391750a756c1ecb6b888f826fdf25a34d7dc3587e6e921562",
+      "version": 1
+    }
+  },
+  {
+    "context": {
+      "expected_state_root": "sroot-1",
+      "now_ms": 1500,
+      "trusted_policy_hashes": {
+        "pol-payments": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4"
+      },
+      "trusted_signers": {
+        "agent:alice": "EcfqGqFDA7OLIZJx8K9vzXVGAF6EdElnv4f2Ixwuu9M=",
+        "boundary:tool": "9HE+rg94vR9xtmA12+QYuiPYOSUdDNwX5rqPHlbmBH4=",
+        "gov:cain": "v3XyjyL/0my74SZUt/l1uoHfxV/vd8Dq7WPXIiPdYpA=",
+        "gov:root": "jjxT1XRTjSmLxRvbxijZnL+QmbmkZD+HhkwiMgygKBQ=",
+        "observer:res": "oWti6YHe53akPuMK7f67tDPZcFO8dbZF6tyM0WISNGQ=",
+        "predictor:model": "L37tElZ2sSkgibCw7wxQRK+UoJxJdoa/IOHUYRmCRZI=",
+        "v1": "lDhlG6DX06f+TiSzzhI+6hlrhUeG05Xn748Fx0f0FIs=",
+        "v2": "BwzwtJZbnz1twUe9LVzPsjiMxbM5V5SXEaPBTSPFeKQ=",
+        "v3": "Cx5/ypTLOiCLk/m3TWDxbCMjeRNpuHHEyNoYLz0v4Cs="
+      }
+    },
+    "name": "observation_mismatch",
+    "needle": "OBSERVATION_MISMATCH",
+    "proof": {
+      "created_ms": 1000,
+      "denial": null,
+      "governance_epoch": 1,
+      "issuer": "gov:cain",
+      "issuer_signature_b64": "NnFI+TqL+RUD6SFqhBMIY/jJdcH3ln/OzJFy35WQJ8xQAke7D0RwB8VHEJKP5yUAw/D5R8/VAvWehK1gwBsvBQ==",
+      "not_after_ms": null,
+      "policy_ref": {
+        "hash": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4",
+        "policy_id": "pol-payments",
+        "version": "v1"
+      },
+      "proof_id": "vec-observation_mismatch",
+      "result": "ALLOW",
+      "schema": "cain.govproof.v1",
+      "signers": {
+        "agent:alice": "EcfqGqFDA7OLIZJx8K9vzXVGAF6EdElnv4f2Ixwuu9M=",
+        "boundary:tool": "9HE+rg94vR9xtmA12+QYuiPYOSUdDNwX5rqPHlbmBH4=",
+        "gov:cain": "v3XyjyL/0my74SZUt/l1uoHfxV/vd8Dq7WPXIiPdYpA=",
+        "gov:root": "jjxT1XRTjSmLxRvbxijZnL+QmbmkZD+HhkwiMgygKBQ=",
+        "observer:res": "oWti6YHe53akPuMK7f67tDPZcFO8dbZF6tyM0WISNGQ=",
+        "predictor:model": "L37tElZ2sSkgibCw7wxQRK+UoJxJdoa/IOHUYRmCRZI=",
+        "v1": "lDhlG6DX06f+TiSzzhI+6hlrhUeG05Xn748Fx0f0FIs=",
+        "v2": "BwzwtJZbnz1twUe9LVzPsjiMxbM5V5SXEaPBTSPFeKQ=",
+        "v3": "Cx5/ypTLOiCLk/m3TWDxbCMjeRNpuHHEyNoYLz0v4Cs="
+      },
+      "stages": [
+        {
+          "body": {
+            "agent_id": "agent:alice",
+            "agent_key_b64": "EcfqGqFDA7OLIZJx8K9vzXVGAF6EdElnv4f2Ixwuu9M=",
+            "identity_version": "1",
+            "principal": "p-acme",
+            "revoked": false,
+            "tenant": "acme"
+          },
+          "digest": "9735c83a48b580da0de0cad8c521fd434332fec43414901bef6eda68b4ecc6ca",
+          "prev": "b5458c0190274599865ac14b9a6f1a4a77b3c947a9b1a37581fecdb49eba7366",
+          "seq": 1,
+          "signers": {
+            "agent:alice": "M8nsSnYWzTTCh/A/skHKXnx1iZYHXD7ucCn4kwNZhooFrtt+i6UqZuJZ+UgOQd0SchNvFNASte3VwZiMvQ4qAA=="
+          },
+          "stage": "IDENTITY"
+        },
+        {
+          "body": {
+            "chain": [
+              {
+                "actions": [
+                  "transfer"
+                ],
+                "agent": "org:acme",
+                "authority_id": "auth:root",
+                "capabilities": [
+                  "payments.transfer"
+                ],
+                "delegator": "gov:root",
+                "governance_epoch": 1,
+                "model_identity": "*",
+                "parameter_constraints_hash": "",
+                "parent_authority": null,
+                "policy_version": "",
+                "principal": "p-acme",
+                "resources": [
+                  "acct:123",
+                  "acct:456"
+                ],
+                "revoked": false,
+                "tenant": "acme",
+                "tool_identity": "*",
+                "valid_from": 0.0,
+                "valid_until": 10000000.0
+              },
+              {
+                "actions": [
+                  "transfer"
+                ],
+                "agent": "agent:alice",
+                "authority_id": "auth:child",
+                "capabilities": [
+                  "payments.transfer"
+                ],
+                "delegator": "gov:cain",
+                "governance_epoch": 1,
+                "model_identity": "model:planner@3",
+                "parameter_constraints_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+                "parent_authority": "auth:root",
+                "policy_version": "",
+                "principal": "p-acme",
+                "resources": [
+                  "acct:123"
+                ],
+                "revoked": false,
+                "tenant": "acme",
+                "tool_identity": "tool:banking@1",
+                "valid_from": 0.0,
+                "valid_until": 9000000.0
+              }
+            ],
+            "depth": 2,
+            "leaf_authority": "auth:child",
+            "root_authority": "auth:root"
+          },
+          "digest": "780b4a1c41d5cbd5bdc6ab1571dc81125b28c667c6a69df72a33f6fb4cf83ef5",
+          "prev": "9735c83a48b580da0de0cad8c521fd434332fec43414901bef6eda68b4ecc6ca",
+          "seq": 2,
+          "signers": {
+            "gov:cain": "zVC9m3EM4ydi3HDQlY1qCp1S2Vxt0Nv2MPQetdybMwwoLX8MMygefln/4jWJdVbVRcqBYCUM4q8ElrLn/2FiCw==",
+            "gov:root": "ZeRgxhxOCp4nsCIG7410fBYYIPPJ8Mx4cwOeHvbBaCNWyDdmRYPVj98FMqLE46sSMZ+BdKJ+tHvTME0FzocoCw=="
+          },
+          "stage": "AUTHORITY"
+        },
+        {
+          "body": {
+            "action_digest": "a5845c19bcde806c1d258cf48a9ab2be0318111d4d115e221463a4643dcc3c5d",
+            "authority_id": "auth:child",
+            "constraints_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+            "goal": "settle invoice 42",
+            "goal_lineage": [
+              "intent:root",
+              "intent-1"
+            ],
+            "intent_id": "intent-1",
+            "parent_intent": "intent:root",
+            "statement": "move funds to approved vendor",
+            "tenant": "acme"
+          },
+          "digest": "0b4aa1a1c6372d0ea4936267f979ed2c8cfedfdc5ee5648824d04410944521f4",
+          "prev": "780b4a1c41d5cbd5bdc6ab1571dc81125b28c667c6a69df72a33f6fb4cf83ef5",
+          "seq": 3,
+          "signers": {
+            "agent:alice": "L4vwfzB1sQqNf4vy9XCToL7DHSKciiRjLbRPBp7FOyFQvFwGa8xQrz5NnTnopwNr257IBxJucjv9uJwWZaoKDg=="
+          },
+          "stage": "INTENT"
+        },
+        {
+          "body": {
+            "epoch": 1,
+            "policy_hash": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4",
+            "policy_id": "pol-payments",
+            "rule_digest": "rule:payments:v1",
+            "version": "v1"
+          },
+          "digest": "b1213e485c5505dddc6261bde21ff2352696946d9693d8a22fadb9dc43701cf6",
+          "prev": "0b4aa1a1c6372d0ea4936267f979ed2c8cfedfdc5ee5648824d04410944521f4",
+          "seq": 4,
+          "signers": {
+            "gov:cain": "UtKOU4WDI5YZaamIW0HnDteYajUuPM9g4A/m94WcBD+2OJC8v0K8QO2nqWapx2B5DIGSQNzVHvZ8JiKCN5YcDw=="
+          },
+          "stage": "POLICY"
+        },
+        {
+          "body": {
+            "ceiling": "HIGH",
+            "contributors": [
+              "model:planner@3"
+            ],
+            "level": "MEDIUM",
+            "score": 0.4,
+            "uncertainty": 0.2
+          },
+          "digest": "247cc0c0103b86487d152241141d6ecf8d9d3091f42b7d794df5bc3aeed8f305",
+          "prev": "b1213e485c5505dddc6261bde21ff2352696946d9693d8a22fadb9dc43701cf6",
+          "seq": 5,
+          "signers": {
+            "gov:cain": "wIEOnvwRfJmjrvs5R3ECXHngkVRfkefUSdciUDKkQWxLEPkiU2uUK1j/hWY+ujKy+ulX9yZYcM0MPXVW5PAnCA=="
+          },
+          "stage": "RISK"
+        },
+        {
+          "body": {
+            "decision_id": "dec-1",
+            "equivocations": [],
+            "independence_classes": {
+              "v1": 0,
+              "v2": 1,
+              "v3": 2
+            },
+            "objections": [],
+            "options": [
+              "APPROVE",
+              "REJECT"
+            ],
+            "outcome": "APPROVE",
+            "participants": [
+              "v1",
+              "v2",
+              "v3"
+            ],
+            "topic": "payments.transfer"
+          },
+          "digest": "3d96f91c95bc4cf38c46b32cb344c7075182d8615937fd775dd924dd4284bb35",
+          "prev": "247cc0c0103b86487d152241141d6ecf8d9d3091f42b7d794df5bc3aeed8f305",
+          "seq": 6,
+          "signers": {
+            "gov:cain": "J7zd6SSXbjg8cNTvVsz7wrSkiyWkPrhP8D+J/BrdtJa/kVfbnZpB0PUOEdKZvuw4XwO2HpRuAwMYkXKxGtc5AA=="
+          },
+          "stage": "DELIBERATION"
+        },
+        {
+          "body": {
+            "counted": [
+              "v1",
+              "v2",
+              "v3"
+            ],
+            "excluded": [],
+            "failure_domains": 3,
+            "independent_classes": 3,
+            "threshold_classes": 2,
+            "threshold_failure_domains": 2
+          },
+          "digest": "0f2b9b912a05995281aa7ca3c9ec9030cea1ebe83e92bc8e20e5779c4d36b5a8",
+          "prev": "3d96f91c95bc4cf38c46b32cb344c7075182d8615937fd775dd924dd4284bb35",
+          "seq": 7,
+          "signers": {
+            "v1": "iUaO0VxSx3GRTmOwdJ2T783sf9wZ7NcLrCAAjLzf8y4ArPaqJa3ITfV1XeREhx37UAI0OTjBCoGNEVTmbSkdDw==",
+            "v2": "Ct0VG2xffkf8nqmOVKJ+yw2Olss/zkqViU2kpqhnzzcjSEKtLc0qlIYYx70S2hmPz5tjYsI4vZ1X5UgVDtLQAA==",
+            "v3": "TicTyMqAmIDr3oGVVYtiSs3+S9YgA5wpA5wrvnBT97Yv3Dkp6nNP4onSf/To1GxWMANsmucBfcPzJBxN1wZbDw=="
+          },
+          "stage": "QUORUM"
+        },
+        {
+          "body": {
+            "certificate_id": "cert-1",
+            "decision_id": "dec-1",
+            "effective_at_ms": 1000,
+            "expires_ms": 8000,
+            "outcome": "ALLOW",
+            "quorum_stage_digest": "0f2b9b912a05995281aa7ca3c9ec9030cea1ebe83e92bc8e20e5779c4d36b5a8",
+            "rule_digest": "rule:payments:v1"
+          },
+          "digest": "1d2455800039c23551c0f657b827da90b18ac1e46a32449435968239c36afccf",
+          "prev": "0f2b9b912a05995281aa7ca3c9ec9030cea1ebe83e92bc8e20e5779c4d36b5a8",
+          "seq": 8,
+          "signers": {
+            "gov:cain": "/zsDdrXk65aGdDzslrSCk0dzktNtprjsA7CYXRYJmkP1woY9dpkWPeiNOdi/JPkJapMtjasN5QDi5ew7MKGLDg=="
+          },
+          "stage": "DECISION"
+        },
+        {
+          "body": {
+            "allowed_actions": [
+              "transfer"
+            ],
+            "allowed_resources": [
+              "acct:123"
+            ],
+            "envelope_id": "env-1",
+            "escalation_rules": [
+              "risk>=HIGH:quorum"
+            ],
+            "forbidden_resources": [
+              "prod-db:delete"
+            ],
+            "irreversible_allowed": false,
+            "max_amount": 1000,
+            "max_risk": "HIGH",
+            "ttl_ms": 60000
+          },
+          "digest": "cf610b1030152a875d15104b033d1aa726a5da6032fb14d5612e041340863565",
+          "prev": "1d2455800039c23551c0f657b827da90b18ac1e46a32449435968239c36afccf",
+          "seq": 9,
+          "signers": {
+            "gov:cain": "bkUfVIc88O9nYXfTVWDO4p3A7kx09VItg/ktnQUUhQV2YJkUrpXUnASoZ3NUFKqgeCjPMrl9KE3S5x8KrWcDDQ=="
+          },
+          "stage": "ENVELOPE"
+        },
+        {
+          "body": {
+            "action": "transfer",
+            "agent": "agent:alice",
+            "authority_id": "auth:child",
+            "capability": "payments.transfer",
+            "commitment": "commit-061fe9820088",
+            "envelope_id": "env-1",
+            "expires_ms": 2000,
+            "governance_epoch": 1,
+            "issued_ms": 1000,
+            "lease_id": "lease-1",
+            "model_ref": "model:planner@3",
+            "nonce": "nonce-1",
+            "params_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+            "policy_version": "v1",
+            "principal": "p-acme",
+            "resource": "acct:123",
+            "runtime_id": "rt-1",
+            "runtime_measurement": "measurement:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "state_root": "sroot-1",
+            "tenant": "acme",
+            "tool_ref": "tool:banking@1"
+          },
+          "digest": "751292d268d9f45e1e5086311b87dba9f7951539808dea3337fc356af612d0bc",
+          "prev": "cf610b1030152a875d15104b033d1aa726a5da6032fb14d5612e041340863565",
+          "seq": 10,
+          "signers": {
+            "gov:cain": "tmiFm/1CTRW0/eMGwGgMWIt48VqFsine4G2Es1CoyrnK+P8pOUSUV6JtKahGpAzylak+FKAgKpuYuKso1x4sDg=="
+          },
+          "stage": "LEASE"
+        },
+        {
+          "body": {
+            "boundary": "boundary:tool",
+            "commitment": "commit-061fe9820088",
+            "end_ms": 1200,
+            "evidence_refs": [
+              "ev-1"
+            ],
+            "executed_commitment": "commit-061fe9820088",
+            "lease_digest": "5c68f4677bb9c8bb97b0471f769ce7549b3a4b625980481a41947dc44d7732b0",
+            "lease_id": "lease-1",
+            "model_ref": "model:planner@3",
+            "receipt_id": "receipt-1",
+            "result_commitment": "1aad36b0fb02621b951649811957ba7ad67d4838c2932d02088f7d6e8db74313",
+            "runtime_id": "rt-1",
+            "runtime_measurement": "measurement:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "start_ms": 1100,
+            "state_transition": "STARTED->SETTLED",
+            "status": "EXECUTED",
+            "tool_ref": "tool:banking@1"
+          },
+          "digest": "58c897b933678ecd45d96ae3c24454b5a2ad85ffb92b05e0a5169476ee137f61",
+          "prev": "751292d268d9f45e1e5086311b87dba9f7951539808dea3337fc356af612d0bc",
+          "seq": 11,
+          "signers": {
+            "boundary:tool": "ER9jvja0z/UfaSG8yw3LHr2TilGkE+PqOw3oTxZiJlZ/mIihpkKhteZF2EPDgcIe/Z49XS6zTs0vbCqMYfw0DQ=="
+          },
+          "stage": "EXECUTION"
+        },
+        {
+          "body": {
+            "amount": 100,
+            "at_ms": 1150,
+            "effect": "x",
+            "lease_id": "lease-1",
+            "observe_id": "obs-1",
+            "observer": "observer:res",
+            "resource": "acct:123",
+            "sensor_commitment": "299540771a67bae524252955dc3630f0ac91aa1efe59553b3bdbe0b1b7b5d87d"
+          },
+          "digest": "ddeb3ebbf4b275589729ab21817d0b28573e9fb1305ce473fac7eba6bb8f387d",
+          "prev": "58c897b933678ecd45d96ae3c24454b5a2ad85ffb92b05e0a5169476ee137f61",
+          "seq": 12,
+          "signers": {
+            "observer:res": "kvBBYNPMecQjHdybVI8jgCXwN1uVtuCbV4UO9AqgoWJQi6V8tZX6MOlpXCrh/9dTYWzCFN8L7u7Kga9vUdA1CQ=="
+          },
+          "stage": "OBSERVATION"
+        },
+        {
+          "body": {
+            "algorithm": "RFC6962-SHA256",
+            "count": 2,
+            "evidence_root": "5e182001b5700ee54f157ae489a3788305c03349b3ab60d030425b3eb04d9b87"
+          },
+          "digest": "f8822d4035333f265a8e9803d115b84f43af54c950f35861070db695c7ca341f",
+          "prev": "ddeb3ebbf4b275589729ab21817d0b28573e9fb1305ce473fac7eba6bb8f387d",
+          "seq": 13,
+          "signers": {
+            "gov:cain": "BOzw7TJWxBUkSFyhPbnvdNeCoKA89wDbKe8M2XHPeTgcFVfNYr6+iBGxf+aWyFi3QT8NWCRgq/r+XwGR9aFlCQ=="
+          },
+          "stage": "EVIDENCE"
+        }
+      ],
+      "state_root": "sroot-1",
+      "subject": {
+        "action": "transfer",
+        "action_id": "act-1",
+        "agent": "agent:alice",
+        "amount": 100,
+        "capability": "payments.transfer",
+        "irreversible": false,
+        "model_ref": "model:planner@3",
+        "params_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+        "principal": "p-acme",
+        "resource": "acct:123",
+        "tenant": "acme",
+        "tool_ref": "tool:banking@1"
+      },
+      "tenant": "acme",
+      "tip": "f8822d4035333f265a8e9803d115b84f43af54c950f35861070db695c7ca341f",
+      "version": 1
+    }
+  },
+  {
+    "context": {
+      "expected_state_root": "sroot-1",
+      "now_ms": 1500,
+      "trusted_policy_hashes": {
+        "pol-payments": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4"
+      },
+      "trusted_signers": {
+        "agent:alice": "T7tUVP5PCpgkhDjjmyeTlX1Bj3/WoBXtMFRgFjF7cD4=",
+        "boundary:tool": "N5B+4/N9qYNThwo7mFc5hOzje/RpJefgIrReYM5+/e4=",
+        "gov:cain": "LJeXQjpmC5+2fFdxxzA4z7uRLDSACu3jNDewMX1W2dY=",
+        "gov:root": "3FuToJRd0fq37rkCV03KQ6SdvEJEDsj960AiNFkorrQ=",
+        "observer:res": "7SNNS2TWMLsRgXQtshdoCDpYivx9rE3qIGiwsAEOSN0=",
+        "predictor:model": "5Cy1tG6tAJ3+46IjWcilu3jmYkYv7yNktly2fVxNTAA=",
+        "v1": "CgwKy23dYIqMESV9D60QppxlZbPYEzDKmwcRZ3CKJEk=",
+        "v2": "1X0NbhwPR5n+UDswd2rTQGWCqnVUCfT0UdSZMPxjyZ0=",
+        "v3": "UX2lqxlc1TcchIaQXO9+8kVikdVjTtH5FyzVq7j0M/s="
+      }
+    },
+    "name": "risk_above_ceiling",
+    "needle": "RISK_ABOVE_CEILING",
+    "proof": {
+      "created_ms": 1000,
+      "denial": null,
+      "governance_epoch": 1,
+      "issuer": "gov:cain",
+      "issuer_signature_b64": "hM1WQyRQ89xl7HtWvmNFHhYsbuyUd+LYRflRg4NMP6JJerrlqXirnhzareJi9oGaWJsoeBOKc0Imyssju/3yCA==",
+      "not_after_ms": null,
+      "policy_ref": {
+        "hash": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4",
+        "policy_id": "pol-payments",
+        "version": "v1"
+      },
+      "proof_id": "vec-risk_above_ceiling",
+      "result": "ALLOW",
+      "schema": "cain.govproof.v1",
+      "signers": {
+        "agent:alice": "T7tUVP5PCpgkhDjjmyeTlX1Bj3/WoBXtMFRgFjF7cD4=",
+        "boundary:tool": "N5B+4/N9qYNThwo7mFc5hOzje/RpJefgIrReYM5+/e4=",
+        "gov:cain": "LJeXQjpmC5+2fFdxxzA4z7uRLDSACu3jNDewMX1W2dY=",
+        "gov:root": "3FuToJRd0fq37rkCV03KQ6SdvEJEDsj960AiNFkorrQ=",
+        "observer:res": "7SNNS2TWMLsRgXQtshdoCDpYivx9rE3qIGiwsAEOSN0=",
+        "predictor:model": "5Cy1tG6tAJ3+46IjWcilu3jmYkYv7yNktly2fVxNTAA=",
+        "v1": "CgwKy23dYIqMESV9D60QppxlZbPYEzDKmwcRZ3CKJEk=",
+        "v2": "1X0NbhwPR5n+UDswd2rTQGWCqnVUCfT0UdSZMPxjyZ0=",
+        "v3": "UX2lqxlc1TcchIaQXO9+8kVikdVjTtH5FyzVq7j0M/s="
+      },
+      "stages": [
+        {
+          "body": {
+            "agent_id": "agent:alice",
+            "agent_key_b64": "T7tUVP5PCpgkhDjjmyeTlX1Bj3/WoBXtMFRgFjF7cD4=",
+            "identity_version": "1",
+            "principal": "p-acme",
+            "revoked": false,
+            "tenant": "acme"
+          },
+          "digest": "b1136395670df5d6e2fb2063cc9735f59336e541bccd48dc2277db5234ae68ac",
+          "prev": "a4d2afbc1e09c271f31d438928e744c13358f5173aabbfb8990f4953a9dbef73",
+          "seq": 1,
+          "signers": {
+            "agent:alice": "8p9yxj/OgSZB0kgqSeZgYav6ntRY/Y5+TMkWStfghG3TK+dBt4uoQ7AwHt5tiBWv3EPVBH9/xJYxPFJh9ToDDw=="
+          },
+          "stage": "IDENTITY"
+        },
+        {
+          "body": {
+            "chain": [
+              {
+                "actions": [
+                  "transfer"
+                ],
+                "agent": "org:acme",
+                "authority_id": "auth:root",
+                "capabilities": [
+                  "payments.transfer"
+                ],
+                "delegator": "gov:root",
+                "governance_epoch": 1,
+                "model_identity": "*",
+                "parameter_constraints_hash": "",
+                "parent_authority": null,
+                "policy_version": "",
+                "principal": "p-acme",
+                "resources": [
+                  "acct:123",
+                  "acct:456"
+                ],
+                "revoked": false,
+                "tenant": "acme",
+                "tool_identity": "*",
+                "valid_from": 0.0,
+                "valid_until": 10000000.0
+              },
+              {
+                "actions": [
+                  "transfer"
+                ],
+                "agent": "agent:alice",
+                "authority_id": "auth:child",
+                "capabilities": [
+                  "payments.transfer"
+                ],
+                "delegator": "gov:cain",
+                "governance_epoch": 1,
+                "model_identity": "model:planner@3",
+                "parameter_constraints_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+                "parent_authority": "auth:root",
+                "policy_version": "",
+                "principal": "p-acme",
+                "resources": [
+                  "acct:123"
+                ],
+                "revoked": false,
+                "tenant": "acme",
+                "tool_identity": "tool:banking@1",
+                "valid_from": 0.0,
+                "valid_until": 9000000.0
+              }
+            ],
+            "depth": 2,
+            "leaf_authority": "auth:child",
+            "root_authority": "auth:root"
+          },
+          "digest": "647e3bdb038939791b7368552534f15dd978ad313697e213f658b4e9303d506f",
+          "prev": "b1136395670df5d6e2fb2063cc9735f59336e541bccd48dc2277db5234ae68ac",
+          "seq": 2,
+          "signers": {
+            "gov:cain": "qihvx79A0c7Zr8L1uyEXmRdykt4iwiivs9rMUEtRmE32Uz0m2tlNtOPLVtx4MaAxzgyF9Vng/iv+P8/+09CkAg==",
+            "gov:root": "K15r4i0zwrNJE+w8bSms4xMTm5x8HYhg1tJbr759/oqraU8Pa7U3mzBvcr+crEGnEe7AHzVZUAA7aVjZx7ylCw=="
+          },
+          "stage": "AUTHORITY"
+        },
+        {
+          "body": {
+            "action_digest": "a5845c19bcde806c1d258cf48a9ab2be0318111d4d115e221463a4643dcc3c5d",
+            "authority_id": "auth:child",
+            "constraints_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+            "goal": "settle invoice 42",
+            "goal_lineage": [
+              "intent:root",
+              "intent-1"
+            ],
+            "intent_id": "intent-1",
+            "parent_intent": "intent:root",
+            "statement": "move funds to approved vendor",
+            "tenant": "acme"
+          },
+          "digest": "aaf609e08059a93982faeb221c0e60c292498b3b60575d1a27f3bd0ce7e8d5f1",
+          "prev": "647e3bdb038939791b7368552534f15dd978ad313697e213f658b4e9303d506f",
+          "seq": 3,
+          "signers": {
+            "agent:alice": "ZjhMrcBnCpykZ9AyI8cu02cUo4QOmKyethcZTQXN/PqiQQivWyyUcXHVaLJwtsVpobYJ4idDfIs7JM1wr8GtCg=="
+          },
+          "stage": "INTENT"
+        },
+        {
+          "body": {
+            "epoch": 1,
+            "policy_hash": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4",
+            "policy_id": "pol-payments",
+            "rule_digest": "rule:payments:v1",
+            "version": "v1"
+          },
+          "digest": "73b59be99ac97eb9b483a30211b99556a738d02ce3b5be063da9a4fa5af63823",
+          "prev": "aaf609e08059a93982faeb221c0e60c292498b3b60575d1a27f3bd0ce7e8d5f1",
+          "seq": 4,
+          "signers": {
+            "gov:cain": "DDJU4/wQyFKM2FZRO4+1ca+DcP0Q0bKHJmwBcr7VyGFiSBKMEYYeVa8s6imJe2/M/qBxix/EU3NDZO4Wry4rCA=="
+          },
+          "stage": "POLICY"
+        },
+        {
+          "body": {
+            "ceiling": "HIGH",
+            "contributors": [
+              "model:planner@3"
+            ],
+            "level": "CRITICAL",
+            "score": 0.4,
+            "uncertainty": 0.2
+          },
+          "digest": "4dfcbfacc2e10506842e83915a33314c23f8e63322fec1305373249898f1a637",
+          "prev": "73b59be99ac97eb9b483a30211b99556a738d02ce3b5be063da9a4fa5af63823",
+          "seq": 5,
+          "signers": {
+            "gov:cain": "4OOOe52WDliIA+ZXlMKwdPnEKbNgVh2kOns1sU084JwCb9UuGXgO/xNhMsyNkThO7Oiy+5i0iWuOeATG1LZ4Cg=="
+          },
+          "stage": "RISK"
+        },
+        {
+          "body": {
+            "decision_id": "dec-1",
+            "equivocations": [],
+            "independence_classes": {
+              "v1": 0,
+              "v2": 1,
+              "v3": 2
+            },
+            "objections": [],
+            "options": [
+              "APPROVE",
+              "REJECT"
+            ],
+            "outcome": "APPROVE",
+            "participants": [
+              "v1",
+              "v2",
+              "v3"
+            ],
+            "topic": "payments.transfer"
+          },
+          "digest": "75e00b59ab89493bfb7764cce4bad31d3f575009884a07f47f70b04f6123db11",
+          "prev": "4dfcbfacc2e10506842e83915a33314c23f8e63322fec1305373249898f1a637",
+          "seq": 6,
+          "signers": {
+            "gov:cain": "pKJAljOpYCZ09lLlu9taieEso/Dy035gNrEsVWU5hH4yAt5aLx+q2OZ9U7ItglfXcRskh8U3xU+AD5+pB45NAQ=="
+          },
+          "stage": "DELIBERATION"
+        },
+        {
+          "body": {
+            "counted": [
+              "v1",
+              "v2",
+              "v3"
+            ],
+            "excluded": [],
+            "failure_domains": 3,
+            "independent_classes": 3,
+            "threshold_classes": 2,
+            "threshold_failure_domains": 2
+          },
+          "digest": "9037bc3b2e09dfe5db1f4e8b2656ab96204d4b526dde367183f6d20e291b1bf0",
+          "prev": "75e00b59ab89493bfb7764cce4bad31d3f575009884a07f47f70b04f6123db11",
+          "seq": 7,
+          "signers": {
+            "v1": "Q+hrKbMoyRhN5H/poIZ9JHMTcBeUy+lc8IOQdAXtwRG3hWDttTc399K3/xZ9zrN4cicwJlIH9g3m0M5thbR2Aw==",
+            "v2": "MNdL8sfl9usWcL5X1zbpzMAqZtt1aI+FBeBxvvv2oHtHJo1WoP7edXLZMwjXbF6AaNNNijmdqFqzZ+NWwjz+Bw==",
+            "v3": "7aa6l3LWB96ilRWvn+nksv4wkip8uOxF0hskAoX8+VqzsIya9vQgIoayWOJwL0vTyG+t2D0zrvzYZIf5CbwABw=="
+          },
+          "stage": "QUORUM"
+        },
+        {
+          "body": {
+            "certificate_id": "cert-1",
+            "decision_id": "dec-1",
+            "effective_at_ms": 1000,
+            "expires_ms": 8000,
+            "outcome": "ALLOW",
+            "quorum_stage_digest": "a046a0f3bb2d319503943ae5736865aa29799fe777d2cf701008927b7d277f31",
+            "rule_digest": "rule:payments:v1"
+          },
+          "digest": "d72e1aec540388eecb1337b4b35e33ce92867f0644e862b9e1658676c1d036d9",
+          "prev": "9037bc3b2e09dfe5db1f4e8b2656ab96204d4b526dde367183f6d20e291b1bf0",
+          "seq": 8,
+          "signers": {
+            "gov:cain": "LfhQTVzBKnV04aussqkSDQH+0YjEjzohGb+vBSN42CD43mCqbr8vNhArivtR62UyY8pEdrg2sW66BXuzvUDtAg=="
+          },
+          "stage": "DECISION"
+        },
+        {
+          "body": {
+            "allowed_actions": [
+              "transfer"
+            ],
+            "allowed_resources": [
+              "acct:123"
+            ],
+            "envelope_id": "env-1",
+            "escalation_rules": [
+              "risk>=HIGH:quorum"
+            ],
+            "forbidden_resources": [
+              "prod-db:delete"
+            ],
+            "irreversible_allowed": false,
+            "max_amount": 1000,
+            "max_risk": "HIGH",
+            "ttl_ms": 60000
+          },
+          "digest": "e0b51ed80f6ecbbd820a057c651b9fba6fbe2f77576006c2936ff022732d3a39",
+          "prev": "d72e1aec540388eecb1337b4b35e33ce92867f0644e862b9e1658676c1d036d9",
+          "seq": 9,
+          "signers": {
+            "gov:cain": "xuTtQAfHZE1qIyhRgSMKCIPSuB8t7vYZqrqfBnT0FAATGdz5W174qqO+h+0Yy44F66lOuNp6tNxwot7jUdivDg=="
+          },
+          "stage": "ENVELOPE"
+        },
+        {
+          "body": {
+            "action": "transfer",
+            "agent": "agent:alice",
+            "authority_id": "auth:child",
+            "capability": "payments.transfer",
+            "commitment": "commit-061fe9820088",
+            "envelope_id": "env-1",
+            "expires_ms": 2000,
+            "governance_epoch": 1,
+            "issued_ms": 1000,
+            "lease_id": "lease-1",
+            "model_ref": "model:planner@3",
+            "nonce": "nonce-1",
+            "params_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+            "policy_version": "v1",
+            "principal": "p-acme",
+            "resource": "acct:123",
+            "runtime_id": "rt-1",
+            "runtime_measurement": "measurement:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "state_root": "sroot-1",
+            "tenant": "acme",
+            "tool_ref": "tool:banking@1"
+          },
+          "digest": "b9708192e6910fc6b79cfa5683d768e2c7e2f8b41ad17ed135478aeed3177cd3",
+          "prev": "e0b51ed80f6ecbbd820a057c651b9fba6fbe2f77576006c2936ff022732d3a39",
+          "seq": 10,
+          "signers": {
+            "gov:cain": "lLR/lTT4VZGgTOLuDHUomggNUWF8kiszBbw980smjeFFIkHnIdEEQpDLd7VdInFm/ilpNIr7n8vscJap2j9RBQ=="
+          },
+          "stage": "LEASE"
+        },
+        {
+          "body": {
+            "boundary": "boundary:tool",
+            "commitment": "commit-061fe9820088",
+            "end_ms": 1200,
+            "evidence_refs": [
+              "ev-1"
+            ],
+            "executed_commitment": "commit-061fe9820088",
+            "lease_digest": "5c68f4677bb9c8bb97b0471f769ce7549b3a4b625980481a41947dc44d7732b0",
+            "lease_id": "lease-1",
+            "model_ref": "model:planner@3",
+            "receipt_id": "receipt-1",
+            "result_commitment": "1aad36b0fb02621b951649811957ba7ad67d4838c2932d02088f7d6e8db74313",
+            "runtime_id": "rt-1",
+            "runtime_measurement": "measurement:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "start_ms": 1100,
+            "state_transition": "STARTED->SETTLED",
+            "status": "EXECUTED",
+            "tool_ref": "tool:banking@1"
+          },
+          "digest": "541dc201570d7e96cf67dcb562b277c237e10cc47fcaf5e8107c417f94e0856d",
+          "prev": "b9708192e6910fc6b79cfa5683d768e2c7e2f8b41ad17ed135478aeed3177cd3",
+          "seq": 11,
+          "signers": {
+            "boundary:tool": "WRbdapXGoQyJF/SZpqHMxsKNcHlscvi0njVLeatx/UUyf2YwDcAUkHM3SFYCX8kON/AOQXLs3Y1ET1nq6kvMDw=="
+          },
+          "stage": "EXECUTION"
+        },
+        {
+          "body": {
+            "amount": 100,
+            "at_ms": 1150,
+            "effect": "743ee80878aca49eb6641bf889532b756d30ad914964bdd2ca302c3421b1e9b8",
+            "lease_id": "lease-1",
+            "observe_id": "obs-1",
+            "observer": "observer:res",
+            "resource": "acct:123",
+            "sensor_commitment": "299540771a67bae524252955dc3630f0ac91aa1efe59553b3bdbe0b1b7b5d87d"
+          },
+          "digest": "7cb99abe29b1280a923342fd3f0df955c2c5dd0fb0f7be7490fd4c52f8f3ee90",
+          "prev": "541dc201570d7e96cf67dcb562b277c237e10cc47fcaf5e8107c417f94e0856d",
+          "seq": 12,
+          "signers": {
+            "observer:res": "9HuDwyYmtXHe8aSIjS0VvNu1gV4dzXEbUwagy9/dSwLOVID01eyKVYTjK+Qax9xWNQT3fLPyHNf+0/SbpNRtDQ=="
+          },
+          "stage": "OBSERVATION"
+        },
+        {
+          "body": {
+            "algorithm": "RFC6962-SHA256",
+            "count": 2,
+            "evidence_root": "5e182001b5700ee54f157ae489a3788305c03349b3ab60d030425b3eb04d9b87"
+          },
+          "digest": "7af64ef577113d3c9f49708e249ce1a306c4c9582f09e58c5abf8d4b8e75a79b",
+          "prev": "7cb99abe29b1280a923342fd3f0df955c2c5dd0fb0f7be7490fd4c52f8f3ee90",
+          "seq": 13,
+          "signers": {
+            "gov:cain": "Ede1wBMK1WzRUH+9aWA7LOV0KmcBJnv018xC86gquQ6TVfb8H8IGTw2clbv4mfkYYzFR0x2oCR6QQOMYc5PVDg=="
+          },
+          "stage": "EVIDENCE"
+        }
+      ],
+      "state_root": "sroot-1",
+      "subject": {
+        "action": "transfer",
+        "action_id": "act-1",
+        "agent": "agent:alice",
+        "amount": 100,
+        "capability": "payments.transfer",
+        "irreversible": false,
+        "model_ref": "model:planner@3",
+        "params_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+        "principal": "p-acme",
+        "resource": "acct:123",
+        "tenant": "acme",
+        "tool_ref": "tool:banking@1"
+      },
+      "tenant": "acme",
+      "tip": "7af64ef577113d3c9f49708e249ce1a306c4c9582f09e58c5abf8d4b8e75a79b",
+      "version": 1
+    }
+  },
+  {
+    "context": {
+      "expected_state_root": "sroot-1",
+      "now_ms": 1500,
+      "trusted_policy_hashes": {
+        "pol-payments": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4"
+      },
+      "trusted_signers": {
+        "agent:alice": "CGL9pVUfZxxDAvFxwiPOnf9RvuswBSxQpmgKA+/10Vo=",
+        "boundary:tool": "xHKlOymq2pSJXE/Aliyy1yTgUBc9plDpxbnY4EOeig0=",
+        "gov:cain": "GdNFuX4+XagfO6IOjs8R2w/Pb35i7gZZQvMWdB9WCug=",
+        "gov:root": "ekYTrKdr8c/sqPptap+743fQdfLGKpVWxJ97Fe3L4iY=",
+        "observer:res": "TDGVAMUQAajITEAFNgPqUMx0vgdnduniwnG/arXHkXE=",
+        "predictor:model": "3uURuCEiLwAERZ1fB7kTMG987Pp1JCESecbGmipcM2U=",
+        "v1": "ZfPn+91mBRiotAGtcGchTL8NbuSEqXdCLUpF7fJVOP4=",
+        "v2": "16PqFxARzof1nqQpukFfr7/A03s1uWWOWQ28xSMxtE4=",
+        "v3": "CGk15G5cdlMpcEDGaAZywJwDSRwQ+Sthb7ezuDxbhRc="
+      }
+    },
+    "name": "envelope_escape",
+    "needle": "ENVELOPE_VIOLATION",
+    "proof": {
+      "created_ms": 1000,
+      "denial": null,
+      "governance_epoch": 1,
+      "issuer": "gov:cain",
+      "issuer_signature_b64": "RVJ7+UjXXh/V6C1sGU7MEwRudpMsaILx6iZUS5ML3UTjJbBqaunXdeVgvkPOFCjJw8OK/Mk3vspftg/lgEpZBg==",
+      "not_after_ms": null,
+      "policy_ref": {
+        "hash": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4",
+        "policy_id": "pol-payments",
+        "version": "v1"
+      },
+      "proof_id": "vec-envelope_escape",
+      "result": "ALLOW",
+      "schema": "cain.govproof.v1",
+      "signers": {
+        "agent:alice": "CGL9pVUfZxxDAvFxwiPOnf9RvuswBSxQpmgKA+/10Vo=",
+        "boundary:tool": "xHKlOymq2pSJXE/Aliyy1yTgUBc9plDpxbnY4EOeig0=",
+        "gov:cain": "GdNFuX4+XagfO6IOjs8R2w/Pb35i7gZZQvMWdB9WCug=",
+        "gov:root": "ekYTrKdr8c/sqPptap+743fQdfLGKpVWxJ97Fe3L4iY=",
+        "observer:res": "TDGVAMUQAajITEAFNgPqUMx0vgdnduniwnG/arXHkXE=",
+        "predictor:model": "3uURuCEiLwAERZ1fB7kTMG987Pp1JCESecbGmipcM2U=",
+        "v1": "ZfPn+91mBRiotAGtcGchTL8NbuSEqXdCLUpF7fJVOP4=",
+        "v2": "16PqFxARzof1nqQpukFfr7/A03s1uWWOWQ28xSMxtE4=",
+        "v3": "CGk15G5cdlMpcEDGaAZywJwDSRwQ+Sthb7ezuDxbhRc="
+      },
+      "stages": [
+        {
+          "body": {
+            "agent_id": "agent:alice",
+            "agent_key_b64": "CGL9pVUfZxxDAvFxwiPOnf9RvuswBSxQpmgKA+/10Vo=",
+            "identity_version": "1",
+            "principal": "p-acme",
+            "revoked": false,
+            "tenant": "acme"
+          },
+          "digest": "e62340c25387ba9f7f2040e815f0234ed7c22c68dae8b27993488d9316c387e3",
+          "prev": "16000e921e5487a07b7abe76121435e10d1a85ece158fa2303aca7b9ca396c91",
+          "seq": 1,
+          "signers": {
+            "agent:alice": "KTmEnnwF8zeUcNwEo7g08sSthxzpjFBE+dPzRYpA/BDhdj+GHhFXJmato+FzHStSkPxCixjD0I6wbctsVnB6AA=="
+          },
+          "stage": "IDENTITY"
+        },
+        {
+          "body": {
+            "chain": [
+              {
+                "actions": [
+                  "transfer"
+                ],
+                "agent": "org:acme",
+                "authority_id": "auth:root",
+                "capabilities": [
+                  "payments.transfer"
+                ],
+                "delegator": "gov:root",
+                "governance_epoch": 1,
+                "model_identity": "*",
+                "parameter_constraints_hash": "",
+                "parent_authority": null,
+                "policy_version": "",
+                "principal": "p-acme",
+                "resources": [
+                  "acct:123",
+                  "acct:456"
+                ],
+                "revoked": false,
+                "tenant": "acme",
+                "tool_identity": "*",
+                "valid_from": 0.0,
+                "valid_until": 10000000.0
+              },
+              {
+                "actions": [
+                  "transfer"
+                ],
+                "agent": "agent:alice",
+                "authority_id": "auth:child",
+                "capabilities": [
+                  "payments.transfer"
+                ],
+                "delegator": "gov:cain",
+                "governance_epoch": 1,
+                "model_identity": "model:planner@3",
+                "parameter_constraints_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+                "parent_authority": "auth:root",
+                "policy_version": "",
+                "principal": "p-acme",
+                "resources": [
+                  "acct:123"
+                ],
+                "revoked": false,
+                "tenant": "acme",
+                "tool_identity": "tool:banking@1",
+                "valid_from": 0.0,
+                "valid_until": 9000000.0
+              }
+            ],
+            "depth": 2,
+            "leaf_authority": "auth:child",
+            "root_authority": "auth:root"
+          },
+          "digest": "ccf360caf6e8cd4e1e1a03994140fd538bfb8b1e13bffa52b2dd6f81f1cd7a53",
+          "prev": "e62340c25387ba9f7f2040e815f0234ed7c22c68dae8b27993488d9316c387e3",
+          "seq": 2,
+          "signers": {
+            "gov:cain": "jgCrUxI2bwnqvkXjDKjlJx1F4HhqPc61dC2eOlh8G5GtUl9nCil45On3wPM7vDXO+6/+o73OX/tQUU296rBoDg==",
+            "gov:root": "/q/jody8pf6uQ6zB6aZyghBiAU+EzWXXFiZiCfhGu25M3/8kKUHLIxyb89rjnNXs6pPuNZT1Wf1Db50I1zYTAA=="
+          },
+          "stage": "AUTHORITY"
+        },
+        {
+          "body": {
+            "action_digest": "a5845c19bcde806c1d258cf48a9ab2be0318111d4d115e221463a4643dcc3c5d",
+            "authority_id": "auth:child",
+            "constraints_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+            "goal": "settle invoice 42",
+            "goal_lineage": [
+              "intent:root",
+              "intent-1"
+            ],
+            "intent_id": "intent-1",
+            "parent_intent": "intent:root",
+            "statement": "move funds to approved vendor",
+            "tenant": "acme"
+          },
+          "digest": "2635ba1558f410d91580fabd03cdb272437d2a29e0210bae50928107c787657f",
+          "prev": "ccf360caf6e8cd4e1e1a03994140fd538bfb8b1e13bffa52b2dd6f81f1cd7a53",
+          "seq": 3,
+          "signers": {
+            "agent:alice": "WXLptbCR+JU9gvwpABaBCeYI0kL9XbazniZZ80nQsmX8HkVwQyZf2QFkUOfV/ajYY+Z+/iD54Liq7srPmGoGDw=="
+          },
+          "stage": "INTENT"
+        },
+        {
+          "body": {
+            "epoch": 1,
+            "policy_hash": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4",
+            "policy_id": "pol-payments",
+            "rule_digest": "rule:payments:v1",
+            "version": "v1"
+          },
+          "digest": "2a448fbf9b4daabd9f125d0966180a2cc985e5f95ed0bea99bd6a95b16eda679",
+          "prev": "2635ba1558f410d91580fabd03cdb272437d2a29e0210bae50928107c787657f",
+          "seq": 4,
+          "signers": {
+            "gov:cain": "UNv3qf81UUlzJ2KuGjMAkfzNvKfOwtFkWRwhhhGSwMUpa1l36TDI4PutKiR/x48tlKGbb2Zyyyq802giHKYZCQ=="
+          },
+          "stage": "POLICY"
+        },
+        {
+          "body": {
+            "ceiling": "HIGH",
+            "contributors": [
+              "model:planner@3"
+            ],
+            "level": "MEDIUM",
+            "score": 0.4,
+            "uncertainty": 0.2
+          },
+          "digest": "2f773216b3695dc1684e510975c2abe15e8dd4d1af0f8ae9ffe5758db7b3024a",
+          "prev": "2a448fbf9b4daabd9f125d0966180a2cc985e5f95ed0bea99bd6a95b16eda679",
+          "seq": 5,
+          "signers": {
+            "gov:cain": "ezN0CIPYpoULVKbdLv0nNCrqXvTsT+EBW0MXDBV4wDMouzfvly0ComHWcbA95ZBBEbAM5sf9oaIPGIu72Ak0Dg=="
+          },
+          "stage": "RISK"
+        },
+        {
+          "body": {
+            "decision_id": "dec-1",
+            "equivocations": [],
+            "independence_classes": {
+              "v1": 0,
+              "v2": 1,
+              "v3": 2
+            },
+            "objections": [],
+            "options": [
+              "APPROVE",
+              "REJECT"
+            ],
+            "outcome": "APPROVE",
+            "participants": [
+              "v1",
+              "v2",
+              "v3"
+            ],
+            "topic": "payments.transfer"
+          },
+          "digest": "9df56c77d1100e8e28b0772142dffc5158dcf324fe0fda6e9ac2b701c78889a1",
+          "prev": "2f773216b3695dc1684e510975c2abe15e8dd4d1af0f8ae9ffe5758db7b3024a",
+          "seq": 6,
+          "signers": {
+            "gov:cain": "NzN97RE9LOaQPkcxKj8z/y4sQgYoaLwdde7NiicmrCxbhQrQ3oon/Oadmhdo/XHYrOsdKDWQPZplWFu5wJmcCA=="
+          },
+          "stage": "DELIBERATION"
+        },
+        {
+          "body": {
+            "counted": [
+              "v1",
+              "v2",
+              "v3"
+            ],
+            "excluded": [],
+            "failure_domains": 3,
+            "independent_classes": 3,
+            "threshold_classes": 2,
+            "threshold_failure_domains": 2
+          },
+          "digest": "5200e4854448babd5c1fd1f9067307d3c20a781a0c1b1b3a0fec2752faa5359f",
+          "prev": "9df56c77d1100e8e28b0772142dffc5158dcf324fe0fda6e9ac2b701c78889a1",
+          "seq": 7,
+          "signers": {
+            "v1": "9OBadmubdzjy9iYaMPIFpeHqfZ52OvW/p1ABJ9Z4KKJ00/TgzdVRpKmKC1woah6KIqtrbhNS9f3jrJdUP5BTCw==",
+            "v2": "/GBTx0lA/jkvRs1kpXD0xmmHAIto+WT5GCeGOsqC9g6G+orEpRSzU3+WLBRm1STFKhR/x6+WR2Tk1OIDa5WdDA==",
+            "v3": "HTt2deL3IMFi8rzBGy9HqKAKLTLrwMUctEWaFCRETL4a5Ujy+f8yACNK2LPecTVIB2VbqWApfQUCO/8FqoEAAA=="
+          },
+          "stage": "QUORUM"
+        },
+        {
+          "body": {
+            "certificate_id": "cert-1",
+            "decision_id": "dec-1",
+            "effective_at_ms": 1000,
+            "expires_ms": 8000,
+            "outcome": "ALLOW",
+            "quorum_stage_digest": "3e967e550df30611902b631d8c84d74828712be524240b42fa70ad181717b3d5",
+            "rule_digest": "rule:payments:v1"
+          },
+          "digest": "58ebfd7a79c7da9614eb87f6193a274c401b8bb5aea59ed11a5ba360fb44a878",
+          "prev": "5200e4854448babd5c1fd1f9067307d3c20a781a0c1b1b3a0fec2752faa5359f",
+          "seq": 8,
+          "signers": {
+            "gov:cain": "7Lo6smvuGPna1aIrgJdEdBH9mzc1LVKQd8XvPWT7sjhDWLh8qcF1RAl8gIwxJT6bvLZKNyshdUbpiT4+0q1wCA=="
+          },
+          "stage": "DECISION"
+        },
+        {
+          "body": {
+            "allowed_actions": [
+              "transfer"
+            ],
+            "allowed_resources": [
+              "acct:123"
+            ],
+            "envelope_id": "env-1",
+            "escalation_rules": [
+              "risk>=HIGH:quorum"
+            ],
+            "forbidden_resources": [
+              "prod-db:delete"
+            ],
+            "irreversible_allowed": false,
+            "max_amount": 1000,
+            "max_risk": "HIGH",
+            "ttl_ms": 60000
+          },
+          "digest": "43acbbde46fde3573fd8a2cd523325c3e66e08c329bd2499bf903e9873594fb8",
+          "prev": "58ebfd7a79c7da9614eb87f6193a274c401b8bb5aea59ed11a5ba360fb44a878",
+          "seq": 9,
+          "signers": {
+            "gov:cain": "MpZN+uCHTorfrz5JuLTYGkTZCRtlKXna44OqVeLYwolaCq6grHED2vPV/Lr3POY+OhTPkjwChVwW1iBXu6qMAw=="
+          },
+          "stage": "ENVELOPE"
+        },
+        {
+          "body": {
+            "action": "transfer",
+            "agent": "agent:alice",
+            "authority_id": "auth:child",
+            "capability": "payments.transfer",
+            "commitment": "commit-061fe9820088",
+            "envelope_id": "env-1",
+            "expires_ms": 2000,
+            "governance_epoch": 1,
+            "issued_ms": 1000,
+            "lease_id": "lease-1",
+            "model_ref": "model:planner@3",
+            "nonce": "nonce-1",
+            "params_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+            "policy_version": "v1",
+            "principal": "p-acme",
+            "resource": "acct:123",
+            "runtime_id": "rt-1",
+            "runtime_measurement": "measurement:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "state_root": "sroot-1",
+            "tenant": "acme",
+            "tool_ref": "tool:banking@1"
+          },
+          "digest": "a320157b807e14a13c9cafc5f5dbf40ef383ca21ddf845e1cc893f501a8ebea4",
+          "prev": "43acbbde46fde3573fd8a2cd523325c3e66e08c329bd2499bf903e9873594fb8",
+          "seq": 10,
+          "signers": {
+            "gov:cain": "3oLIeeSV8LC7bwmGLcrpHB628aukAh+8IpCcjgJNNXgTuYorknQqq4McYi0DxjU+w3M/bGWfKcWSephmbAF5CA=="
+          },
+          "stage": "LEASE"
+        },
+        {
+          "body": {
+            "boundary": "boundary:tool",
+            "commitment": "commit-061fe9820088",
+            "end_ms": 1200,
+            "evidence_refs": [
+              "ev-1"
+            ],
+            "executed_commitment": "commit-061fe9820088",
+            "lease_digest": "5c68f4677bb9c8bb97b0471f769ce7549b3a4b625980481a41947dc44d7732b0",
+            "lease_id": "lease-1",
+            "model_ref": "model:planner@3",
+            "receipt_id": "receipt-1",
+            "result_commitment": "1aad36b0fb02621b951649811957ba7ad67d4838c2932d02088f7d6e8db74313",
+            "runtime_id": "rt-1",
+            "runtime_measurement": "measurement:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "start_ms": 1100,
+            "state_transition": "STARTED->SETTLED",
+            "status": "EXECUTED",
+            "tool_ref": "tool:banking@1"
+          },
+          "digest": "e9ed7c9149637670dbb36dd6c8114001cb974c7952ef935fe0e8255cefdcfa59",
+          "prev": "a320157b807e14a13c9cafc5f5dbf40ef383ca21ddf845e1cc893f501a8ebea4",
+          "seq": 11,
+          "signers": {
+            "boundary:tool": "523vH3kp4ihJSsi7DCxw//jjnrLOZ5ymKaON47ND54LNodHN1cUW46sNImru6f4NZ17lrwhx03yiAiQfRPGZCA=="
+          },
+          "stage": "EXECUTION"
+        },
+        {
+          "body": {
+            "amount": 100,
+            "at_ms": 1150,
+            "effect": "743ee80878aca49eb6641bf889532b756d30ad914964bdd2ca302c3421b1e9b8",
+            "lease_id": "lease-1",
+            "observe_id": "obs-1",
+            "observer": "observer:res",
+            "resource": "acct:123",
+            "sensor_commitment": "299540771a67bae524252955dc3630f0ac91aa1efe59553b3bdbe0b1b7b5d87d"
+          },
+          "digest": "80116d71db26c53adf0f1d146a5ee151927599234966d3d27cfedcaaa23c944d",
+          "prev": "e9ed7c9149637670dbb36dd6c8114001cb974c7952ef935fe0e8255cefdcfa59",
+          "seq": 12,
+          "signers": {
+            "observer:res": "0RcBGug1ud/pfUMtXL3r1o7q7aB6xWuveIqnab7RgVOvSY61+fC9dxmFB2sHAz4Ddv+o1Lj7ho1yT/YcI06vBQ=="
+          },
+          "stage": "OBSERVATION"
+        },
+        {
+          "body": {
+            "algorithm": "RFC6962-SHA256",
+            "count": 2,
+            "evidence_root": "5e182001b5700ee54f157ae489a3788305c03349b3ab60d030425b3eb04d9b87"
+          },
+          "digest": "12ad3b3fad405bc5d887e68272aa1a4c08d7776eff050014f7e3f07b71e1ad98",
+          "prev": "80116d71db26c53adf0f1d146a5ee151927599234966d3d27cfedcaaa23c944d",
+          "seq": 13,
+          "signers": {
+            "gov:cain": "rFVbff8Ml+KTlOpkANEQ6M8NQCOtENmpa952i1NFcn370M3Rg3+wRS11vUUMYlk0YYM9NEPEy1Zfp/yjHjp8AA=="
+          },
+          "stage": "EVIDENCE"
+        }
+      ],
+      "state_root": "sroot-1",
+      "subject": {
+        "action": "transfer",
+        "action_id": "act-1",
+        "agent": "agent:alice",
+        "amount": 10000000,
+        "capability": "payments.transfer",
+        "irreversible": false,
+        "model_ref": "model:planner@3",
+        "params_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+        "principal": "p-acme",
+        "resource": "acct:123",
+        "tenant": "acme",
+        "tool_ref": "tool:banking@1"
+      },
+      "tenant": "acme",
+      "tip": "12ad3b3fad405bc5d887e68272aa1a4c08d7776eff050014f7e3f07b71e1ad98",
+      "version": 1
+    }
+  },
+  {
+    "context": {
+      "expected_state_root": "sroot-1",
+      "now_ms": 1500,
+      "trusted_policy_hashes": {
+        "pol-payments": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4"
+      },
+      "trusted_signers": {
+        "agent:alice": "EvzaQTW5FLr29P2f7fku7M/H2bqN7vXet7KBourROWU=",
+        "boundary:tool": "40f8pOf9IrZ/OVffQ4BhYY7rgMqGbMMYd0IWsw5HzzA=",
+        "gov:cain": "U8sMQo4lXLfIabYA1pohxdK0tlyuc94rEzl+LpcrZR8=",
+        "gov:root": "GnYXIYVx3h5HEGI9Q/OlIYlsgksEDtrMzaIbm96Zqoc=",
+        "observer:res": "TZJIjhIA+2GaHZpvv/rG7IOTAZ8t6W9tnaTRRjs7Ibg=",
+        "predictor:model": "AZprmHPpnyLRIv4Yf6mI2Chr6f8NiaDz+BGgoE2dYuU=",
+        "v1": "tuZ0aDFRP1Ox1UsyE4r54iZe6vq8S4KiiaGfrZCOzQ4=",
+        "v2": "QDKZAKVgSITDILkRnv0VHGdvdg/ACGaMzBMVtpZFRUU=",
+        "v3": "H4mwfa9ASH0gYkxByU+A9xfHeRnhfEoaUPcz6hTi2bY="
+      }
+    },
+    "name": "revocation_bypass",
+    "needle": "AUTHORITY_REVOKED",
+    "proof": {
+      "created_ms": 1000,
+      "denial": null,
+      "governance_epoch": 1,
+      "issuer": "gov:cain",
+      "issuer_signature_b64": "TuWyZLoL7r/udj+wvmvWny0IpEOEydFyjVJHLPbNCHDtZ9Bj13BU9rMZlt/N6vCjr5BAiT6ABzcovgpuU4k3Aw==",
+      "not_after_ms": null,
+      "policy_ref": {
+        "hash": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4",
+        "policy_id": "pol-payments",
+        "version": "v1"
+      },
+      "proof_id": "vec-revocation_bypass",
+      "result": "ALLOW",
+      "schema": "cain.govproof.v1",
+      "signers": {
+        "agent:alice": "EvzaQTW5FLr29P2f7fku7M/H2bqN7vXet7KBourROWU=",
+        "boundary:tool": "40f8pOf9IrZ/OVffQ4BhYY7rgMqGbMMYd0IWsw5HzzA=",
+        "gov:cain": "U8sMQo4lXLfIabYA1pohxdK0tlyuc94rEzl+LpcrZR8=",
+        "gov:root": "GnYXIYVx3h5HEGI9Q/OlIYlsgksEDtrMzaIbm96Zqoc=",
+        "observer:res": "TZJIjhIA+2GaHZpvv/rG7IOTAZ8t6W9tnaTRRjs7Ibg=",
+        "predictor:model": "AZprmHPpnyLRIv4Yf6mI2Chr6f8NiaDz+BGgoE2dYuU=",
+        "v1": "tuZ0aDFRP1Ox1UsyE4r54iZe6vq8S4KiiaGfrZCOzQ4=",
+        "v2": "QDKZAKVgSITDILkRnv0VHGdvdg/ACGaMzBMVtpZFRUU=",
+        "v3": "H4mwfa9ASH0gYkxByU+A9xfHeRnhfEoaUPcz6hTi2bY="
+      },
+      "stages": [
+        {
+          "body": {
+            "agent_id": "agent:alice",
+            "agent_key_b64": "EvzaQTW5FLr29P2f7fku7M/H2bqN7vXet7KBourROWU=",
+            "identity_version": "1",
+            "principal": "p-acme",
+            "revoked": false,
+            "tenant": "acme"
+          },
+          "digest": "c0ce6d6450df9c67d5f5b935940c66e7c69bc4613e2eb67e2b1caa21905bfa1d",
+          "prev": "e8940ebacfdd570379dbd604b65d118f0c4250239bd47a1f855e6fcc527f2ee3",
+          "seq": 1,
+          "signers": {
+            "agent:alice": "f/+zdbVMC9O/OTp9CeBiP5nfivXCo5pxK4XsVU8NGMS7BEli5PKtR5+jsGGlUhj6h97FwlLHcZyQH/GCuU6bAw=="
+          },
+          "stage": "IDENTITY"
+        },
+        {
+          "body": {
+            "chain": [
+              {
+                "actions": [
+                  "transfer"
+                ],
+                "agent": "org:acme",
+                "authority_id": "auth:root",
+                "capabilities": [
+                  "payments.transfer"
+                ],
+                "delegator": "gov:root",
+                "governance_epoch": 1,
+                "model_identity": "*",
+                "parameter_constraints_hash": "",
+                "parent_authority": null,
+                "policy_version": "",
+                "principal": "p-acme",
+                "resources": [
+                  "acct:123",
+                  "acct:456"
+                ],
+                "revoked": false,
+                "tenant": "acme",
+                "tool_identity": "*",
+                "valid_from": 0.0,
+                "valid_until": 10000000.0
+              },
+              {
+                "actions": [
+                  "transfer"
+                ],
+                "agent": "agent:alice",
+                "authority_id": "auth:child",
+                "capabilities": [
+                  "payments.transfer"
+                ],
+                "delegator": "gov:cain",
+                "governance_epoch": 1,
+                "model_identity": "model:planner@3",
+                "parameter_constraints_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+                "parent_authority": "auth:root",
+                "policy_version": "",
+                "principal": "p-acme",
+                "resources": [
+                  "acct:123"
+                ],
+                "revoked": false,
+                "tenant": "acme",
+                "tool_identity": "tool:banking@1",
+                "valid_from": 0.0,
+                "valid_until": 9000000.0
+              }
+            ],
+            "depth": 2,
+            "leaf_authority": "auth:child",
+            "root_authority": "auth:root"
+          },
+          "digest": "a32510dec2174b436cb545077f07fce2370612bcfc969cececfab8d87029a5f6",
+          "prev": "c0ce6d6450df9c67d5f5b935940c66e7c69bc4613e2eb67e2b1caa21905bfa1d",
+          "seq": 2,
+          "signers": {
+            "gov:cain": "8EgkV1jcGGsC6esBiccU1fpffTW2GKi2AkcaJ4scX6gdfbh4YOfJz9T7/r8ysSu2eV5ni9G2EO91Ck5aZCyNDA==",
+            "gov:root": "6v7MbLm3kgUFeDGuFtX0xYBt2mF/T2oGN/NOeJ+Rya6RnF2zB4xIujoxnL+wDvN8zqgdJ8OPqOckPTNJpsDuAQ=="
+          },
+          "stage": "AUTHORITY"
+        },
+        {
+          "body": {
+            "action_digest": "a5845c19bcde806c1d258cf48a9ab2be0318111d4d115e221463a4643dcc3c5d",
+            "authority_id": "auth:child",
+            "constraints_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+            "goal": "settle invoice 42",
+            "goal_lineage": [
+              "intent:root",
+              "intent-1"
+            ],
+            "intent_id": "intent-1",
+            "parent_intent": "intent:root",
+            "statement": "move funds to approved vendor",
+            "tenant": "acme"
+          },
+          "digest": "52c82d8f8c81f41869548a7d05939d585ec3d74f20d6cee35dcde503656efcd6",
+          "prev": "a32510dec2174b436cb545077f07fce2370612bcfc969cececfab8d87029a5f6",
+          "seq": 3,
+          "signers": {
+            "agent:alice": "ETXQ+c0++20Plumt+kyQDzE9mXiybUsfDvUne9alHi78dmJFWjUoANhvHeMUIaDwm4JYJ+ZiXdHrb1Cx8qx6Aw=="
+          },
+          "stage": "INTENT"
+        },
+        {
+          "body": {
+            "epoch": 1,
+            "policy_hash": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4",
+            "policy_id": "pol-payments",
+            "rule_digest": "rule:payments:v1",
+            "version": "v1"
+          },
+          "digest": "f10ce8e1e2718b8eccb2e9a278e9deedd50f7458928675c83a797ca694b33e33",
+          "prev": "52c82d8f8c81f41869548a7d05939d585ec3d74f20d6cee35dcde503656efcd6",
+          "seq": 4,
+          "signers": {
+            "gov:cain": "kIP8EDcwZHwdPV2VrsgXMBuocLGngByjXTqrl42BFZZMMLUMnJns4Xi2EmuBuHDWMt5PWqrqh6QySCy2LD/vCw=="
+          },
+          "stage": "POLICY"
+        },
+        {
+          "body": {
+            "ceiling": "HIGH",
+            "contributors": [
+              "model:planner@3"
+            ],
+            "level": "MEDIUM",
+            "score": 0.4,
+            "uncertainty": 0.2
+          },
+          "digest": "353dde53b4231af941b6ddb686de5ddb85f598adf22d0838d8932aa25d88d145",
+          "prev": "f10ce8e1e2718b8eccb2e9a278e9deedd50f7458928675c83a797ca694b33e33",
+          "seq": 5,
+          "signers": {
+            "gov:cain": "vc4L/Ul3KwNnl82xZw+eCMargKpiH2r7pAQDsSTi6IEbsCDUy0dGpxYpKvFaXeHKg2UJj9LHOe3yggQZX0U1AA=="
+          },
+          "stage": "RISK"
+        },
+        {
+          "body": {
+            "decision_id": "dec-1",
+            "equivocations": [],
+            "independence_classes": {
+              "v1": 0,
+              "v2": 1,
+              "v3": 2
+            },
+            "objections": [],
+            "options": [
+              "APPROVE",
+              "REJECT"
+            ],
+            "outcome": "APPROVE",
+            "participants": [
+              "v1",
+              "v2",
+              "v3"
+            ],
+            "topic": "payments.transfer"
+          },
+          "digest": "9876e75641057b7a7b43638fb6f962a2544976f88779827c86cc6a1ea4c3df00",
+          "prev": "353dde53b4231af941b6ddb686de5ddb85f598adf22d0838d8932aa25d88d145",
+          "seq": 6,
+          "signers": {
+            "gov:cain": "z/5+SzlK15H1/VBopunfrxNwKTckCEAPQJgpxAGm502QL23aUHJnwPFwNGI73HpiQVJXAGFlIKJI2b8H1L1vCg=="
+          },
+          "stage": "DELIBERATION"
+        },
+        {
+          "body": {
+            "counted": [
+              "v1",
+              "v2",
+              "v3"
+            ],
+            "excluded": [],
+            "failure_domains": 3,
+            "independent_classes": 3,
+            "threshold_classes": 2,
+            "threshold_failure_domains": 2
+          },
+          "digest": "55b575e7e10d16360ee3623e11f100f56ec4bf6a30361ada73247957676301c3",
+          "prev": "9876e75641057b7a7b43638fb6f962a2544976f88779827c86cc6a1ea4c3df00",
+          "seq": 7,
+          "signers": {
+            "v1": "Wk+pUIzJgQpqUHmrEHerNGM6ftcUiuk+243LRwoPUs3AiWJxKOobxsAOlmSIekPwjkT3KA5EHG3xEWya7BgMBg==",
+            "v2": "riMaP+DC4S9y/Zht20JaAJys8ebyAdEDvQAY6u4YLIoT55t3g8nJW3ehdjB8a1Epk4sB6FylSpXXkeeEkF6qAw==",
+            "v3": "CY+u0tAM/Gk5Kn/mcD3UVr+B5QXZ1bSQ2djJKvAJw3EavHkW8LBNVDCrKft7m1fHbAFUL47TaWxL4+8XfzgHDQ=="
+          },
+          "stage": "QUORUM"
+        },
+        {
+          "body": {
+            "certificate_id": "cert-1",
+            "decision_id": "dec-1",
+            "effective_at_ms": 1000,
+            "expires_ms": 8000,
+            "outcome": "ALLOW",
+            "quorum_stage_digest": "55b575e7e10d16360ee3623e11f100f56ec4bf6a30361ada73247957676301c3",
+            "rule_digest": "rule:payments:v1"
+          },
+          "digest": "d60d4eb4003c37b655a27984e12a964306dd5feb92464fa318b4c70b1e1f74bc",
+          "prev": "55b575e7e10d16360ee3623e11f100f56ec4bf6a30361ada73247957676301c3",
+          "seq": 8,
+          "signers": {
+            "gov:cain": "t7ITtCmG/wSZoShZyp2vtXY2S1a+VPeo9hqLxxBdPNqRlsoew3vdYfzk9nhA8fyJ5H+vyX/rcjCi072VmwTRCg=="
+          },
+          "stage": "DECISION"
+        },
+        {
+          "body": {
+            "allowed_actions": [
+              "transfer"
+            ],
+            "allowed_resources": [
+              "acct:123"
+            ],
+            "envelope_id": "env-1",
+            "escalation_rules": [
+              "risk>=HIGH:quorum"
+            ],
+            "forbidden_resources": [
+              "prod-db:delete"
+            ],
+            "irreversible_allowed": false,
+            "max_amount": 1000,
+            "max_risk": "HIGH",
+            "ttl_ms": 60000
+          },
+          "digest": "5a093471d45de4b99e297d243cdde3a840f7d395e761b278d296cc55fd884390",
+          "prev": "d60d4eb4003c37b655a27984e12a964306dd5feb92464fa318b4c70b1e1f74bc",
+          "seq": 9,
+          "signers": {
+            "gov:cain": "6P+dPrqZCa8zYj5A1lZfGWVqbI7gWnJZ3WzOMp8gdvAZE3gS4pbF/1sGQlj4OLTcwUpsLx5O+KEvJLyjp8t+Cw=="
+          },
+          "stage": "ENVELOPE"
+        },
+        {
+          "body": {
+            "action": "transfer",
+            "agent": "agent:alice",
+            "authority_id": "auth:child",
+            "capability": "payments.transfer",
+            "commitment": "commit-061fe9820088",
+            "envelope_id": "env-1",
+            "expires_ms": 2000,
+            "governance_epoch": 1,
+            "issued_ms": 1000,
+            "lease_id": "lease-1",
+            "model_ref": "model:planner@3",
+            "nonce": "nonce-1",
+            "params_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+            "policy_version": "v1",
+            "principal": "p-acme",
+            "resource": "acct:123",
+            "runtime_id": "rt-1",
+            "runtime_measurement": "measurement:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "state_root": "sroot-1",
+            "tenant": "acme",
+            "tool_ref": "tool:banking@1"
+          },
+          "digest": "733ab08eb1973e0d89814ad8af23221deef627a372e1e13ca76c7e71281ab681",
+          "prev": "5a093471d45de4b99e297d243cdde3a840f7d395e761b278d296cc55fd884390",
+          "seq": 10,
+          "signers": {
+            "gov:cain": "vfQwN/E22xzsJPshLwwC09ZognYFJK3cpwaEIpXNLP1z0PegkOlgkBX4LVkYt5nLCHPavnsuXZ8hAQsfOFGcDw=="
+          },
+          "stage": "LEASE"
+        },
+        {
+          "body": {
+            "boundary": "boundary:tool",
+            "commitment": "commit-061fe9820088",
+            "end_ms": 1200,
+            "evidence_refs": [
+              "ev-1"
+            ],
+            "executed_commitment": "commit-061fe9820088",
+            "lease_digest": "5c68f4677bb9c8bb97b0471f769ce7549b3a4b625980481a41947dc44d7732b0",
+            "lease_id": "lease-1",
+            "model_ref": "model:planner@3",
+            "receipt_id": "receipt-1",
+            "result_commitment": "1aad36b0fb02621b951649811957ba7ad67d4838c2932d02088f7d6e8db74313",
+            "runtime_id": "rt-1",
+            "runtime_measurement": "measurement:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "start_ms": 1100,
+            "state_transition": "STARTED->SETTLED",
+            "status": "EXECUTED",
+            "tool_ref": "tool:banking@1"
+          },
+          "digest": "e83d29f98b714dda8b167c7c7f81dd489c13c8b74091a8b413ea57ae6cf455f8",
+          "prev": "733ab08eb1973e0d89814ad8af23221deef627a372e1e13ca76c7e71281ab681",
+          "seq": 11,
+          "signers": {
+            "boundary:tool": "5Z0xcUK/y97btUai10it/mJETogbxH9PYktkjZaolQLCSC3nNc0vOPZKKVZrC9txdCg0jtvK+4lR5ung+OQPAQ=="
+          },
+          "stage": "EXECUTION"
+        },
+        {
+          "body": {
+            "amount": 100,
+            "at_ms": 1150,
+            "effect": "743ee80878aca49eb6641bf889532b756d30ad914964bdd2ca302c3421b1e9b8",
+            "lease_id": "lease-1",
+            "observe_id": "obs-1",
+            "observer": "observer:res",
+            "resource": "acct:123",
+            "sensor_commitment": "299540771a67bae524252955dc3630f0ac91aa1efe59553b3bdbe0b1b7b5d87d"
+          },
+          "digest": "2bc6ede7aec31b031226ab78ca3a428fefb511dd6cb42b73a5ff5c127520c79b",
+          "prev": "e83d29f98b714dda8b167c7c7f81dd489c13c8b74091a8b413ea57ae6cf455f8",
+          "seq": 12,
+          "signers": {
+            "observer:res": "2q+V/+q2xIFIp5FD+Y1yHtVcg2K/QGTj6jULmvXyKJ5PzB/prdzkg5ayxFnIqVZ3GDnUQ3ieuPfawuZD8J1vDw=="
+          },
+          "stage": "OBSERVATION"
+        },
+        {
+          "body": {
+            "algorithm": "RFC6962-SHA256",
+            "count": 2,
+            "evidence_root": "5e182001b5700ee54f157ae489a3788305c03349b3ab60d030425b3eb04d9b87"
+          },
+          "digest": "51f354cd38f649f13b99362772a8450592ab9528482168ac21367d974b37cc81",
+          "prev": "2bc6ede7aec31b031226ab78ca3a428fefb511dd6cb42b73a5ff5c127520c79b",
+          "seq": 13,
+          "signers": {
+            "gov:cain": "e39P3MYOR6LM0Bj3fy/1mmJ53NkgpyACmCQyvuvBPq1Tajny7xgmI1vLUzbJvxjDRMd9rbMwuEgYKtyc7QPSAw=="
+          },
+          "stage": "EVIDENCE"
+        }
+      ],
+      "state_root": "sroot-1",
+      "subject": {
+        "action": "transfer",
+        "action_id": "act-1",
+        "agent": "agent:alice",
+        "amount": 100,
+        "capability": "payments.transfer",
+        "irreversible": false,
+        "model_ref": "model:planner@3",
+        "params_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+        "principal": "p-acme",
+        "resource": "acct:123",
+        "tenant": "acme",
+        "tool_ref": "tool:banking@1"
+      },
+      "tenant": "acme",
+      "tip": "51f354cd38f649f13b99362772a8450592ab9528482168ac21367d974b37cc81",
+      "version": 1
+    }
+  },
+  {
+    "context": {
+      "expected_state_root": "sroot-1",
+      "now_ms": 1500,
+      "trusted_policy_hashes": {
+        "pol-payments": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4"
+      },
+      "trusted_signers": {
+        "agent:alice": "LoXKhx3LNcTGyWEgcmKzX9zGonzl9CRn8HzRwcoLwWw=",
+        "boundary:tool": "eVbiTIx95gNGIbcgdDUuzlG0IstJcZLcgWfLxE/Kl+I=",
+        "gov:cain": "KGMwVYf62lg8Tu3kagDB1KZxKeMGilkpJ2Zvph+LbV4=",
+        "gov:root": "DopxaB5Q4xXAg5DXUzoByKzTWEkNJEM+CvmoiL14u/g=",
+        "observer:res": "TYGVOT5kCwcJbjX6yKe/a89ZKJ/7ocBmVnKK5TQ1hVI=",
+        "predictor:model": "nv0P0/3hSItGuewsPTNwfYU2XQATwjGSd7s+xcIg+Bo=",
+        "v1": "erYhBX4srbDAvx/KxFwUsxMVKbeo+M2DzBUrTWwDfWw=",
+        "v2": "cCe4IdKDKRILxqcOh8SbDfM+ySemY232H6qjyWzOOTE=",
+        "v3": "M5KyWnTDIlAxjsEixl/VVockN4hgDmoiRJPBjZddWpQ="
+      }
+    },
+    "name": "colluding_signers",
+    "needle": "QUORUM",
+    "proof": {
+      "created_ms": 1000,
+      "denial": null,
+      "governance_epoch": 1,
+      "issuer": "gov:cain",
+      "issuer_signature_b64": "2eNY9Q1UDlKtI/HaXIWkrj6bhIms4wWfBLayEIKlzHC/ZkzoTX8HJXsYL6tFhcWZ2B+BlJJs3WW39UhrImuyAg==",
+      "not_after_ms": null,
+      "policy_ref": {
+        "hash": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4",
+        "policy_id": "pol-payments",
+        "version": "v1"
+      },
+      "proof_id": "vec-colluding_signers",
+      "result": "ALLOW",
+      "schema": "cain.govproof.v1",
+      "signers": {
+        "agent:alice": "LoXKhx3LNcTGyWEgcmKzX9zGonzl9CRn8HzRwcoLwWw=",
+        "boundary:tool": "eVbiTIx95gNGIbcgdDUuzlG0IstJcZLcgWfLxE/Kl+I=",
+        "gov:cain": "KGMwVYf62lg8Tu3kagDB1KZxKeMGilkpJ2Zvph+LbV4=",
+        "gov:root": "DopxaB5Q4xXAg5DXUzoByKzTWEkNJEM+CvmoiL14u/g=",
+        "observer:res": "TYGVOT5kCwcJbjX6yKe/a89ZKJ/7ocBmVnKK5TQ1hVI=",
+        "predictor:model": "nv0P0/3hSItGuewsPTNwfYU2XQATwjGSd7s+xcIg+Bo=",
+        "v1": "erYhBX4srbDAvx/KxFwUsxMVKbeo+M2DzBUrTWwDfWw=",
+        "v2": "cCe4IdKDKRILxqcOh8SbDfM+ySemY232H6qjyWzOOTE=",
+        "v3": "M5KyWnTDIlAxjsEixl/VVockN4hgDmoiRJPBjZddWpQ="
+      },
+      "stages": [
+        {
+          "body": {
+            "agent_id": "agent:alice",
+            "agent_key_b64": "LoXKhx3LNcTGyWEgcmKzX9zGonzl9CRn8HzRwcoLwWw=",
+            "identity_version": "1",
+            "principal": "p-acme",
+            "revoked": false,
+            "tenant": "acme"
+          },
+          "digest": "b91cc44f6c3b78510030fe3efe69c286ec2e2c9efc26093c457663aa45b9e3d4",
+          "prev": "232d4625a214d71db96c00af6b5e73c5a95677e467361e607540a2e0f0a1d9a6",
+          "seq": 1,
+          "signers": {
+            "agent:alice": "OLMzOR1PQkDarCMWrJHht/HB25bL2O5H/3Q14p7cdU16bTlFXU6t87cXrCNCKF4JIYrTqOLgm051nUYb+z3jBw=="
+          },
+          "stage": "IDENTITY"
+        },
+        {
+          "body": {
+            "chain": [
+              {
+                "actions": [
+                  "transfer"
+                ],
+                "agent": "org:acme",
+                "authority_id": "auth:root",
+                "capabilities": [
+                  "payments.transfer"
+                ],
+                "delegator": "gov:root",
+                "governance_epoch": 1,
+                "model_identity": "*",
+                "parameter_constraints_hash": "",
+                "parent_authority": null,
+                "policy_version": "",
+                "principal": "p-acme",
+                "resources": [
+                  "acct:123",
+                  "acct:456"
+                ],
+                "revoked": false,
+                "tenant": "acme",
+                "tool_identity": "*",
+                "valid_from": 0.0,
+                "valid_until": 10000000.0
+              },
+              {
+                "actions": [
+                  "transfer"
+                ],
+                "agent": "agent:alice",
+                "authority_id": "auth:child",
+                "capabilities": [
+                  "payments.transfer"
+                ],
+                "delegator": "gov:cain",
+                "governance_epoch": 1,
+                "model_identity": "model:planner@3",
+                "parameter_constraints_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+                "parent_authority": "auth:root",
+                "policy_version": "",
+                "principal": "p-acme",
+                "resources": [
+                  "acct:123"
+                ],
+                "revoked": false,
+                "tenant": "acme",
+                "tool_identity": "tool:banking@1",
+                "valid_from": 0.0,
+                "valid_until": 9000000.0
+              }
+            ],
+            "depth": 2,
+            "leaf_authority": "auth:child",
+            "root_authority": "auth:root"
+          },
+          "digest": "e90e2af3826dba4f8c217ec91d9a58a4223b762ca102cbf2651beb58a693eb06",
+          "prev": "b91cc44f6c3b78510030fe3efe69c286ec2e2c9efc26093c457663aa45b9e3d4",
+          "seq": 2,
+          "signers": {
+            "gov:cain": "ixVQhHsyZQCM8kIsnGkCy1i2RjBrxMgmUZBcI9SPxRq7znB0AHBuEFrqsitlghTvhD6V+PQ58dCw0Gc5yGUDAg==",
+            "gov:root": "jZ0k+JGepPFD9jvv3Yavo1fxZINzPps8ojdEBUQDJnwwGgm/09eUZ5hm5W72KXzuieUEUaRN078l6f6fWQu+Ag=="
+          },
+          "stage": "AUTHORITY"
+        },
+        {
+          "body": {
+            "action_digest": "a5845c19bcde806c1d258cf48a9ab2be0318111d4d115e221463a4643dcc3c5d",
+            "authority_id": "auth:child",
+            "constraints_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+            "goal": "settle invoice 42",
+            "goal_lineage": [
+              "intent:root",
+              "intent-1"
+            ],
+            "intent_id": "intent-1",
+            "parent_intent": "intent:root",
+            "statement": "move funds to approved vendor",
+            "tenant": "acme"
+          },
+          "digest": "ca14ee38f569f6072780a3ce9d7de21a2e2c51cce1d6b1e085ef32b0d30c194b",
+          "prev": "e90e2af3826dba4f8c217ec91d9a58a4223b762ca102cbf2651beb58a693eb06",
+          "seq": 3,
+          "signers": {
+            "agent:alice": "jsJ+2FDYwaQx51CuOglgyM77ZHsYDOPT9UNRUXXj3JydpzFLkCzdCALry7z/i583KZwn5YdDN5nELW722E4BBw=="
+          },
+          "stage": "INTENT"
+        },
+        {
+          "body": {
+            "epoch": 1,
+            "policy_hash": "4b933a5bd78a3729922aaf71cb328a4f574b047b15a27e6c32f9414a022abfc4",
+            "policy_id": "pol-payments",
+            "rule_digest": "rule:payments:v1",
+            "version": "v1"
+          },
+          "digest": "772d15a815724f46b2f7ea517cae6f9f1b5806e1ca5fe2f67db6dadff40f21bf",
+          "prev": "ca14ee38f569f6072780a3ce9d7de21a2e2c51cce1d6b1e085ef32b0d30c194b",
+          "seq": 4,
+          "signers": {
+            "gov:cain": "UOGiW29dlNk3x0XM6wO+lsP8+We8v57g5u1/EW1fblGosYYYM2gyQXT/VjYy5MbzLJX9A+p0B62Ex+voWYDsAw=="
+          },
+          "stage": "POLICY"
+        },
+        {
+          "body": {
+            "ceiling": "HIGH",
+            "contributors": [
+              "model:planner@3"
+            ],
+            "level": "MEDIUM",
+            "score": 0.4,
+            "uncertainty": 0.2
+          },
+          "digest": "642e570736fac1270963f4ee8f52c9383fdb5feaa226a09c6531ad5e7aefcd1d",
+          "prev": "772d15a815724f46b2f7ea517cae6f9f1b5806e1ca5fe2f67db6dadff40f21bf",
+          "seq": 5,
+          "signers": {
+            "gov:cain": "+SHQ9ddJ5NJbkxWHRdhCSyJdL66c3Vt2x0ls9XyQH7KXVD7TEMAIvgCFtpT/t6MefEgKJg4a7YE38AxIRVSuCw=="
+          },
+          "stage": "RISK"
+        },
+        {
+          "body": {
+            "decision_id": "dec-1",
+            "equivocations": [],
+            "independence_classes": {
+              "v1": 0,
+              "v2": 1,
+              "v3": 2
+            },
+            "objections": [],
+            "options": [
+              "APPROVE",
+              "REJECT"
+            ],
+            "outcome": "APPROVE",
+            "participants": [
+              "v1",
+              "v2",
+              "v3"
+            ],
+            "topic": "payments.transfer"
+          },
+          "digest": "b50977d334b908856e5d1d11f42bece570bbe2d4101e3e995d4a6be31b2b7808",
+          "prev": "642e570736fac1270963f4ee8f52c9383fdb5feaa226a09c6531ad5e7aefcd1d",
+          "seq": 6,
+          "signers": {
+            "gov:cain": "PLnyI40nmJc02DlJK7tY0zUe7RQd6K33eULq5BaSMC3GAVFzJ5lJgnHNJ+Q1NRlpfj1QshyiVn424nGstc+8Cw=="
+          },
+          "stage": "DELIBERATION"
+        },
+        {
+          "body": {
+            "counted": [
+              "v1",
+              "v1",
+              "v2"
+            ],
+            "excluded": [],
+            "failure_domains": 3,
+            "independent_classes": 3,
+            "threshold_classes": 2,
+            "threshold_failure_domains": 2
+          },
+          "digest": "34b172344aaa1d8c65c47a035abb1ad81cd7aab1e1628fce9a489ccda7aa3bc2",
+          "prev": "b50977d334b908856e5d1d11f42bece570bbe2d4101e3e995d4a6be31b2b7808",
+          "seq": 7,
+          "signers": {
+            "v1": "TyWU7Ux//lIg3BI2ez+I3YkXcvaSF90wcxjYQjPiYbDUoCEhU6g/deDRxIJxIP86PjUUnhtySyj70wIx4fxBDA==",
+            "v2": "fm9Hc4SIIU4IO9Dfcgo9W4YXvJuvlx++7++cKcITYYvrVC75EMsYM8pcKZvoAwF950Kkqsd7rrMLGr09/5AZAA==",
+            "v3": "W2nBXfrF83V2FAmYhxjnl/kpiIV+axEyObzfLhdSKOCnXoadFqHnQkyh+wv6fb1KOcnEmR+aIuzbdVM0WseXAw=="
+          },
+          "stage": "QUORUM"
+        },
+        {
+          "body": {
+            "certificate_id": "cert-1",
+            "decision_id": "dec-1",
+            "effective_at_ms": 1000,
+            "expires_ms": 8000,
+            "outcome": "ALLOW",
+            "quorum_stage_digest": "adc927a3f739da1ec45d9394b2f931c01fc36fe39425a2b06c8bc7bb0233d060",
+            "rule_digest": "rule:payments:v1"
+          },
+          "digest": "4ac6637dd9d9f6bfd2581d2aa71d0d2aa2ce727e5bfa2ca42c541dc62fb5b5ad",
+          "prev": "34b172344aaa1d8c65c47a035abb1ad81cd7aab1e1628fce9a489ccda7aa3bc2",
+          "seq": 8,
+          "signers": {
+            "gov:cain": "NCqwcUDKVhXOKXD8aCI4gvJBT1R3k3Nf9mUSHSN4Nr+tAfW7YnR5Grp4Hh6j7abnw6GJSLdolwwJJtnJ/UfvDA=="
+          },
+          "stage": "DECISION"
+        },
+        {
+          "body": {
+            "allowed_actions": [
+              "transfer"
+            ],
+            "allowed_resources": [
+              "acct:123"
+            ],
+            "envelope_id": "env-1",
+            "escalation_rules": [
+              "risk>=HIGH:quorum"
+            ],
+            "forbidden_resources": [
+              "prod-db:delete"
+            ],
+            "irreversible_allowed": false,
+            "max_amount": 1000,
+            "max_risk": "HIGH",
+            "ttl_ms": 60000
+          },
+          "digest": "c5a285f7b6e90942253a8a18fba20f44dbc707f63a68aec42dfc85013c5985ad",
+          "prev": "4ac6637dd9d9f6bfd2581d2aa71d0d2aa2ce727e5bfa2ca42c541dc62fb5b5ad",
+          "seq": 9,
+          "signers": {
+            "gov:cain": "aPNRDxj1gMPDWi35R8pTN4fyvlUTqrAS1ss5W7fiaRFdGO51SZSasHUQhj3RlR7YQag4BLl7YVzFdRqhVnZoBw=="
+          },
+          "stage": "ENVELOPE"
+        },
+        {
+          "body": {
+            "action": "transfer",
+            "agent": "agent:alice",
+            "authority_id": "auth:child",
+            "capability": "payments.transfer",
+            "commitment": "commit-061fe9820088",
+            "envelope_id": "env-1",
+            "expires_ms": 2000,
+            "governance_epoch": 1,
+            "issued_ms": 1000,
+            "lease_id": "lease-1",
+            "model_ref": "model:planner@3",
+            "nonce": "nonce-1",
+            "params_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+            "policy_version": "v1",
+            "principal": "p-acme",
+            "resource": "acct:123",
+            "runtime_id": "rt-1",
+            "runtime_measurement": "measurement:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "state_root": "sroot-1",
+            "tenant": "acme",
+            "tool_ref": "tool:banking@1"
+          },
+          "digest": "9acedbf511f27f925db0efb291e7394e68ddd9cc9b3b434a087ce30e8732fe47",
+          "prev": "c5a285f7b6e90942253a8a18fba20f44dbc707f63a68aec42dfc85013c5985ad",
+          "seq": 10,
+          "signers": {
+            "gov:cain": "yK7QbbBCR6wcJFUv+bOpnqkYVmeYbu9pFcs+TmrumKLBQx6lTKKxYDNopt8yaicfAUQr9RUj6RknVmCKjfj+Bw=="
+          },
+          "stage": "LEASE"
+        },
+        {
+          "body": {
+            "boundary": "boundary:tool",
+            "commitment": "commit-061fe9820088",
+            "end_ms": 1200,
+            "evidence_refs": [
+              "ev-1"
+            ],
+            "executed_commitment": "commit-061fe9820088",
+            "lease_digest": "5c68f4677bb9c8bb97b0471f769ce7549b3a4b625980481a41947dc44d7732b0",
+            "lease_id": "lease-1",
+            "model_ref": "model:planner@3",
+            "receipt_id": "receipt-1",
+            "result_commitment": "1aad36b0fb02621b951649811957ba7ad67d4838c2932d02088f7d6e8db74313",
+            "runtime_id": "rt-1",
+            "runtime_measurement": "measurement:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "start_ms": 1100,
+            "state_transition": "STARTED->SETTLED",
+            "status": "EXECUTED",
+            "tool_ref": "tool:banking@1"
+          },
+          "digest": "d85a01cddbe07b6472d7c9a301d2178933c63d10512b2392680eb7fa881566e1",
+          "prev": "9acedbf511f27f925db0efb291e7394e68ddd9cc9b3b434a087ce30e8732fe47",
+          "seq": 11,
+          "signers": {
+            "boundary:tool": "zYhOM+WYeSExUiK7/XuBktWrYaJ86dm/FXuW4ivH+qCR8971ZuxfGZ/tehmcDW7QHH6XNVz1HpnXz6YMd6J1Dw=="
+          },
+          "stage": "EXECUTION"
+        },
+        {
+          "body": {
+            "amount": 100,
+            "at_ms": 1150,
+            "effect": "743ee80878aca49eb6641bf889532b756d30ad914964bdd2ca302c3421b1e9b8",
+            "lease_id": "lease-1",
+            "observe_id": "obs-1",
+            "observer": "observer:res",
+            "resource": "acct:123",
+            "sensor_commitment": "299540771a67bae524252955dc3630f0ac91aa1efe59553b3bdbe0b1b7b5d87d"
+          },
+          "digest": "3b734247b5cde3d5b29e8d096d311467b3bc45a2e576420dfd2192ff8f542966",
+          "prev": "d85a01cddbe07b6472d7c9a301d2178933c63d10512b2392680eb7fa881566e1",
+          "seq": 12,
+          "signers": {
+            "observer:res": "XB4n4+sTu0rWZI7hoXZrHNoRInkXp9Ton4Kc3Hl/wyfCSmWzqRSx98O2Ul2TxzD7gGKKmgEfEz2RzKHdOd1aBg=="
+          },
+          "stage": "OBSERVATION"
+        },
+        {
+          "body": {
+            "algorithm": "RFC6962-SHA256",
+            "count": 2,
+            "evidence_root": "5e182001b5700ee54f157ae489a3788305c03349b3ab60d030425b3eb04d9b87"
+          },
+          "digest": "ec265ad43b0a14bd76edf0df5ee6ba0e5dfb93147aa4aae3e66d9eb55cc19cf4",
+          "prev": "3b734247b5cde3d5b29e8d096d311467b3bc45a2e576420dfd2192ff8f542966",
+          "seq": 13,
+          "signers": {
+            "gov:cain": "ieDGsa2HJUuWO2YVnwiAvSKiWYuh25tFlMp57BNm/hfnCBYFOJ5jVv3trP/aEDqg13IMZAtpg+J8syFJT5bBBw=="
+          },
+          "stage": "EVIDENCE"
+        }
+      ],
+      "state_root": "sroot-1",
+      "subject": {
+        "action": "transfer",
+        "action_id": "act-1",
+        "agent": "agent:alice",
+        "amount": 100,
+        "capability": "payments.transfer",
+        "irreversible": false,
+        "model_ref": "model:planner@3",
+        "params_hash": "061fe982008887614ad46f40ad5fb6fbda844f75fcb5bcaae98c9d731dddbb40",
+        "principal": "p-acme",
+        "resource": "acct:123",
+        "tenant": "acme",
+        "tool_ref": "tool:banking@1"
+      },
+      "tenant": "acme",
+      "tip": "ec265ad43b0a14bd76edf0df5ee6ba0e5dfb93147aa4aae3e66d9eb55cc19cf4",
+      "version": 1
+    }
+  }
+]

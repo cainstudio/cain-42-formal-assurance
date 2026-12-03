@@ -1,0 +1,158 @@
+{
+ "by_file": {
+  "tests/test_attestation_runtime.py": {
+   "failed": 0,
+   "passed": 26,
+   "skipped": 0
+  },
+  "tests/test_auditor_pack.py": {
+   "failed": 0,
+   "passed": 14,
+   "skipped": 0
+  },
+  "tests/test_contract_assurance.py": {
+   "failed": 0,
+   "passed": 64,
+   "skipped": 0
+  },
+  "tests/test_contract_evolution2.py": {
+   "failed": 0,
+   "passed": 155,
+   "skipped": 0
+  },
+  "tests/test_contract_forecast.py": {
+   "failed": 0,
+   "passed": 50,
+   "skipped": 0
+  },
+  "tests/test_contracts_api.py": {
+   "failed": 0,
+   "passed": 18,
+   "skipped": 0
+  },
+  "tests/test_frontier20_route_gate.py": {
+   "failed": 0,
+   "passed": 42,
+   "skipped": 0
+  },
+  "tests/test_frontier20_tenant_isolation.py": {
+   "failed": 0,
+   "passed": 9,
+   "skipped": 0
+  },
+  "tests/test_governance_attestation.py": {
+   "failed": 0,
+   "passed": 109,
+   "skipped": 0
+  },
+  "tests/test_governance_attestation_cleanroom.py": {
+   "failed": 0,
+   "passed": 19,
+   "skipped": 0
+  },
+  "tests/test_governance_compiler.py": {
+   "failed": 0,
+   "passed": 101,
+   "skipped": 0
+  },
+  "tests/test_governance_contract.py": {
+   "failed": 0,
+   "passed": 369,
+   "skipped": 0
+  },
+  "tests/test_governance_contract_cleanroom.py": {
+   "failed": 0,
+   "passed": 615,
+   "skipped": 0
+  },
+  "tests/test_governance_differential.py": {
+   "failed": 0,
+   "passed": 43,
+   "skipped": 0
+  },
+  "tests/test_governance_learning.py": {
+   "failed": 0,
+   "passed": 230,
+   "skipped": 1
+  },
+  "tests/test_governance_package_runtime.py": {
+   "failed": 0,
+   "passed": 56,
+   "skipped": 0
+  },
+  "tests/test_governance_packages_api.py": {
+   "failed": 0,
+   "passed": 16,
+   "skipped": 0
+  },
+  "tests/test_memvault_v3.py": {
+   "failed": 0,
+   "passed": 18,
+   "skipped": 0
+  },
+  "tests/test_openshell_command_vetting.py": {
+   "failed": 0,
+   "passed": 51,
+   "skipped": 0
+  },
+  "tests/test_rig_v3.py": {
+   "failed": 0,
+   "passed": 29,
+   "skipped": 0
+  },
+  "tests/test_scitt_v3.py": {
+   "failed": 0,
+   "passed": 87,
+   "skipped": 0
+  },
+  "tests/test_sdk_contracts.py": {
+   "failed": 0,
+   "passed": 86,
+   "skipped": 0
+  },
+  "tests/test_store_integrity.py": {
+   "failed": 0,
+   "passed": 29,
+   "skipped": 0
+  }
+ },
+ "e10_cases": 183,
+ "e10_passed": 183,
+ "failed": 0,
+ "git_head": "7a2ce44a46fc0f8b69c256b0f048898e86a4c720",
+ "passed": 2236,
+ "pytest_exit_code": 0,
+ "pytest_summary": [
+  "tests/test_governance_attestation.py: ======================== 109 passed in 63.02s (0:01:03) ========================",
+  "tests/test_governance_attestation_cleanroom.py: ======================== 19 passed in 129.16s (0:02:09) ========================",
+  "tests/test_store_integrity.py: ============================= 29 passed in 22.06s ==============================",
+  "tests/test_attestation_runtime.py: ================== 26 passed, 5 warnings in 71.69s (0:01:11) ===================",
+  "tests/test_governance_contract.py: ============================= 369 passed in 21.02s =============================",
+  "tests/test_governance_contract_cleanroom.py: ============================= 615 passed in 3.95s ==============================",
+  "tests/test_contract_evolution2.py: ============================= 155 passed in 29.81s =============================",
+  "tests/test_contract_forecast.py: ======================= 50 passed, 5 warnings in 26.05s ========================",
+  "tests/test_contracts_api.py: ======================= 18 passed, 5 warnings in 29.10s ========================",
+  "tests/test_sdk_contracts.py: ======================= 86 passed, 6 warnings in 30.92s ========================",
+  "tests/test_governance_differential.py: ======================= 43 passed, 5 warnings in 35.71s ========================",
+  "tests/test_governance_learning.py: ================== 230 passed, 1 skipped in 153.98s (0:02:33) ==================",
+  "tests/test_contract_assurance.py: ============================= 64 passed in 46.56s ==============================",
+  "tests/test_governance_compiler.py: ======================= 101 passed in 136.17s (0:02:16) ========================",
+  "tests/test_governance_package_runtime.py: ============================= 56 passed in 17.80s ==============================",
+  "tests/test_governance_packages_api.py: ======================= 16 passed, 5 warnings in 20.34s ========================",
+  "tests/test_rig_v3.py: ======================= 29 passed, 5 warnings in 19.80s ========================",
+  "tests/test_scitt_v3.py: ======================= 87 passed, 5 warnings in 23.51s ========================",
+  "tests/test_memvault_v3.py: ======================= 18 passed, 5 warnings in 13.91s ========================",
+  "tests/test_openshell_command_vetting.py: ============================== 51 passed in 1.99s ==============================",
+  "tests/test_auditor_pack.py: ======================= 14 passed, 5 warnings in 22.81s ========================",
+  "tests/test_frontier20_route_gate.py: ======================= 42 passed, 5 warnings in 20.17s ========================",
+  "tests/test_frontier20_tenant_isolation.py: ======================== 9 passed, 5 warnings in 18.81s ========================"
+ ],
+ "seconds": 1148.5,
+ "sources_uncommitted_at_run": [
+  "M platform-gateway/main.py",
+  " M scripts/attestation_verify_offline.py",
+  " M scripts/build_evolution10_bundle.py",
+  " M tests/test_governance_attestation_cleanroom.py"
+ ],
+ "total_cases": 2237
+}

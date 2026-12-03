@@ -1,0 +1,6 @@
+{
+  "checks": 32,
+  "note": "recomputed by verify_e11.py over the published vectors",
+  "passed": 32,
+  "result": "INTACT"
+}

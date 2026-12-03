@@ -1,0 +1,90 @@
+{
+ "bundle": "evolution-10-governance-attestation-2026-10-04",
+ "files": {
+  "CLEANROOM_VECTORS.json": {
+   "bytes": 19780,
+   "sha256": "9586c16da1a126248ac37f65c1eba84bef33113c3f7ea7a90a40c93a466a0194"
+  },
+  "E10_CLAIMS.json": {
+   "bytes": 7773,
+   "sha256": "7fcfb551831c1f96e92dd70cd26d2e3972dcbb1e804824773209f55105aa7a76"
+  },
+  "EVOLUTION_10_FINAL_REPORT.md": {
+   "bytes": 14779,
+   "sha256": "3a20cf9c51bae2eebf822bfef0f6bedcfb1f303dbe115a6eedc04da62a966946"
+  },
+  "EVOLUTION_10_REPORT.md": {
+   "bytes": 10759,
+   "sha256": "10e59fc2d0d1bf8c6dbe976a4c826884ebaaa3e4cea4e2bea9c1e22a0c72fc7a"
+  },
+  "FAILURES.json": {
+   "bytes": 2505,
+   "sha256": "6d556b34ccc122069e261ebac166c31638bac3f0e51651527410d0488c7cb808"
+  },
+  "FULL_SUITE.json": {
+   "bytes": 786,
+   "sha256": "e94689a55cfbb8926d145d9741ad92f2f17448c309c71b34481cdb5c19379d55"
+  },
+  "INVARIANTS.json": {
+   "bytes": 5963,
+   "sha256": "a02e32ef98f9449f72dfa7ce18304aee4e4b975a7be6f22101311bff9ce107f6"
+  },
+  "KEY_SEPARATION.md": {
+   "bytes": 4589,
+   "sha256": "5e24abfd9d54c262ac1967c3f3c69576fef3bbe6534878c10fe29932d4e5de65"
+  },
+  "LIVE_DEPLOYMENT.json": {
+   "bytes": 3975,
+   "sha256": "77ce5449149a5db625cee6f881d7f55ac64483d3c505d0a14fc0aa1398be67cf"
+  },
+  "PROTECTED_ROUTE_LATENCY.json": {
+   "bytes": 559,
+   "sha256": "e0035b794671797c44206a6b56f4eb9c1403c6c210432bc88aeb91f50c4bc246"
+  },
+  "RESULT_BENCH.json": {
+   "bytes": 2317,
+   "sha256": "6c8ba44ae378b408f5b6a92cb1f3c07361fc28f8259ac486aa0b12b15c85dcd1"
+  },
+  "RESULT_DETECT_SINCE_E1.json": {
+   "bytes": 9040,
+   "sha256": "bc504889453d6265b904fa432845b6f07e43ef0fb11cba70581ae6b91ab42c6d"
+  },
+  "RESULT_DETECT_SINCE_E7.json": {
+   "bytes": 2764,
+   "sha256": "521a3772a821c201dab1686e3341473acaab1d0f6931ebf8c546a2bdf4ab6e24"
+  },
+  "RESULT_PROOF_COVERAGE.json": {
+   "bytes": 201,
+   "sha256": "8660f50edc5d097dbb1581ff4977093aa4b4b58de60bdd3ba405d6d038062ea3"
+  },
+  "TEST_RESULTS.json": {
+   "bytes": 5421,
+   "sha256": "c79988eb2183d3851eca80b299c6b8aa774d3c93d9e36b5521022942edc6b9fc"
+  },
+  "attestation_verify_offline.py": {
+   "bytes": 7260,
+   "sha256": "b338717dda41edb00f6e29e264ed5cfc27bdbe3a021d958f84abbe0b28f66f88"
+  }
+ },
+ "git_head": "7a2ce44a46fc0f8b69c256b0f048898e86a4c720",
+ "schema": "cain.bundle.manifest.v1",
+ "source_published": false,
+ "source_sha256_commitments": {
+  "platform-gateway/cain_attestation_runtime.py": "3560c3816a081f2c2ff04be84cbced121b22ccf8277e6d3191faaee204e182bc",
+  "platform-gateway/cain_governance_attestation.py": "8427aa102da945270a312115917841db003b1bede0ca201aa95c4b131b8868c5",
+  "platform-gateway/cain_governance_contract.py": "7f78f01ad431812d59799347b5a981aab84e1aa7892b84681cd929c0434fc440",
+  "platform-gateway/cain_rig_identity.py": "4eb70110342694a86abe94a89070cbd21b5f69af81141b5b7ff7cce65b59f811",
+  "platform-gateway/cain_store_integrity.py": "1e4f245ab3d73567a1c4fcb2650585fe643e21b01dbfcdc6ae7534b2c6c2ca00",
+  "platform-gateway/main.py": "3a7592e7a14967b93a054f909dc9c151b2840e37919fc4972784f803f17dcc56",
+  "platform-gateway/routers/contracts.py": "52e4004b62134f744678fd75eeeab5ebe68c3dc0060a881a90d6ada6cbd3ca91",
+  "platform-gateway/routers/governance_attestation.py": "0ef38fe9f9aef84c3224f96fd3eae0a920667e8a946eb8c10eb3183860dafae2",
+  "scripts/attestation_verify_offline.py": "b338717dda41edb00f6e29e264ed5cfc27bdbe3a021d958f84abbe0b28f66f88",
+  "scripts/bench_governance_attestation.py": "b00f25560d8f03d6340f10c958eba30fd88623499b30f92c78159a08a4387454",
+  "scripts/build_evolution10_bundle.py": "def2a4ac1383cfdfe9332c13a45f3cce40fcbc4561f979825cfea862bf5f0284",
+  "scripts/cain_attest.py": "c3916930b10e2dba3c3445de597451ad3eb5ed16717ff204585a986ee07c6bbb",
+  "tests/test_attestation_runtime.py": "4753ba03cfca27ad748fe07953c9d95532f1b8231f1cfcf6d45dfe019550881e",
+  "tests/test_governance_attestation.py": "ba1a83b69b662b535665c22e8e77fe9ed75ea684587df97c4e70cd58a9181140",
+  "tests/test_governance_attestation_cleanroom.py": "4c083dbf0c31706add951bee35d56a24841adb1379c20c0da695b55127a404aa",
+  "tests/test_store_integrity.py": "2a1868c3dbd2cc1a7d74592a7eae5af5311c8afc5f5c8e82cf4974162291a04f"
+ }
+}

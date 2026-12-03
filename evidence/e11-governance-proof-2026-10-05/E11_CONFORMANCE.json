@@ -1,0 +1,96 @@
+{
+  "failed": 0,
+  "passed": 10,
+  "results": [
+    {
+      "expect": "PASS",
+      "name": "valid_allow",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "expect": "FAIL",
+      "name": "authority_amplification",
+      "passed": true,
+      "problems": [
+        "ATTENUATION:capabilities_exceed_parent",
+        "DECISION_QUORUM_MISMATCH"
+      ]
+    },
+    {
+      "expect": "FAIL",
+      "name": "policy_substitution",
+      "passed": true,
+      "problems": [
+        "DECISION_QUORUM_MISMATCH",
+        "POLICY_NOT_TRUSTED"
+      ]
+    },
+    {
+      "expect": "FAIL",
+      "name": "state_root_substitution",
+      "passed": true,
+      "problems": [
+        "EXECUTION_MISMATCH",
+        "STATE_ROOT_NOT_TRUSTED"
+      ]
+    },
+    {
+      "expect": "FAIL",
+      "name": "execution_mismatch",
+      "passed": true,
+      "problems": [
+        "EXECUTION_MISMATCH"
+      ]
+    },
+    {
+      "expect": "FAIL",
+      "name": "observation_mismatch",
+      "passed": true,
+      "problems": [
+        "OBSERVATION_MISMATCH"
+      ]
+    },
+    {
+      "expect": "FAIL",
+      "name": "risk_above_ceiling",
+      "passed": true,
+      "problems": [
+        "DECISION_QUORUM_MISMATCH",
+        "ENVELOPE_VIOLATION",
+        "PREDICTION_REQUIRED_FOR_HIGH_RISK",
+        "RISK_ABOVE_CEILING"
+      ]
+    },
+    {
+      "expect": "FAIL",
+      "name": "envelope_escape",
+      "passed": true,
+      "problems": [
+        "DECISION_QUORUM_MISMATCH",
+        "ENVELOPE_VIOLATION",
+        "INTENT_BINDING_FAILED"
+      ]
+    },
+    {
+      "expect": "FAIL",
+      "name": "revocation_bypass",
+      "passed": true,
+      "problems": [
+        "AUTHORITY_REVOKED"
+      ]
+    },
+    {
+      "expect": "FAIL",
+      "name": "colluding_signers",
+      "passed": true,
+      "problems": [
+        "DECISION_QUORUM_MISMATCH",
+        "QUORUM_CLASSES_EXCEED_VOTERS",
+        "QUORUM_DUPLICATE_OR_UNKNOWN_KEYS"
+      ]
+    }
+  ],
+  "schema": "cain.govproof.testvectors.v1",
+  "total": 10
+}

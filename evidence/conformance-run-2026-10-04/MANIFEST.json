@@ -1,0 +1,50 @@
+{
+ "bundle": "conformance-run-2026-10-04",
+ "files": {
+  "127_0_0_1_8088.json": {
+   "bytes": 8964,
+   "sha256": "b31ab61eac75a0fcbbd65baa8485249d121b0368695668d9d3b11ea89ed13c1e"
+  },
+  "127_0_0_1_8098.json": {
+   "bytes": 8949,
+   "sha256": "9942435a2d6312ed6a8815a2529d36d05d74a140d4a4c962d3dfb87df1f13082"
+  },
+  "SUMMARY.json": {
+   "bytes": 4719,
+   "sha256": "ca5d134f9a2ebe6ab7d3fece95be0ca61a3c228b817de9bcd8df0ab5618748d0"
+  },
+  "cainstudio_online.json": {
+   "bytes": 8974,
+   "sha256": "c86bfbedfd8eef7885453fb8b2951726072f94a67e1bfb2d99b472cf189b86c1"
+  },
+  "cainstudio_online_from_clean_venv_install.json": {
+   "bytes": 8965,
+   "sha256": "29ed5fee3773ad0acf8319a3d2e044163d83881198b068900a4582107dfd84e7"
+  },
+  "clawx_click_run1_timeout.json": {
+   "bytes": 8983,
+   "sha256": "f942ac376908e971774bc9eae1bdafa6f5fc718479e215d599e397d5cf3b7fac"
+  },
+  "clawx_click_run2.json": {
+   "bytes": 8943,
+   "sha256": "2230b4d877d5e6656a08c22981c60dbc785e5cc96a5f0d7090b566272e21cec5"
+  },
+  "clawx_click_run3.json": {
+   "bytes": 8952,
+   "sha256": "b9fc04bc44c9b17ec8f8717e55cc4e1b3648704af77bfa1de13017fa88ec4e90"
+  },
+  "first_run_cainstudio_online_xt04_test_too_strict.json": {
+   "bytes": 8880,
+   "sha256": "fb228c3e4c8fd6fdb47bb571d168ca05144bde0d42c844b74caf41736dfdb8df"
+  },
+  "index.html": {
+   "bytes": 1866,
+   "sha256": "15f6dc620f38ec9357d49ed45cd8291879aa758484c3093b1e99dc5267e52ca3"
+  },
+  "mcpgate_online.json": {
+   "bytes": 8954,
+   "sha256": "ec1fd0d5055841dcb68c372095e5dda17c527d75730f90185e7c98e4a3cf7cb6"
+  }
+ },
+ "schema": "cain.bundle.manifest.v1"
+}

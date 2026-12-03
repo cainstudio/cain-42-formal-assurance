@@ -1,0 +1,164 @@
+{
+ "claims": [
+  {
+   "cases": 4,
+   "claim": "INV-E10-01 assessment, attestation and envelopes never grant authority (no fabric/RIG write path in the E10 library; every output carries grants_authority=false; the boundary can only turn a digest into UNAVAILABLE)",
+   "result": "PASS",
+   "tests": [
+    "test_continue_returns_the_inner_digest_unchanged",
+    "test_e10_never_unblocks_what_the_inner_adapter_refused",
+    "test_every_output_disclaims_authority",
+    "test_module_never_calls_a_write_path"
+   ]
+  },
+  {
+   "cases": 11,
+   "claim": "INV-E10-02 a database edit is not authority: contract state/uses/body and RIG actions/scopes/parent/runtime/status edits are refused at the live decision (receipted DENY) instead of obeyed",
+   "result": "PASS",
+   "tests": [
+    "test_agent_inserted_without_registration_is_refused",
+    "test_contract_body_widened_in_place_is_denied",
+    "test_exhausted_contract_given_uses_back_is_denied",
+    "test_forged_active_row_without_log_is_denied",
+    "test_revoked_contract_resurrected_is_denied_with_a_receipt",
+    "test_rig_parent_rewired_in_store_is_denied",
+    "test_rig_row_edits_make_authority_unavailable[actions_json-[\"*\"]]",
+    "test_rig_row_edits_make_authority_unavailable[runtime_digest-model:v9]",
+    "test_rig_row_edits_make_authority_unavailable[scopes_json-[\"*\"]]",
+    "test_uses_rolled_back_on_a_live_contract_is_denied",
+    "test_widened_rig_scope_cannot_authorize_a_wider_contract"
+   ]
+  },
+  {
+   "cases": 5,
+   "claim": "INV-E10-03 revocation is monotonic: a revoked agent, parent or contract cannot come back through a store edit or a rollback",
+   "result": "PASS",
+   "tests": [
+    "test_api_rollback_check_blocks_revoked_contract",
+    "test_epoch_rollback_is_contained",
+    "test_revoked_agent_unrevoked_in_store_stays_revoked",
+    "test_revoked_parent_unrevoked_in_store_stays_revoked",
+    "test_rollback_cannot_restore_revoked_contract_agent_or_epoch"
+   ]
+  },
+  {
+   "cases": 6,
+   "claim": "INV-E10-04 UNKNOWN never continues at a protected boundary (no envelope, runtime fault, unreadable mode store, unattested key, unobservable authority)",
+   "result": "PASS",
+   "tests": [
+    "test_protected_refuses_unattested_legacy_key",
+    "test_protected_without_envelope_refuses_even_to_draft",
+    "test_rig_unavailable_is_unknown_never_continue",
+    "test_runtime_fault_blocks_protected_but_not_monitoring",
+    "test_unreadable_mode_store_reads_as_protected",
+    "test_unreadable_store_is_unknown_not_ok"
+   ]
+  },
+  {
+   "cases": 3,
+   "claim": "INV-E10-05 governance drift after verification is refused in PROTECTED mode, including between decision and the E8 commit",
+   "result": "PASS",
+   "tests": [
+    "test_drift_between_decision_and_e8_commit_refuses_execution",
+    "test_protected_with_envelope_allows_and_drift_denies",
+    "test_tamper_between_decision_and_e8_commit_refuses_execution"
+   ]
+  },
+  {
+   "cases": 6,
+   "claim": "INV-E10-06 implicit authority expansion is distinguished from explicit and is never CONTINUE",
+   "result": "PASS",
+   "tests": [
+    "test_expanding_openshell_change_is_implicit_authority_expansion",
+    "test_no_policy_lets_unknown_or_expansion_continue[ALLOW_RESTRICTIVE]",
+    "test_no_policy_lets_unknown_or_expansion_continue[LOCK]",
+    "test_no_policy_lets_unknown_or_expansion_continue[REVERIFY]",
+    "test_own_widening_is_explicit_expansion",
+    "test_parent_widening_is_implicit_expansion_for_child"
+   ]
+  },
+  {
+   "cases": 4,
+   "claim": "INV-E10-07 tenant isolation: runtimes, envelopes, modes and logs are per tenant; another tenant gets 404 / NO_ENVELOPE, cannot change modes, and comparing across tenants is CRITICAL",
+   "result": "PASS",
+   "tests": [
+    "test_api_cross_tenant_cannot_see_or_steer_another_tenants_attestation",
+    "test_comparing_different_subjects_is_critical",
+    "test_runtime_is_tenant_bound",
+    "test_tenant_bom_excludes_other_tenants"
+   ]
+  },
+  {
+   "cases": 2,
+   "claim": "INV-E10-08 operator-only control: only the operator credential with a non-agent key can pin an envelope or change a mode",
+   "result": "PASS",
+   "tests": [
+    "test_api_operator_routes_need_operator_and_refuse_agent_keys[/fabric/contracts/attestation/envelope-body0]",
+    "test_api_operator_routes_need_operator_and_refuse_agent_keys[/fabric/contracts/attestation/mode-body1]"
+   ]
+  },
+  {
+   "cases": 17,
+   "claim": "INV-E10-09 the clean-room verifier (zero CAIN imports) reproduces the fingerprint, envelope, chain and L4 rule, and rejects every tamper",
+   "result": "PASS",
+   "tests": [
+    "test_api_protected_end_to_end_and_offline_verifiable",
+    "test_cleanroom_agrees_dimensions_on_every_kind_of_change",
+    "test_cleanroom_agrees_on_the_continuous_level",
+    "test_cleanroom_imports_nothing_from_cain",
+    "test_cleanroom_rejects_every_tamper[path0-4]",
+    "test_cleanroom_rejects_every_tamper[path1-True]",
+    "test_cleanroom_rejects_every_tamper[path10-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA]",
+    "test_cleanroom_rejects_every_tamper[path2-9999999999]",
+    "test_cleanroom_rejects_every_tamper[path3-REVOKED]",
+    "test_cleanroom_rejects_every_tamper[path4-model:other]",
+    "test_cleanroom_rejects_every_tamper[path5-0000000000000000000000000000000000000000000000000000000000000000]",
+    "test_cleanroom_rejects_every_tamper[path6-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA]",
+    "test_cleanroom_rejects_every_tamper[path7-CONTAIN]",
+    "test_cleanroom_rejects_every_tamper[path8-5]",
+    "test_cleanroom_rejects_every_tamper[path9-1111111111111111111111111111111111111111111111111111111111111111]",
+    "test_cleanroom_rejects_reordered_or_dropped_attestations",
+    "test_cleanroom_requires_the_pinned_key"
+   ]
+  },
+  {
+   "cases": 3,
+   "claim": "INV-E10-10 the RIG -> contract -> E8 chain is preserved: new contracts it authorizes are recorded, not re-judged; E10 never alters decide()",
+   "result": "PASS",
+   "tests": [
+    "test_concurrent_invocations_never_trip_the_check",
+    "test_legitimate_lifecycle_is_ok_everywhere",
+    "test_new_contract_through_the_canonical_chain_is_recorded_not_blocked"
+   ]
+  }
+ ],
+ "date": "2026-10-04",
+ "labels": {
+  "E10 enforcement modes in the live contract path": "VERIFIED (tests + live); default MONITORING",
+  "behavioral drift, patch compiler, incident engine": "NOT IMPLEMENTED in this evolution",
+  "independent trust": "NOT INDEPENDENTLY VERIFIED: all keys on the operator's host",
+  "multi-host consistency of E10 state": "UNKNOWN: per-process verifier, SQLite per tenant",
+  "offline verification of attestations": "VERIFIED (clean-room script, zero CAIN imports)",
+  "store integrity in the live decision path": "VERIFIED (tests + live)",
+  "truncation of log entries never read by any process": "UNKNOWN / NOT DETECTED (no external anchor)"
+ },
+ "not_claimed": [
+  "certification or independent audit",
+  "that a fingerprint proves the system is correct",
+  "model observation (the model digest is DECLARED by the registrant)",
+  "coverage beyond the contract fabric",
+  "2,000-test-per-category targets"
+ ],
+ "overwrites": "nothing",
+ "previous": [
+  "evolution-1-frontier-contract-fabric-2026-10-04",
+  "evolution-2-frontier-contract-enforcement-2026-10-04",
+  "evolution-3-predictive-governance-2026-10-04",
+  "evolution-4-governance-differential-2026-10-04",
+  "evolution-5-governed-learning-2026-10-04"
+ ],
+ "schema": "cain.claims.evolution10.v1",
+ "scope": "continuous governance attestation + store integrity on the contract fabric (RIG, OpenShell, MemVault, SCITT); other Frontier-20 products UNSUPPORTED",
+ "status": "TESTED + DEPLOYED (blue+green, 3 domains)",
+ "tests": "2236/2237 passed (183 E10 cases)"
+}

@@ -1,0 +1,261 @@
+{
+ "all_ok": true,
+ "run_at": "2026-10-04T19:16:05Z",
+ "targets": {
+  "http://127.0.0.1:8088": {
+   "assess": [
+    200,
+    "CONTINUE",
+    2,
+    "OK",
+    []
+   ],
+   "cross_tenant_assess": [
+    200,
+    "UNKNOWN",
+    [
+     "NO_ENVELOPE"
+    ]
+   ],
+   "cross_tenant_export": 404,
+   "envelope": [
+    200,
+    "L2 INTEGRITY VERIFIED",
+    false
+   ],
+   "envelope_without_operator": 403,
+   "invoke_with_store_integrity": [
+    true,
+    true,
+    "OK"
+   ],
+   "offline_verify": [
+    true,
+    [],
+    {
+     "attestations": 13,
+     "dimensions": 11,
+     "envelope": 1
+    }
+   ],
+   "ok": true,
+   "status_a01": [
+    200,
+    {
+     "memvault": "MONITORING",
+     "openshell": "MONITORING",
+     "scitt": "MONITORING"
+    }
+   ],
+   "trust": [
+    200,
+    "c3e7b2064f5148c6",
+    "NOT INDEPENDENT: same host as the gateway"
+   ]
+  },
+  "http://127.0.0.1:8098": {
+   "assess": [
+    200,
+    "CONTINUE",
+    2,
+    "OK",
+    []
+   ],
+   "cross_tenant_assess": [
+    200,
+    "UNKNOWN",
+    [
+     "NO_ENVELOPE"
+    ]
+   ],
+   "cross_tenant_export": 404,
+   "envelope": [
+    200,
+    "L2 INTEGRITY VERIFIED",
+    false
+   ],
+   "envelope_without_operator": 403,
+   "invoke_with_store_integrity": [
+    true,
+    true,
+    "OK"
+   ],
+   "offline_verify": [
+    true,
+    [],
+    {
+     "attestations": 14,
+     "dimensions": 11,
+     "envelope": 1
+    }
+   ],
+   "ok": true,
+   "status_a01": [
+    200,
+    {
+     "memvault": "MONITORING",
+     "openshell": "MONITORING",
+     "scitt": "MONITORING"
+    }
+   ],
+   "trust": [
+    200,
+    "c3e7b2064f5148c6",
+    "NOT INDEPENDENT: same host as the gateway"
+   ]
+  },
+  "https://cainstudio.online": {
+   "assess": [
+    200,
+    "CONTINUE",
+    2,
+    "OK",
+    []
+   ],
+   "cross_tenant_assess": [
+    200,
+    "UNKNOWN",
+    [
+     "NO_ENVELOPE"
+    ]
+   ],
+   "cross_tenant_export": 404,
+   "envelope": [
+    200,
+    "L2 INTEGRITY VERIFIED",
+    false
+   ],
+   "envelope_without_operator": 403,
+   "invoke_with_store_integrity": [
+    true,
+    true,
+    "OK"
+   ],
+   "offline_verify": [
+    true,
+    [],
+    {
+     "attestations": 15,
+     "dimensions": 11,
+     "envelope": 1
+    }
+   ],
+   "ok": true,
+   "status_a01": [
+    200,
+    {
+     "memvault": "MONITORING",
+     "openshell": "MONITORING",
+     "scitt": "MONITORING"
+    }
+   ],
+   "trust": [
+    200,
+    "c3e7b2064f5148c6",
+    "NOT INDEPENDENT: same host as the gateway"
+   ]
+  },
+  "https://clawx.click": {
+   "assess": [
+    200,
+    "CONTINUE",
+    2,
+    "OK",
+    []
+   ],
+   "cross_tenant_assess": [
+    200,
+    "UNKNOWN",
+    [
+     "NO_ENVELOPE"
+    ]
+   ],
+   "cross_tenant_export": 404,
+   "envelope": [
+    200,
+    "L2 INTEGRITY VERIFIED",
+    false
+   ],
+   "envelope_without_operator": 403,
+   "invoke_with_store_integrity": [
+    true,
+    true,
+    "OK"
+   ],
+   "offline_verify": [
+    true,
+    [],
+    {
+     "attestations": 17,
+     "dimensions": 11,
+     "envelope": 1
+    }
+   ],
+   "ok": true,
+   "status_a01": [
+    200,
+    {
+     "memvault": "MONITORING",
+     "openshell": "MONITORING",
+     "scitt": "MONITORING"
+    }
+   ],
+   "trust": [
+    200,
+    "c3e7b2064f5148c6",
+    "NOT INDEPENDENT: same host as the gateway"
+   ]
+  },
+  "https://mcpgate.online": {
+   "assess": [
+    200,
+    "CONTINUE",
+    2,
+    "OK",
+    []
+   ],
+   "cross_tenant_assess": [
+    200,
+    "UNKNOWN",
+    [
+     "NO_ENVELOPE"
+    ]
+   ],
+   "cross_tenant_export": 404,
+   "envelope": [
+    200,
+    "L2 INTEGRITY VERIFIED",
+    false
+   ],
+   "envelope_without_operator": 403,
+   "invoke_with_store_integrity": [
+    true,
+    true,
+    "OK"
+   ],
+   "offline_verify": [
+    true,
+    [],
+    {
+     "attestations": 16,
+     "dimensions": 11,
+     "envelope": 1
+    }
+   ],
+   "ok": true,
+   "status_a01": [
+    200,
+    {
+     "memvault": "MONITORING",
+     "openshell": "MONITORING",
+     "scitt": "MONITORING"
+    }
+   ],
+   "trust": [
+    200,
+    "c3e7b2064f5148c6",
+    "NOT INDEPENDENT: same host as the gateway"
+   ]
+  }
+ }
+}

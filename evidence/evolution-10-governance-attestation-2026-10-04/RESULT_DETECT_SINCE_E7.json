@@ -1,0 +1,99 @@
+{
+  "base": "8fd9a82",
+  "changes": [
+    {
+      "after": "83a4e2e03877efbfff4e69b52e2d723d9b36357e209038096ea635fb515c7ca8",
+      "authority_change": "",
+      "before": "absent",
+      "change_id": "667c5166a23efac1a1f277c6",
+      "classes": [
+        "SECURITY_RELEVANT",
+        "TRUST_RELEVANT",
+        "UNKNOWN_IMPACT"
+      ],
+      "component": "governance_compiler_e8",
+      "detail": {},
+      "dimension": "dependencies",
+      "drift": "UNVERIFIED",
+      "outcome": "REVERIFY_REQUIRED",
+      "pipeline": [
+        "CHANGE_DETECTED",
+        "CHANGE_CLASSIFIED"
+      ],
+      "required_actions": [
+        "REVERIFY_E7",
+        "REVIEW_NEW_COMPONENT",
+        "REESTABLISH_ENVELOPE"
+      ],
+      "reverification_required": true,
+      "severity": "HIGH"
+    },
+    {
+      "after": "501f2b2f869315b4c441fb935e1e19754f8638932808e38042bf0730649758e4",
+      "authority_change": "",
+      "before": "d187b9339ec0f796c3d80fbe7249a0e93f54c6a7f4ce36782a25e9a4c819904d",
+      "change_id": "0aeae61ff04282d9b41212f8",
+      "classes": [
+        "RUNTIME_RELEVANT",
+        "SECURITY_RELEVANT",
+        "UNKNOWN_IMPACT"
+      ],
+      "component": "openshell",
+      "detail": {
+        "e7_dependency": "openshell",
+        "role": "execution"
+      },
+      "dimension": "tools",
+      "drift": "UNVERIFIED",
+      "outcome": "REVERIFY_REQUIRED",
+      "pipeline": [
+        "CHANGE_DETECTED",
+        "CHANGE_CLASSIFIED"
+      ],
+      "required_actions": [
+        "REVERIFY_E7",
+        "RUN_E4_DIFFERENTIAL",
+        "REESTABLISH_ENVELOPE"
+      ],
+      "reverification_required": true,
+      "severity": "HIGH"
+    },
+    {
+      "after": "4a116fb9c1d42b8d7a16bccb0949924b761decc9399ee11d076ae809c1b9f1bf",
+      "authority_change": "",
+      "before": "65c57142e724a81692e409afb0e516a0840ce10de9f5a42af91a07d3baa5ad16",
+      "change_id": "428232259c99f545cccee790",
+      "classes": [
+        "RUNTIME_RELEVANT",
+        "SECURITY_RELEVANT",
+        "UNKNOWN_IMPACT"
+      ],
+      "component": "scitt",
+      "detail": {
+        "e7_dependency": "scitt",
+        "role": "evidence"
+      },
+      "dimension": "tools",
+      "drift": "UNVERIFIED",
+      "outcome": "REVERIFY_REQUIRED",
+      "pipeline": [
+        "CHANGE_DETECTED",
+        "CHANGE_CLASSIFIED"
+      ],
+      "required_actions": [
+        "REVERIFY_E7",
+        "RUN_E4_DIFFERENTIAL",
+        "REESTABLISH_ENVELOPE"
+      ],
+      "reverification_required": true,
+      "severity": "HIGH"
+    }
+  ],
+  "head": "HEAD",
+  "note": "code semantics are not analysed: a non-cosmetic decision-path change is UNKNOWN_IMPACT until E7 is re-run and the E4 differential compares the two versions",
+  "summary": {
+    "CONTAIN": 0,
+    "CONTINUE": 0,
+    "REVERIFY_REQUIRED": 3
+  }
+}
